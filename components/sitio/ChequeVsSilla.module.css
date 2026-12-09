@@ -1,0 +1,76 @@
+.root { display: grid; gap: 1.1rem; padding: clamp(1.1rem, 3vw, 2.2rem); }
+.title { margin: 0; font-weight: 750; }
+.grid { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) { .grid { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 2rem; } }
+
+.controls, .outputs { display: grid; gap: 1.1rem; align-content: start; min-width: 0; }
+.field { display: grid; gap: 0.2rem; }
+.fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 0.6rem; min-width: 0; }
+.label { font-weight: 650; font-size: 0.95rem; display: flex; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; padding: 0; }
+.val { font-family: var(--sg-font-display); font-weight: 750; font-size: 1.15rem; color: var(--sg-primary); }
+
+.splitBar { display: flex; gap: 4px; height: 2.4rem; }
+.seg {
+  display: grid; place-items: center; flex-basis: 0; font-weight: 750; font-size: 0.85rem;
+  color: var(--sg-surface); border-radius: var(--sg-r-sm);
+  transition: flex-grow 0.6s var(--sg-spring), border-radius 0.6s var(--sg-spring);
+}
+.seg:first-child { border-radius: var(--sg-r-full) var(--sg-r-xs) var(--sg-r-xs) var(--sg-r-full); }
+.seg:last-child { border-radius: var(--sg-r-xs) var(--sg-r-full) var(--sg-r-full) var(--sg-r-xs); }
+.splitRow { display: grid; gap: 0; }
+.splitLabel { display: flex; align-items: center; gap: 0.5rem; font-weight: 650; flex-wrap: wrap; font-size: 0.95rem; }
+.splitLabel .val { margin-left: auto; }
+.dot { width: 0.85rem; height: 0.85rem; border-radius: var(--sg-r-xs); display: inline-block; transition: border-radius 0.4s var(--sg-spring); }
+.splitLabel:hover .dot { border-radius: var(--sg-r-full); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+.details { background: var(--sg-surface-2); border-radius: var(--sg-r-md); padding: 0.9rem 1.1rem; display: grid; gap: 0.8rem; transition: border-radius 0.5s var(--sg-spring); }
+.details[open] { border-radius: var(--sg-r-lg); }
+.details > .field { margin-top: 0.8rem; }
+.summaryToggle { cursor: pointer; font-weight: 700; }
+
+.sentence {
+  margin: 0; font-family: var(--sg-font-display); font-weight: 700;
+  font-size: clamp(1.25rem, 2.6vw, 1.75rem); line-height: 1.25; color: var(--sg-on-surface);
+  background: var(--sg-surface-2); padding: 1rem 1.2rem; border-radius: var(--sg-r-lg);
+}
+.cards { display: grid; gap: 0.8rem; grid-template-columns: minmax(0, 1fr); }
+.out {
+  display: grid; gap: 0.35rem; padding: 1.1rem 1.2rem; border-radius: var(--sg-r-lg);
+  transition: border-radius 0.5s var(--sg-spring), transform 0.5s var(--sg-spring);
+}
+.out:hover { border-radius: var(--sg-r-xl); transform: translateY(-2px); }
+.outLabel { font-weight: 650; font-size: 0.9rem; opacity: 0.85; }
+.big { font-family: var(--sg-font-display); font-weight: 750; font-size: clamp(2rem, 6vw, 3.1rem); line-height: 1; font-variant-numeric: tabular-nums; }
+.outSub { font-size: 0.88rem; font-weight: 500; }
+
+.gough { display: grid; gap: 0.35rem; margin-top: 0.3rem; }
+.gRow { display: grid; grid-template-columns: 6.5rem 1fr auto; align-items: center; gap: 0.5rem; font-size: 0.8rem; font-weight: 650; }
+@media (max-width: 420px) { .gRow { grid-template-columns: 5rem 1fr auto; } }
+.gBar { display: block; height: 0.9rem; background: currentColor; border-radius: var(--sg-r-full); transform-origin: left; animation: grow 0.9s var(--sg-spring) both; }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+.votes { display: flex; align-items: center; gap: 0.8rem; margin-top: 0.3rem; }
+.chair { position: relative; width: 56px; height: 60px; flex: none; color: var(--sg-primary); }
+.chair svg { position: absolute; inset: 0; fill: currentColor; }
+.chairGhost { opacity: 0.15; }
+.chairSolid { transition: clip-path 0.7s var(--sg-spring); }
+
+.compare { display: grid; gap: 0.7rem; background: var(--sg-surface-1); padding: 1rem 1.2rem; border-radius: var(--sg-r-lg); }
+.cmpTitle { margin: 0; font-weight: 700; font-size: 1rem; }
+.cmpRow { display: grid; gap: 0.25rem; }
+.cmpName { font-weight: 700; font-size: 0.9rem; }
+.track { display: flex; flex-direction: column; gap: 4px; }
+.barRecv, .barKeep {
+  display: block; height: 0.9rem; border-radius: var(--sg-r-full);
+  transition: width 0.8s var(--sg-spring), border-radius 0.6s var(--sg-spring);
+}
+.barRecv { opacity: 0.45; }
+.barKeep { opacity: 1; }
+.cmpNums { font-size: 0.8rem; color: var(--sg-on-surface-variant); font-weight: 500; }
+
+@media (prefers-reduced-motion: reduce) {
+  .seg, .out, .barRecv, .barKeep, .chairSolid, .details, .dot { transition: none; }
+  .gBar { animation: none; }
+  .out:hover { transform: none; }
+}

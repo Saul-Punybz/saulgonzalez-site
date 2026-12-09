@@ -40,6 +40,26 @@ export default function Sitio({ lang }: { lang: Lang }) {
           </div>
         </section>
 
+        {/* TERRENO — credenciales de práctica */}
+        <section className="sg-section sg-terreno">
+          <div className="sg-wrap">
+            <div className="sg-head sg-reveal">
+              <p className="sg-eyebrow">{c.terreno.eyebrow}</p>
+              <h2>{c.terreno.title}</h2>
+              <p className="sg-lead">{c.terreno.body}</p>
+            </div>
+            <ul className="sg-terreno-grid">
+              {c.terreno.items.map(it => (
+                <li key={it.k} className="sg-terreno-i sg-reveal">
+                  <span className="sg-terreno-k sg-display">{it.k}</span>
+                  <span>{it.l}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="sg-terreno-cierre sg-reveal">{c.terreno.cierre}</p>
+          </div>
+        </section>
+
         {/* PRINCIPIO */}
         <section id="tesis" className="sg-section sg-band-inverse">
           <div className="sg-wrap sg-principio sg-reveal">

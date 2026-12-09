@@ -9,8 +9,6 @@ export const SOCIAL = {
   facebook: 'https://www.facebook.com/buscasaul',
 }
 
-export const LEVANTA_URL = 'https://levanta.saulgonzalez.pro'
-
 const es = {
   meta: {
     title: 'Saúl A. González — Política pública y gobernanza de la tecnología desde Puerto Rico',
@@ -94,8 +92,7 @@ const es = {
     title: 'Lo que he construido',
     items: [
       { t: 'Puny.bz', r: 'Fundador y COO · desde 2023', b: 'Infraestructura digital para negocios pequeños en Puerto Rico y América Latina. Pasé por Parallel18 y levanté capital de riesgo desde la isla.', href: 'https://puny.bz' },
-      { t: 'Levanta', r: 'Creador', b: 'Herramientas gratis en español para founders que levantan capital: generador de SAFE, calculadoras de dilución y runway, red flags de term sheets.', href: LEVANTA_URL },
-      { t: 'ALPFA Puerto Rico', r: 'Junta directiva', b: 'Liderazgo latino: operaciones y procesos del capítulo.', href: null },
+      { t: 'ALPFA Puerto Rico', r: 'Vicepresidente de Operaciones', b: 'Liderazgo profesional latino: operaciones, procesos y gobernanza del capítulo.', href: null },
       { t: 'Ngen Energy', r: 'Cofundador y presidente · 2011–2015', b: 'Desarrollo de la primera biorefinería de etanol en Puerto Rico, en Arecibo.', href: null },
     ],
   },
@@ -114,11 +111,6 @@ const es = {
     eyebrow: 'Contacto',
     title: 'Hablemos',
     body: 'Charlas, medios, investigación o colaboración en política pública.',
-  },
-  asesoria: {
-    t: '¿Estás levantando capital?',
-    b: 'Sigo ayudando a founders. Las herramientas gratis y la asesoría viven en Levanta.',
-    cta: 'Ir a Levanta',
   },
   footer: 'Hecho en Puerto Rico.',
 }
@@ -208,8 +200,7 @@ const en: Content = {
     title: 'What I’ve built',
     items: [
       { t: 'Puny.bz', r: 'Founder & COO · since 2023', b: 'Digital infrastructure for small businesses in Puerto Rico and Latin America. Went through Parallel18 and raised venture capital from the island.', href: 'https://puny.bz' },
-      { t: 'Levanta', r: 'Creator', b: 'Free Spanish-language tools for founders raising capital: SAFE generator, dilution and runway calculators, term sheet red flags.', href: LEVANTA_URL },
-      { t: 'ALPFA Puerto Rico', r: 'Board of directors', b: 'Latino leadership: chapter operations and processes.', href: null },
+      { t: 'ALPFA Puerto Rico', r: 'Vice President of Operations', b: 'Latino professional leadership: chapter operations, processes and governance.', href: null },
       { t: 'Ngen Energy', r: 'Co-founder & President · 2011–2015', b: 'Developed Puerto Rico’s first ethanol biorefinery, in Arecibo.', href: null },
     ],
   },
@@ -228,11 +219,6 @@ const en: Content = {
     eyebrow: 'Contact',
     title: 'Let’s talk',
     body: 'Talks, media, research or public policy collaboration.',
-  },
-  asesoria: {
-    t: 'Raising capital?',
-    b: 'I still help founders. Free tools and advisory live at Levanta.',
-    cta: 'Go to Levanta',
   },
   footer: 'Made in Puerto Rico.',
 }

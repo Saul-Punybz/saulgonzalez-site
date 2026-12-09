@@ -20,4 +20,4 @@ Meta: publicar a mediados de enero 2027. Rama: `rediseno-politica`. Producción 
 4. CV en PDF y sección charlas/medios.
 5. Policy brief en inglés.
 6. Sitemap y llms.txt hacia la tesis nueva.
-7. Rol exacto en ALPFA PR.
+7. ¿Quitar también /tools y el subdominio de Levanta? (Saul pidió sacar Levanta del sitio, 9 dic)

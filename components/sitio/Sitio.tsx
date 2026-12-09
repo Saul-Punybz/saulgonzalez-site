@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import type { Lang } from '@/lib/sitio/modelos'
-import { CONTENIDO, SOCIAL, LEVANTA_URL } from '@/lib/sitio/contenido'
+import { CONTENIDO, SOCIAL } from '@/lib/sitio/contenido'
 import { Nav, Reveal, Contador, Contacto } from './Cliente'
 import ModelosInfografia from './ModelosInfografia'
 import ChequeVsSilla from './ChequeVsSilla'
@@ -223,13 +223,6 @@ export default function Sitio({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        {/* ASESORÍA — tono bajo */}
-        <section className="sg-asesoria">
-          <div className="sg-wrap sg-asesoria-in">
-            <div><strong>{c.asesoria.t}</strong> <span>{c.asesoria.b}</span></div>
-            <a className="sg-btn sg-btn-text" href={LEVANTA_URL}>{c.asesoria.cta} →</a>
-          </div>
-        </section>
       </main>
 
       <footer className="sg-footer">

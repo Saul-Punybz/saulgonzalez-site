@@ -1,6 +1,6 @@
 # Rediseño saulgonzalez.pro → política pública (desde 9 dic 2026)
 
-Meta: publicar a mediados de enero 2027. Rama: `rediseno-politica`. Producción sigue con el sitio viejo hasta aprobación.
+Meta: publicar a mediados de enero 2027. Rama: `rediseno-politica`. **EN PRODUCCIÓN desde 10 dic 2026** (Saul aprobó). La rama se mergea a main antes de cada `vercel --prod`.
 
 ## Decisiones (9 dic)
 - Diseño: Expressive editorial (Fraunces + Roboto Flex). Paleta azul marino, naranja, gris y negro (10 dic). Tokens en `app/sitio.css` bajo `.sg`.
@@ -21,3 +21,8 @@ Meta: publicar a mediados de enero 2027. Rama: `rediseno-politica`. Producción 
 4. CV en PDF y sección charlas/medios.
 5. Policy brief en inglés.
 6. Revisar textos de /privacidad y /terminos.
+
+## Blog (10 dic)
+- Sección Blog en el inicio: posts con `featured: true`, primero los del idioma de la página.
+- 6 artículos nuevos (preview, falta OK para producción): propiedad-no-limosna, uso-los-incentivos-que-critico, si-no-llega-a-arecibo, no-soy-politico (ES); ownership-not-handouts-cooperative-ai, ai-governance-non-sovereign-economies (EN).
+- Posts viejos de consultoría (nearshore x2, act-60 tech stack, el-problema-que-resuelve-punybz) siguen en /blog; decidir si se quitan.

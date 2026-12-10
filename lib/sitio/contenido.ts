@@ -36,8 +36,8 @@ const es = {
   principio: {
     eyebrow: 'Un principio en discusión',
     title: '¿Libre para emprender y obligado a sostener?',
-    body: 'La idea: el Estado deja crear, competir y crecer, y a cambio se aporta a la infraestructura que permite que otros también lo hagan. ¿Es un buen trato?',
-    idea: '¿Se logra más dignidad con propiedad que con transferencias?',
+    body: 'Esta es una propuesta desde el capitalismo, no contra él: más dueños, más competencia y más gente con capital. La IA y los robots pueden ser ecualizadores que amplíen el potencial de todos. La pregunta es qué pasa si sus ganancias se quedan en unas pocas corporaciones muy grandes.',
+    idea: '¿De quién deben ser la IA y los robots: de unos pocos o de la humanidad?',
   },
   columnas: {
     eyebrow: 'Cuatro preguntas, un hilo',
@@ -73,8 +73,8 @@ const es = {
   },
   incentivos: {
     eyebrow: 'Interactivo',
-    title: '¿Incentivos con contrato?',
-    sub: 'Lo que el Estado deja de cobrar, ¿se queda trabajando aquí o se va? Cambia las condiciones y mira los números.',
+    title: '¿Qué es progreso?',
+    sub: '¿Cambia la foto de Puerto Rico según lo que decidimos contar? Mueve los pesos y mira los números.',
   },
   agenda: {
     eyebrow: 'Agenda de política pública',
@@ -153,8 +153,8 @@ const en: Content = {
   principio: {
     eyebrow: 'A principle under discussion',
     title: 'Free to build and bound to sustain?',
-    body: 'The idea: the state lets people create, compete and grow, and in return they contribute to the infrastructure that lets others do the same. Is that a fair deal?',
-    idea: 'Does ownership bring more dignity than transfers?',
+    body: 'This is a proposal from within capitalism, not against it: more owners, more competition and more people with capital. AI and robots can be equalizers that widen everyone’s potential. The question is what happens if their gains stay with a few very large corporations.',
+    idea: 'Who should AI and robots belong to: a few, or humanity?',
   },
   columnas: {
     eyebrow: 'Four questions, one thread',
@@ -190,8 +190,8 @@ const en: Content = {
   },
   incentivos: {
     eyebrow: 'Interactive',
-    title: 'Incentives with a contract?',
-    sub: 'Does the tax the state forgoes stay and work here, or leave? Change the terms and look at the numbers.',
+    title: 'What counts as progress?',
+    sub: 'Does the picture of Puerto Rico change with what we decide to count? Move the weights and look at the numbers.',
   },
   agenda: {
     eyebrow: 'Policy agenda',

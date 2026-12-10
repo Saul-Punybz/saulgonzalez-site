@@ -5,7 +5,7 @@ import { getAllPosts } from '@/lib/posts'
 import { Nav, Reveal, Contador, Contacto } from './Cliente'
 import ModelosInfografia from './ModelosInfografia'
 import ChequeVsSilla from './ChequeVsSilla'
-import SimuladorIncentivos from './SimuladorIncentivos'
+import QueEsProgreso from './QueEsProgreso'
 import HeroElias from './HeroElias'
 
 const ICONS: Record<string, JSX.Element> = {
@@ -153,15 +153,15 @@ export default function Sitio({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        {/* INCENTIVOS */}
-        <section className="sg-section sg-band-2">
+        {/* PROGRESO */}
+        <section id="progreso" className="sg-section sg-band-2">
           <div className="sg-wrap">
             <div className="sg-head sg-reveal">
               <p className="sg-eyebrow">{c.incentivos.eyebrow}</p>
               <h2>{c.incentivos.title}</h2>
               <p className="sg-lead">{c.incentivos.sub}</p>
             </div>
-            <SimuladorIncentivos lang={lang} />
+            <QueEsProgreso lang={lang} />
           </div>
         </section>
 

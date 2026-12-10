@@ -32,3 +32,9 @@ Meta: publicar a mediados de enero 2027. Rama: `rediseno-politica`. **EN PRODUCC
 - Contenido visible sin JS (`.js` en <html> antes de pintar), hreflang en sitemap, Person @id en artículos, OG generado por artículo (`app/blog/[slug]/opengraph-image.tsx`).
 - Al pasar a producción: ping IndexNow (llave en public/), reenviar sitemap en GSC y Bing, revisar Inspección de URL.
 - Hairline (21st.dev) necesita llave/cuenta de 21st.dev: pendiente de Saul.
+
+## Prototipo hero "Elias" (10 dic 2026)
+- Componente de 21st.dev en `components/ui/elias-author-hero.tsx` (deps: motion, lucide-react). Adaptado: `locale`, `lastScale` para apellidos largos, `a11y`, `href` por libro, `h-19` → `h-[76px]` (Tailwind 3).
+- Vista previa en `/prototipo/hero` (noindex, fuera del sitemap). Contenido en `components/sitio/HeroElias.tsx`; colores y letras en `app/prototipo/hero/hero.css`.
+- Foto recortada con Vision de macOS: `public/saul-recorte.webp`.
+- Pendiente: que Saul decida si reemplaza el hero del inicio.

@@ -29,8 +29,6 @@ const es = {
     body: 'He vendido, cobrado, hecho nómina y levantado capital desde Puerto Rico. Sé cómo funcionan los números para un negocio de aquí, y por eso sé qué pasa cuando una tecnología nueva los cambia: quién gana, quién paga y a quién deja afuera.',
     items: [
       { k: '15+ años', l: 'fundando y operando empresas en Puerto Rico' },
-      { k: 'Capital de riesgo', l: 'levantado desde la isla, sin redes heredadas' },
-      { k: '6 de 6', l: 'aceleradoras a las que apliqué, incluyendo Parallel18' },
       { k: 'Operaciones', l: 'COO de Puny.bz y VP de Operaciones de ALPFA Puerto Rico' },
     ],
     cierre: 'Diseño política pública con la calculadora en la mano: si no cuadra para el negocio pequeño ni para el hogar pobre, no es buena política.',
@@ -150,8 +148,6 @@ const en: Content = {
     body: 'I’ve sold, collected, made payroll and raised capital from Puerto Rico. I know how the numbers work for a local business, which is why I know what happens when a new technology changes them: who wins, who pays and who gets left out.',
     items: [
       { k: '15+ years', l: 'founding and running companies in Puerto Rico' },
-      { k: 'Venture capital', l: 'raised from the island, without inherited networks' },
-      { k: '6 of 6', l: 'accelerators I applied to, including Parallel18' },
       { k: 'Operations', l: 'COO of Puny.bz and VP of Operations at ALPFA Puerto Rico' },
     ],
     cierre: 'I design policy with a calculator in hand: if it doesn’t add up for the small business and the poor household, it isn’t good policy.',

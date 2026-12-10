@@ -26,3 +26,9 @@ Meta: publicar a mediados de enero 2027. Rama: `rediseno-politica`. **EN PRODUCC
 - Sección Blog en el inicio: posts con `featured: true`, primero los del idioma de la página.
 - 6 artículos nuevos (preview, falta OK para producción): propiedad-no-limosna, uso-los-incentivos-que-critico, si-no-llega-a-arecibo, no-soy-politico (ES); ownership-not-handouts-cooperative-ai, ai-governance-non-sovereign-economies (EN).
 - Posts viejos de consultoría (nearshore x2, act-60 tech stack, el-problema-que-resuelve-punybz) siguen en /blog; decidir si se quitan.
+
+## Visibilidad y pulido (10 dic)
+- Hallmark instalado (~/.agents/skills/hallmark). Lint estático aplicado (sin --render: no abrir navegador). Waivers: tokens viven en `.sg` (gate 48), sin sello (20), barra del simulador anima width (10a).
+- Contenido visible sin JS (`.js` en <html> antes de pintar), hreflang en sitemap, Person @id en artículos, OG generado por artículo (`app/blog/[slug]/opengraph-image.tsx`).
+- Al pasar a producción: ping IndexNow (llave en public/), reenviar sitemap en GSC y Bing, revisar Inspección de URL.
+- Hairline (21st.dev) necesita llave/cuenta de 21st.dev: pendiente de Saul.

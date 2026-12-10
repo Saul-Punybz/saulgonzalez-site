@@ -1,27 +1,27 @@
 ---
 title: "Quién usa la IA y quién se queda mirando: el acceso como nueva alfabetización"
-excerpt: "Saber usar la inteligencia artificial se va a parecer a saber leer. Si el acceso depende de tener buena señal, una computadora, inglés y un sobrino que sepa, Puerto Rico va a repartir esa ventaja igual que repartió todas las demás. Propongo tratarlo como infraestructura pública."
+excerpt: "¿Y si saber usar la inteligencia artificial llega a parecerse a saber leer? Si el acceso depende de tener buena señal, una computadora, inglés y un sobrino que sepa, Puerto Rico podría repartir esa ventaja como repartió otras. Una posición para discutir: tratarlo como infraestructura pública."
 date: "2026-12-10"
 tags: ["Política Pública", "Inteligencia Artificial", "Infraestructura Digital", "Alfabetización Digital", "Puerto Rico"]
 readTime: "15 min"
 featured: false
 ---
 
-Hay dos maneras de usar la inteligencia artificial (IA). Una es tenerla abierta en una pestaña. La otra es saber qué pedirle, poder pagarla, entender lo que contesta y poder reclamar cuando se equivoca. Casi todo el debate público habla de la primera. Yo quiero hablar de la segunda.
+Hay dos maneras de usar la inteligencia artificial (IA). Una es tenerla abierta en una pestaña. La otra es saber qué pedirle, poder pagarla, entender lo que contesta y poder reclamar cuando se equivoca. Casi todo el debate público habla de la primera. Aquí conviene discutir la segunda.
 
-Llevo más de quince años fundando y operando empresas en Puerto Rico, soy ingeniero eléctrico de la UPR Mayagüez y hoy soy COO de Puny.bz, una empresa que sirve a negocios pequeños. Ya escribí sobre [por qué el acceso no puede ser un privilegio](/blog/el-acceso-no-puede-ser-un-privilegio). Aquí voy más hondo, con datos, libros y países que ya lo intentaron.
+Escribo como COO de Puny.bz, una empresa que sirve a negocios pequeños. Ya escribí sobre [por qué el acceso no puede ser un privilegio](/blog/el-acceso-no-puede-ser-un-privilegio). Aquí se mira con datos, libros y países que ya lo intentaron.
 
 ## El tema
 
 La pregunta central es esta: **¿quién puede usar la IA de verdad en Puerto Rico y quién se queda mirando?** Pregunto quién puede incorporarla a su trabajo, a sus trámites y a su estudio sin pedir favores.
 
-Mi tesis cabe en una frase: saber usar la IA se va a parecer a saber leer, y por eso el acceso no se puede dejar a la suerte del mercado, hay que tratarlo como infraestructura pública. Es una opinión mía. Lo que sí es un hecho es que cada vez más trámites, empleos y negocios asumen que la persona del otro lado tiene buena conexión, un aparato adecuado y alguien que le explique cómo se usa.
+La posición contraria, en su mejor versión, dice que la IA se abaratará y se volverá más fácil de usar sin que el Estado intervenga, y que un programa público llegaría tarde y mal. La posición que defiendo es otra: es plausible que saber usar la IA se parezca a saber leer, y de ser así el acceso se parece más a una infraestructura pública que a un producto de mercado. Es una hipótesis, no un hecho. Lo que sí es un hecho es que cada vez más trámites, empleos y negocios asumen que la persona del otro lado tiene buena conexión, un aparato adecuado y alguien que le explique cómo se usa.
 
-Importa ahora porque la ventana para decidir todavía está abierta. Cuando una destreza se vuelve básica, quienes no la tienen pasan a ser "los que no califican".
+Importa discutirlo ahora porque la ventana para decidir parece seguir abierta. Cuando una destreza se vuelve básica, quienes no la tienen pasan a ser "los que no califican".
 
 ## El problema
 
-Primero lo bueno. Según el Censo de EE. UU., el porcentaje de hogares puertorriqueños con banda ancha (internet de alta velocidad) [subió de 56.2% a 76.7%](https://census.gov/library/stories/2025/05/puerto-rico-community-survey.html) entre los períodos 2014-2018 y 2019-2023. Es un avance real. Pero tener banda ancha en la casa dice poco sobre qué se puede hacer con ella.
+¿Cuánto de la brecha es de conexión, cuánto de aparatos y cuánto de destreza? Los números del Censo y del plan de equidad digital dan una primera respuesta. Primero lo bueno. Según el Censo de EE. UU., el porcentaje de hogares puertorriqueños con banda ancha (internet de alta velocidad) [subió de 56.2% a 76.7%](https://census.gov/library/stories/2025/05/puerto-rico-community-survey.html) entre los períodos 2014-2018 y 2019-2023. Es un avance real. Pero tener banda ancha en la casa dice poco sobre qué se puede hacer con ella.
 
 El borrador del Plan de Equidad Digital del Programa de Banda Ancha de Puerto Rico, que usa datos del Censo, dice que [cerca de una cuarta parte de los hogares no tiene ningún dispositivo para conectarse, contra menos de 7% en Estados Unidos](https://docs.pr.gov/files/Broadband/Digital%20Equity%20Plan/PRBP_EquityPlan%20-%20ESP.pdf). Solo 45% tiene computadora de escritorio o portátil, contra 79% en EE. UU. Y casi 24% depende únicamente de un teléfono inteligente, contra menos de 9%. Escribir una instrucción larga o revisar un documento que la IA redactó es incómodo en una pantalla pequeña.
 
@@ -31,7 +31,7 @@ También hay un mapa. El plan señala que en la región central hay municipios d
 
 ## A fondo
 
-Tres libros me ayudan a pensar esto, cada uno con una pieza distinta del rompecabezas. Para cada uno cuento qué acierta y dónde se queda corto.
+¿Qué han encontrado quienes estudian cómo la tecnología reparte beneficios? Tres libros aportan una pieza distinta del rompecabezas, y de cada uno digo qué acierta y dónde se queda corto.
 
 ### Acemoglu y Johnson: la tecnología no reparte sola
 
@@ -39,13 +39,13 @@ Tres libros me ayudan a pensar esto, cada uno con una pieza distinta del rompeca
 
 Lo que acierta es el mecanismo: la IA no tiene un destino fijo, la dirigen decisiones de gente con intereses. Puerto Rico casi nunca fabrica la tecnología. Si no tenemos voz en cómo se diseña, al menos podemos tenerla en cómo se compra, se enseña y se regula aquí.
 
-Pero Daniel Sarewitz, en [una reseña de Power and Progress](https://issues.org/power-progress-acemoglu-johnson-review-sarewitz/), señala que "elegir la dirección de la tecnología" nunca se define bien, que el propio libro admite que instituciones y poder limitan esas elecciones, y que las recomendaciones finales no salen de la teoría. Mi lectura es que tiene razón. Sin un contrapeso real, "redirigir la tecnología" es una frase bonita. Por eso mi propuesta pone a usuarios con asiento en la mesa.
+Pero Daniel Sarewitz, en [una reseña de Power and Progress](https://issues.org/power-progress-acemoglu-johnson-review-sarewitz/), señala que "elegir la dirección de la tecnología" nunca se define bien, que el propio libro admite que instituciones y poder limitan esas elecciones, y que las recomendaciones finales no salen de la teoría. Su objeción tiene peso: sin un contrapeso real, "redirigir la tecnología" queda en frase bonita. Por eso la propuesta que discuto pone a usuarios con asiento en la mesa, y queda abierto si eso basta.
 
 ### Eubanks: cuando el sistema automático decide quién merece
 
 **Virginia Eubanks, *Automating Inequality* (St. Martin's Press, 2018).** Estudia qué pasa cuando los pobres reciben servicios públicos mediante sistemas automáticos. En Indiana, [el estado contrató a IBM en 2006](https://issues.org/let-them-eat-efficiency/) para modernizar los beneficios: cambió trabajadores sociales por centros de llamadas y una solicitud en línea, y la gente que recibía ayuda se desplomó, incluso entre quienes seguían siendo elegibles. Según la [editorial](https://academic.macmillan.com/academictrade/9781250215789/automatinginequality), el estado negó un millón de solicitudes en tres años. Eubanks lo llama un ["asilo de pobres digital"](https://hls.harvard.edu/today/algorithms-and-their-unintended-consequences-for-the-poor) y pide pisos de apoyo para todos en vez de sistemas que deciden quién "merece" ayuda.
 
-Esto es lo que más me preocupa de ofrecer IA en servicios públicos: una solicitud rechazada por un sistema automático no tiene cara y casi nunca explica por qué. Por eso sostengo que todo despliegue de IA en lo público lleve una persona responsable al final de cada decisión.
+Este caso plantea la duda central de ofrecer IA en servicios públicos: una solicitud rechazada por un sistema automático no tiene cara y casi nunca explica por qué. Por eso la posición que defiendo es que todo despliegue de IA en lo público lleve una persona responsable al final de cada decisión.
 
 Una reseña en la [misma revista](https://issues.org/let-them-eat-efficiency/) nota que Eubanks no separa lo que hacen las personas de lo que hace la tecnología, y que no queda claro qué reformas concretas propone. Además, sus casos son Indiana, Los Ángeles y el condado de Allegheny. Ninguno se parece a un territorio, así que lo tomo como advertencia de método y no como pronóstico para Puerto Rico.
 
@@ -55,27 +55,27 @@ Una reseña en la [misma revista](https://issues.org/let-them-eat-efficiency/) n
 
 Van Dijk escribió en 2020, antes de que los asistentes de IA llegaran al público general. Su marco sirve, pero con la IA aparece una capa nueva: saber dudar de una respuesta que suena segura.
 
-### El razonamiento detrás de mi postura
+### El razonamiento detrás de esta postura
 
-Mi razonamiento se apoya en tres ideas que repito en otros textos, como [Propiedad, no limosna](/blog/propiedad-no-limosna). La primera es propiedad. Si la IA concentra valor, el acceso es la puerta de entrada a ser dueño de algo, aunque sea de tu propio trabajo.
+El razonamiento se apoya en tres ideas que repito en otros textos, como [Propiedad, no limosna](/blog/propiedad-no-limosna). La primera es propiedad. Si la IA concentra valor, el acceso es la puerta de entrada a ser dueño de algo, aunque sea de tu propio trabajo.
 
 La segunda es acceso en sentido estricto. No se mide por cobertura en un mapa, sino por quién puede usarla un martes cualquiera, con la señal que tiene, en el idioma que habla y sin que nadie le cobre un favor. La tercera es dignidad y respeto a la persona. Un sistema que obliga a depender de un pariente, de un vecino o de un funcionario para entender una herramienta que otros usan sin pensarlo, le quita autonomía a quien la necesita.
 
 ## Cómo lo han resuelto en otras partes del mundo
 
-Ningún país ha resuelto el acceso a la IA, porque es demasiado nuevo. Hay modelos cercanos: identificación y pagos digitales, servicios públicos conectados y dispositivos para estudiantes. De cada uno digo qué hicieron, qué resultó y dónde falla.
+¿Algún país ha resuelto el acceso a la IA? Ninguno todavía, porque es demasiado nuevo. Hay modelos cercanos: identificación y pagos digitales, servicios públicos conectados y dispositivos para estudiantes. De cada uno digo qué hicieron, qué resultó y dónde falla.
 
 ### India: rieles públicos abiertos, con costo humano
 
 India montó dos piezas. Primero, la identificación Aadhaar: la autoridad que la administra reporta [145.83 crore de números generados](https://uidai.gov.in/en/aadhaar-dashboard/enrollment-dashboard), unos 1,458 millones. Segundo, el sistema de pagos UPI, que procesa [más de 19,000 millones de transacciones al mes](https://www.imf.org/en/publications/fandd/issues/2025/09/indias-frictionless-payments-maria-peria), el mayor del mundo en tiempo real por volumen. Según el FMI (Fondo Monetario Internacional), la [interoperabilidad, o sea que las apps se hablen entre sí, impulsó la adopción](https://www.imf.org/en/publications/fintech-notes/issues/2025/06/25/growing-retail-digital-payments-the-value-of-interoperability-567814).
 
-El límite es doble. El mismo FMI advierte que [más de 95% de las transacciones pasan por solo tres apps](https://www.imf.org/en/publications/fandd/issues/2025/09/indias-frictionless-payments-maria-peria), de modo que un riel abierto puede terminar capturado por pocas empresas. Y el costo humano está documentado. Human Rights Watch reportó que comercios de raciones [negaron comida a familias elegibles](https://www.hrw.org/news/2018/01/13/india-identification-project-threatens-rights) por no tener Aadhaar o por fallar la huella digital. En un experimento aleatorio en 10 distritos con 15.1 millones de personas, [23% de los beneficiarios no tenía su Aadhaar vinculado y sus beneficios cayeron cerca de 10%, y 2.8% no recibió nada](https://www.ideasforindia.in/topics/poverty-inequality/balancing-corruption-and-exclusion-incorporating-aadhaar-into-pds.html), aunque la fuga de recursos también bajó. En 2018 el Tribunal Supremo [avaló Aadhaar para beneficios públicos, pero prohibió que empresas privadas lo exijan](https://globalfreedomofexpression.columbia.edu/cases/puttaswamy-v-union-of-india-ii). Mi lectura: los rieles abiertos funcionan, y una puerta obligatoria que falla la pagan los más pobres.
+El límite es doble. El mismo FMI advierte que [más de 95% de las transacciones pasan por solo tres apps](https://www.imf.org/en/publications/fandd/issues/2025/09/indias-frictionless-payments-maria-peria), de modo que un riel abierto puede terminar capturado por pocas empresas. Y el costo humano está documentado. Human Rights Watch reportó que comercios de raciones [negaron comida a familias elegibles](https://www.hrw.org/news/2018/01/13/india-identification-project-threatens-rights) por no tener Aadhaar o por fallar la huella digital. En un experimento aleatorio en 10 distritos con 15.1 millones de personas, [23% de los beneficiarios no tenía su Aadhaar vinculado y sus beneficios cayeron cerca de 10%, y 2.8% no recibió nada](https://www.ideasforindia.in/topics/poverty-inequality/balancing-corruption-and-exclusion-incorporating-aadhaar-into-pds.html), aunque la fuga de recursos también bajó. En 2018 el Tribunal Supremo [avaló Aadhaar para beneficios públicos, pero prohibió que empresas privadas lo exijan](https://globalfreedomofexpression.columbia.edu/cases/puttaswamy-v-union-of-india-ii). El caso de India sugiere que los rieles abiertos funcionan y que una puerta obligatoria que falla la pagan los más pobres.
 
 ### Estonia: datos una sola vez
 
 Su columna es X-Road, una plataforma que [conecta cientos de bases de datos públicas y privadas desde 2001](https://e-estonia.com/service/interoperability-services/) para que la persona dé sus datos una sola vez. [99% de los residentes tiene tarjeta de identidad](https://e-estonia.com/facts/), así que casi todos usan la misma credencial y no llevan el mismo papel de una oficina a otra.
 
-El límite es que digitalizar deja gente atrás. La Agencia de Derechos Fundamentales de la UE advierte que digitalizar servicios públicos [crea un riesgo de exclusión para las personas mayores](https://fra.europa.eu/en/publication/2023/older-people-digital-rights). Ese informe cubre a Europa en general, no solo a Estonia. Me quedo con la advertencia: hace falta una vía humana para quien no puede usar la pantalla.
+El límite es que digitalizar deja gente atrás. La Agencia de Derechos Fundamentales de la UE advierte que digitalizar servicios públicos [crea un riesgo de exclusión para las personas mayores](https://fra.europa.eu/en/publication/2023/older-people-digital-rights). Ese informe cubre a Europa en general, no solo a Estonia. La advertencia sugiere que hace falta una vía humana para quien no puede usar la pantalla.
 
 ### Uruguay: el aparato no bastó
 
@@ -85,7 +85,7 @@ Pero también hay un resultado incómodo: una [evaluación de 2014](https://www.
 
 ## Los números
 
-Las dos gráficas salen del Censo y del plan de equidad digital. Muestran el avance en conexión y la brecha de dispositivos frente a EE. UU. No prueban que tener más computadoras produzca más uso de la IA, ni que la brecha sea igual en todos los municipios, porque son promedios de toda la isla.
+¿Qué dicen los números y qué no pueden probar? Las dos gráficas salen del Censo y del plan de equidad digital. Muestran el avance en conexión y la brecha de dispositivos frente a EE. UU. No prueban que tener más computadoras produzca más uso de la IA, ni que la brecha sea igual en todos los municipios, porque son promedios de toda la isla.
 
 :::grafica Hogares con banda ancha en Puerto Rico
 2014-2018 | 56.2 | 56.2%
@@ -112,11 +112,11 @@ Lo que muestra la evidencia junta es un patrón. Con estándares abiertos y una 
 
 ## Cómo lo implementaría en Puerto Rico
 
-No se copia nada. Se toma un principio de cada modelo y se adapta. Lo que sigue es mi propuesta, no un plan aprobado, y la ordeno en pasos.
+¿Por dónde empezar y con qué reglas? No se copia nada. Se toma un principio de cada modelo y se adapta. Lo que sigue es una propuesta para discutir, no un plan aprobado, y se ordena en pasos.
 
 ### Empezar con un piloto en San Juan
 
-Propongo un piloto de dieciocho meses en San Juan. Mis razones: hay más población, más instituciones, más bibliotecas y escuelas, y cooperativas y universidades cerca que pueden acompañar y medir. Es el sitio más fácil para medir bien.
+Propongo discutir un piloto de dieciocho meses en San Juan. Las razones: hay más población, más instituciones, más bibliotecas y escuelas, y cooperativas y universidades cerca que pueden acompañar y medir. Es el sitio más fácil para medir bien.
 
 La limitación es obvia: San Juan no es el lugar con la peor brecha, porque la región central y las islas municipio tienen los números más duros. Por eso el piloto es el ensayo, no el plan. Si funciona, el segundo paso es llevarlo a los municipios con peor conexión, empezando por los que los datos señalan como más rezagados, con los ajustes que el piloto haya enseñado. El tercer paso es extenderlo al resto de la isla, con las bibliotecas, escuelas y cooperativas de cada municipio como sede. Cada fase se abre solo si la anterior cumplió metas publicadas.
 
@@ -146,13 +146,13 @@ Más sobre esto en [Por qué en Puerto Rico los planes mueren](/blog/por-que-en-
 
 **Ser isla.** Cuando pasó María, [96% de las antenas celulares estuvo fuera de servicio](https://www.gao.gov/assets/gao-21-297.pdf), según la Oficina de Rendición de Cuentas del Congreso. Regla: lo público tiene que funcionar con poca señal.
 
-**Poder concentrado, captura por élites y falta de visión conjunta.** Acemoglu y Johnson tienen razón en que sin contrapeso, nadie reparte. Regla: usuarios de municipios fuera del área metropolitana en la junta que decida, no solo consultados,.
+**Poder concentrado, captura por élites y falta de visión conjunta.** Acemoglu y Johnson sostienen que sin contrapeso los beneficios no se reparten. Regla: usuarios de municipios fuera del área metropolitana en la junta que decida, no solo consultados.
 
-Mi respuesta honesta sobre si tendría éxito: tiene posibilidad, pero no a escala de golpe. Un piloto en San Juan, con medición independiente y resultados publicados, es algo que Puerto Rico puede hacer bien. Si no funciona, se dice y se corrige.
+Si tendría éxito queda abierto. Los casos de otros países sugieren que tiene posibilidad, pero no a escala de golpe. Un piloto en San Juan, con medición independiente y resultados publicados, es algo que Puerto Rico podría hacer bien. Si no funciona, se dice y se corrige.
 
 ## Qué esperamos lograr
 
-Estos son los resultados que pondría por escrito antes de empezar. Los plazos son aproximados.
+¿Qué metas valdría la pena discutir y medir antes de empezar? Estas son candidatas, con plazos aproximados, y pueden cambiar si el piloto o las objeciones lo piden.
 
 - **Menos hogares sin dispositivo en la zona piloto.** Reducir a la mitad los hogares sin ningún aparato para conectarse entre los participantes del piloto de San Juan, medido con encuesta de línea base y encuesta final, en dieciocho meses.
 - **Personas que usan la IA con criterio.** Que al menos la mitad de quienes completen un taller puedan hacer una tarea real (una carta, una cotización, un trámite) y señalar un error en la respuesta de la IA, con prueba práctica a los tres meses.
@@ -161,6 +161,6 @@ Estos son los resultados que pondría por escrito antes de empezar. Los plazos s
 - **Datos abiertos y verificación independiente.** Una universidad que audite y un tablero público con metas, cifras y atrasos, cada seis meses.
 - **Una decisión informada sobre la expansión.** Al cierre del piloto, un informe que diga qué se amplía, qué se cambia y qué se descarta.
 
-El mejor argumento en contra está en Eubanks: poner más servicios públicos en manos de sistemas digitales puede hacerles más daño a los pobres, no menos. Y en Puerto Rico, con la experiencia de PRITS, la desconfianza es razonable. También puede ser que el mercado baje los precios y parte se resuelva sola. No lo descarto. Por eso las reglas van antes que el programa: persona al final de cada decisión, medición independiente, datos abiertos y un piloto acotado. Si el Estado no las cumple, no debería lanzar el sistema.
+El mejor argumento en contra está en Eubanks: poner más servicios públicos en manos de sistemas digitales puede hacerles más daño a los pobres, no menos. Y en Puerto Rico, con la experiencia de PRITS, la desconfianza es razonable. También puede ser que el mercado baje los precios y parte se resuelva sola. No lo descarto. Por eso la propuesta pone las reglas antes que el programa: persona al final de cada decisión, medición independiente, datos abiertos y un piloto acotado. Cambiaría de posición si la evaluación independiente del piloto no mostrara avances frente a un grupo de comparación, o si los precios bajaran por sí solos y cerraran la brecha de dispositivos.
 
-Dejar el acceso al azar también es una decisión, y ya sabemos quién gana con ella.
+Dejar el acceso al azar también es una decisión. ¿Qué dato falta para saber si el mercado, por sí solo, cierra esta brecha en Puerto Rico? Si tienes uno, discutámoslo.

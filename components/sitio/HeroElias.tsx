@@ -12,8 +12,8 @@ const PORTADA_AZUL = { cover: '#d9e2f0', type: '#14284b', spine: '#14284b' }
 const LIBROS_ES: NonNullable<EliasProps['books']> = [
   {
     label: 'Lo más reciente',
-    title: 'Propiedad, no limosna',
-    coverLines: ['Propie-', 'dad, no', 'limosna'],
+    title: '¿Un cheque o una silla en la mesa?',
+    coverLines: ['¿Cheque', 'o silla en', 'la mesa?'],
     topics: ['Cooperativas', 'IA'],
     art: 'sunrise',
     colors: PORTADA_NARANJA,
@@ -24,8 +24,8 @@ const LIBROS_ES: NonNullable<EliasProps['books']> = [
   },
   {
     label: 'También en el blog',
-    title: 'El acceso no puede ser un privilegio',
-    coverLines: ['El acceso', 'no es un', 'privilegio'],
+    title: '¿Puede el acceso dejar de ser un privilegio?',
+    coverLines: ['¿Acceso', 'o privi-', 'legio?'],
     topics: ['Acceso', 'IA'],
     art: 'days',
     colors: PORTADA_AZUL,

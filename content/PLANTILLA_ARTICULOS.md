@@ -91,3 +91,19 @@ Conserva el frontmatter tal cual (title, date, tags, featured, lang si existe). 
 - Prohibido apoyarse en autoridad personal: nada de "yo lo sé", "por eso sé", "lo sé porque", "vengo de", "he vendido/cobrado", "créanme". La experiencia de Saúl, si aparece, es contexto de una línea, nunca la prueba.
 - En vez de afirmar, pregunta y contesta con evidencia: "¿Construye país un incentivo sin contrato? En 2025, 14% de los decretos auditados...". Cada conclusión nombra el dato o el país que la sostiene.
 - Las propuestas se presentan como posición en el debate ("la posición que defiendo es...", "queda abierto si..."), no como certeza. Se dice qué evidencia haría cambiar de opinión.
+# Guía de voz para saulgonzalez.pro (decisión del autor, 10 dic 2026)
+
+El autor, Saúl González, rechazó frases como «Uso los incentivos que critico. Por eso sé dónde fallan.» y «No soy político. Vengo del lado de los números.» Sus palabras: "no puedes decir cosas así", "trátalo como un debate, como alguien filosofando", "no digas yo lo sé, sino los números y otros países", "que sea algo para hablar, discutirlo, analizar los números, ver noticias, qué es progreso".
+
+## Qué es el sitio
+Un lugar para conversar y discutir ideas de política pública sobre tecnología en Puerto Rico: se plantean preguntas, se miran los números, se comentan noticias y casos de otros países, y se discute qué cuenta como progreso. No es un manifiesto ni una hoja de vida.
+
+## Reglas
+1. **Nada de autoridad personal ni certezas de púlpito.** Prohibido: "yo sé", "por eso sé", "lo sé porque", "vengo de", "he vendido/cobrado/hecho nómina", "no soy político", "créanme", "la respuesta es", "lo que necesitamos", "la solución", lemas sentenciosos tipo eslogan. La experiencia del autor aparece solo como contexto breve y neutral (qué hace), nunca como prueba.
+2. **Preguntas antes que sentencias.** Los títulos y entradas plantean la pregunta en discusión. Ej.: en vez de "Las políticas que necesitamos" → "Seis políticas para discutir"; en vez de "Propiedad, no limosna" como veredicto → "¿Un cheque o una silla en la mesa?".
+3. **La evidencia carga el argumento.** Cada conclusión se apoya en un número con su fuente o en lo que hizo otro país, y se dice qué muestra y qué no prueba. Frases tipo: "los datos del DDEC muestran…", "en Irlanda…", "queda abierto si…".
+4. **Posiciones, no dogmas.** La propuesta del autor se presenta como una posición en el debate ("la posición que defiendo", "mi hipótesis", "propongo discutir"), se pone al lado de la mejor versión de la posición contraria, y se dice qué evidencia la haría cambiar.
+5. **Invitar a discutir.** Donde quepa: "¿Qué opinas?", "Discutámoslo", "¿Qué número falta aquí?". Sin exagerar: una invitación por sección como máximo.
+6. **Tono**: sereno, curioso, respetuoso con quien piensa distinto. Español de Puerto Rico claro. Sin jerga, sin superlativos, sin rayas largas (—), sin punto y coma.
+7. **No inventar.** No añadas cifras, citas, anécdotas ni hechos nuevos. No cambies ninguna cifra ni enlace existente. Si una frase de autoridad no se puede reescribir con evidencia que ya esté en el texto, conviértela en pregunta o quítala.
+8. Siguen vigentes: no mencionar Arecibo en artículos; pilotos en San Juan; no hablar de levantar capital; en artículos solo se nombra a Saúl y a Puny.bz.

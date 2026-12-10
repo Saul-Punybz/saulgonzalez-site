@@ -60,3 +60,16 @@
 .sg .sg-article a:focus-visible, .sg .sg-postcard:focus-visible { outline: 3px solid var(--sg-secondary); outline-offset: 3px; }
 .sg .sg-article h1, .sg .sg-article h2, .sg .sg-postcard h3 { text-wrap: balance; }
 @media (prefers-reduced-motion: reduce) { .sg .sg-article *, .sg .sg-postcard { transition: none !important; animation: none !important; } }
+
+/* Gráficas y tablas dentro de los artículos */
+.sg .sg-prose .sg-graf { margin: 2rem 0; padding: 1.3rem 1.4rem; border-radius: var(--sg-r-md); background: var(--sg-surface-1); }
+.sg .sg-prose .sg-graf-tit { font-family: var(--sg-font-display); font-weight: 800; font-size: 1.15rem; line-height: 1.25; margin-bottom: 1rem; color: var(--sg-on-surface); text-wrap: balance; }
+.sg .sg-prose .sg-graf-fila { display: grid; grid-template-columns: minmax(7rem, 34%) 1fr auto; align-items: center; gap: .7rem; margin-bottom: .55rem; font-size: .95rem; }
+.sg .sg-prose .sg-graf-et { line-height: 1.25; }
+.sg .sg-prose .sg-graf-pista { display: block; height: 1.1rem; border-radius: 999px; background: var(--sg-surface-3); overflow: hidden; }
+.sg .sg-prose .sg-graf-barra { display: block; height: 100%; border-radius: 999px; background: var(--sg-secondary); }
+.sg .sg-prose .sg-graf-val { font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sg .sg-prose .sg-graf-fuente { margin: .9rem 0 0; font-size: .85rem; opacity: .85; }
+.sg .sg-prose .sg-tabla { overflow-x: auto; margin-bottom: 1.4rem; }
+.sg .sg-prose .sg-tabla table { margin-bottom: 0; font-size: .95rem; }
+@media (max-width: 560px) { .sg .sg-prose .sg-graf-fila { grid-template-columns: 1fr auto; } .sg .sg-prose .sg-graf-et { grid-column: 1 / -1; } }

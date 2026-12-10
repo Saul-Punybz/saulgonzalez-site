@@ -5,6 +5,40 @@ import Image from 'next/image'
 import type { Metadata } from 'next'
 import { Reveal } from '@/components/sitio/Cliente'
 
+// Gráfica de barras sin JavaScript. Sintaxis en el .md:
+// :::grafica Título
+// Etiqueta | 76.7 | 76.7%        (etiqueta | número | texto que se muestra)
+// Fuente: texto o [enlace](url)
+// :::
+function graficaHtml(block: string): string {
+  const lines = block.split('\n').map(l => l.trim()).filter(Boolean)
+  const titulo = lines[0].replace(/^:::grafica\s*/, '')
+  let fuente = ''
+  const filas: { e: string; n: number; t: string }[] = []
+  for (const l of lines.slice(1)) {
+    if (l === ':::') continue
+    if (/^Fuente:/i.test(l) || /^Source:/i.test(l)) { fuente = l; continue }
+    const c = l.split('|').map(x => x.trim())
+    const n = parseFloat((c[1] ?? '').replace(/,/g, ''))
+    if (c.length >= 2 && !isNaN(n)) filas.push({ e: c[0], n, t: c[2] ?? c[1] })
+  }
+  const max = Math.max(...filas.map(f => f.n), 0) || 1
+  const barras = filas
+    .map(f => `<div class="sg-graf-fila"><span class="sg-graf-et">${f.e}</span><span class="sg-graf-pista"><span class="sg-graf-barra" style="width:${Math.max(2, (f.n / max) * 100).toFixed(1)}%"></span></span><span class="sg-graf-val">${f.t}</span></div>`)
+    .join('')
+  return `<figure class="sg-graf"><figcaption class="sg-graf-tit">${titulo}</figcaption>${barras}${fuente ? `<p class="sg-graf-fuente">${fuente}</p>` : ''}</figure>`
+}
+
+// Tabla de markdown: | a | b | con línea separadora |---|---|
+function tablaHtml(block: string): string {
+  const filas = block.split('\n').filter(l => l.trim().startsWith('|'))
+    .map(l => l.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim()))
+  const cuerpo = filas.filter(f => !f.every(c => /^:?-{2,}:?$/.test(c)))
+  if (!cuerpo.length) return ''
+  const [cab, ...resto] = cuerpo
+  return `<div class="sg-tabla"><table><thead><tr>${cab.map(c => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${resto.map(f => `<tr>${f.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+}
+
 function mdToHtml(md: string): string {
   return md
     .replace(/^### (.*$)/gm, '<h3>$1</h3>')
@@ -21,6 +55,8 @@ function mdToHtml(md: string): string {
     .map(block => {
       if (block.match(/^<(h[1-6]|ul|ol|blockquote|hr)/)) return block
       if (block.trim() === '') return ''
+      if (block.startsWith(':::grafica')) return graficaHtml(block)
+      if (/^\|.*\|\s*$/m.test(block.split('\n')[0])) return tablaHtml(block)
       return `<p>${block.replace(/\n/g, ' ')}</p>`
     })
     .filter(Boolean)

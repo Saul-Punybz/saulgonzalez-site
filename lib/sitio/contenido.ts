@@ -18,20 +18,20 @@ const es = {
   hero: {
     eyebrow: 'Saúl A. González · Puerto Rico',
     title: ['La inteligencia artificial ya llegó a Puerto Rico.', 'El acceso, todavía no.'],
-    sub: 'Trabajo en política pública y gobernanza de la tecnología para economías pequeñas y no soberanas, empezando por Puerto Rico y el Caribe. Vengo de vender y operar negocios, no de la política.',
+    sub: 'Trabajo en política pública y gobernanza de la tecnología para economías pequeñas y no soberanas, empezando por Puerto Rico y el Caribe. La pregunta no es si la IA llega, sino quién queda adentro cuando llega.',
     tag: 'Políticas hechas en Puerto Rico. Diseñadas para el mundo.',
     cta1: 'Lee la agenda',
     cta2: 'Juega con los modelos',
   },
   terreno: {
     eyebrow: 'Desde el terreno',
-    title: 'No soy político. Vengo del lado de los números.',
-    body: 'He vendido, cobrado y hecho nómina desde Puerto Rico. Sé cómo funcionan los números para un negocio de aquí, y por eso sé qué pasa cuando una tecnología nueva los cambia: quién gana, quién paga y a quién deja afuera.',
+    title: '¿Con los números de quién se diseña la política de la IA?',
+    body: 'Los negocios pequeños y medianos son el 93.2% de los establecimientos de Puerto Rico y el 44.8% del empleo privado (DDEC, 2024). Si una tecnología nueva cambia sus números, la discusión es quién gana, quién paga y a quién deja afuera. Esa cuenta rara vez está sobre la mesa cuando se escribe la política.',
     items: [
       { k: '15+ años', l: 'fundando y operando empresas en Puerto Rico' },
       { k: 'Operaciones', l: 'COO de Puny.bz y VP de Operaciones de ALPFA Puerto Rico' },
     ],
-    cierre: 'Diseño política pública con la calculadora en la mano: si no cuadra para el negocio pequeño ni para el hogar pobre, no es buena política.',
+    cierre: 'Una política que no cuadra para el negocio pequeño ni para el hogar pobre, ¿se puede llamar buena política? Que contesten los números, y lo que otros países ya probaron.',
   },
   principio: {
     eyebrow: 'El principio',
@@ -43,7 +43,7 @@ const es = {
     eyebrow: 'Cuatro columnas, un argumento',
     title: 'Del problema a la herramienta',
     items: [
-      { n: '01', rol: 'El problema', t: 'El Gap de Acceso e Inteligencia', b: 'El capital, los datos y la IA se concentran donde ya había poder. Mido ese gap y quién paga por él.' },
+      { n: '01', rol: 'El problema', t: 'El Gap de Acceso e Inteligencia', b: 'El capital, los datos y la IA se concentran donde ya había poder. ¿Cuánto mide ese gap, y quién paga por él?' },
       { n: '02', rol: 'El análisis crítico', t: 'Limitantes y Daños', b: 'La tecnología sin reglas no es neutral. Desplaza trabajo, extrae datos y decide sin rendir cuentas, sobre todo donde nadie la regula.' },
       { n: '03', rol: 'El principio de diseño', t: 'Accesibilidad', b: 'Si solo le sirve a quien ya estaba conectado, no es innovación. Es privilegio con mejor diseño.' },
       { n: '04', rol: 'La herramienta', t: 'Política Pública: propiedad, no limosna', b: 'El ingreso universal le da a la gente un cheque. Las cooperativas le dan una silla en la mesa.' },
@@ -59,7 +59,7 @@ const es = {
       { v: 1873, fmt: 'year', l: 'año en que comenzó el movimiento cooperativo en la isla', s: 'J. J. Ramírez, 2026' },
     ],
     hueco: 'Puerto Rico tiene la infraestructura cooperativa, pero no el puente hacia la IA. Ese hueco es la propuesta.',
-    ley60: { q: 'Uso los incentivos que critico. Por eso sé dónde fallan.', b: 'Puny.bz opera bajo Ley 60. Si digo que quien recibe libertad debe sostener lo compartido, me aplica a mí primero.' },
+    ley60: { q: '¿Un incentivo sin contrato construye país, o solo preserva capital?', b: 'En 2025, el 14% de los decretos de exportación de servicios auditados y el 22% de los de individuos inversionistas estaban en incumplimiento, según el DDEC. Irlanda recuperó unos €54.8 millones en subvenciones en diez años. Puny.bz opera bajo Ley 60: la pregunta también nos toca.' },
   },
   modelos: {
     eyebrow: 'Interactivo',
@@ -112,7 +112,7 @@ const es = {
       'Me crié en Arecibo y estudié en escuela pública. Me formé en Ingeniería Eléctrica en la Universidad de Puerto Rico en Mayagüez.',
       'Llevo más de quince años fundando y operando empresas desde Puerto Rico: una biorefinería de etanol, startups de mercados locales y hoy Puny.bz.',
       'Hoy también soy Vicepresidente de Operaciones de ALPFA Puerto Rico. Mi oficio es que los sistemas funcionen: procesos, logística, presupuesto y gente.',
-      'Esa experiencia es la base de mi trabajo en política pública: sé dónde fallan los incentivos porque los uso, y sé quién se queda afuera porque estuve afuera.',
+      'Esa experiencia es el punto de partida, no el argumento. El argumento lo ponen los números y lo que otros países ya probaron.',
     ],
     cv: 'Descargar CV (PDF)',
     story: 'Lee la historia completa',
@@ -136,20 +136,20 @@ const en: Content = {
   hero: {
     eyebrow: 'Saúl A. González · Puerto Rico',
     title: ['Artificial intelligence has arrived in Puerto Rico.', 'Access hasn’t.'],
-    sub: 'I work on public policy and technology governance for small, non-sovereign economies, starting with Puerto Rico and the Caribbean. I come from selling and operating businesses, not from politics.',
+    sub: 'I work on public policy and technology governance for small, non-sovereign economies, starting with Puerto Rico and the Caribbean. The question is not whether AI arrives, but who is inside when it does.',
     tag: 'Policy built in Puerto Rico. Designed for the world.',
     cta1: 'Read the agenda',
     cta2: 'Play with the models',
   },
   terreno: {
     eyebrow: 'From the ground',
-    title: 'I’m not a politician. I come from the numbers side.',
-    body: 'I’ve sold, collected and made payroll from Puerto Rico. I know how the numbers work for a local business, which is why I know what happens when a new technology changes them: who wins, who pays and who gets left out.',
+    title: 'Whose numbers shape AI policy?',
+    body: 'Small and mid-sized businesses are 93.2% of Puerto Rico’s establishments and 44.8% of private employment (DDEC, 2024). When a new technology changes their numbers, the debate is who wins, who pays and who gets left out. That arithmetic is rarely on the table when policy is written.',
     items: [
       { k: '15+ years', l: 'founding and running companies in Puerto Rico' },
       { k: 'Operations', l: 'COO of Puny.bz and VP of Operations at ALPFA Puerto Rico' },
     ],
-    cierre: 'I design policy with a calculator in hand: if it doesn’t add up for the small business and the poor household, it isn’t good policy.',
+    cierre: 'If a policy doesn’t add up for the small business or the poor household, can we call it good policy? Let the numbers answer, along with what other countries have already tried.',
   },
   principio: {
     eyebrow: 'The principle',
@@ -161,7 +161,7 @@ const en: Content = {
     eyebrow: 'Four pillars, one argument',
     title: 'From the problem to the tool',
     items: [
-      { n: '01', rol: 'The problem', t: 'The Access & Intelligence Gap', b: 'Capital, data and AI concentrate where power already was. I study that gap and who pays for it.' },
+      { n: '01', rol: 'The problem', t: 'The Access & Intelligence Gap', b: 'Capital, data and AI concentrate where power already was. How wide is that gap, and who pays for it?' },
       { n: '02', rol: 'The critique', t: 'Limits & Harms', b: 'Unregulated technology isn’t neutral. It displaces work, extracts data and makes unaccountable decisions, especially where no one governs it.' },
       { n: '03', rol: 'The design principle', t: 'Accessibility', b: 'If it only works for those already connected, it isn’t innovation. It’s privilege with better design.' },
       { n: '04', rol: 'The tool', t: 'Public Policy: ownership, not handouts', b: 'Universal basic income gives people a check. Cooperatives give them a seat at the table.' },
@@ -177,7 +177,7 @@ const en: Content = {
       { v: 1873, fmt: 'year', l: 'year the island’s cooperative movement began', s: 'J. J. Ramírez, 2026' },
     ],
     hueco: 'Puerto Rico has the cooperative infrastructure, but not the bridge to AI. That gap is the proposal.',
-    ley60: { q: 'I use the incentives I criticize. That’s how I know where they fail.', b: 'Puny.bz operates under Puerto Rico’s Act 60. If I say those who receive freedom must sustain what’s shared, it applies to me first.' },
+    ley60: { q: 'Does an incentive without a contract build a country, or just preserve capital?', b: 'In 2025, 14% of audited export-services decrees and 22% of individual-investor decrees were out of compliance, according to Puerto Rico’s DDEC. Ireland clawed back about €54.8 million in grants over ten years. Puny.bz operates under Act 60: the question applies to us too.' },
   },
   modelos: {
     eyebrow: 'Interactive',
@@ -230,7 +230,7 @@ const en: Content = {
       'I grew up in Arecibo and went to public school. I trained in Electrical Engineering at the University of Puerto Rico at Mayagüez.',
       'I’ve spent more than fifteen years founding and running companies from Puerto Rico: an ethanol biorefinery, local-market startups and now Puny.bz.',
       'I also serve as Vice President of Operations at ALPFA Puerto Rico. My craft is making systems work: processes, logistics, budget and people.',
-      'That experience grounds my policy work: I know where incentives fail because I use them, and I know who gets left out because I was left out.',
+      'That experience is the starting point, not the argument. The argument comes from the numbers and from what other countries have already tried.',
     ],
     cv: 'Download CV (PDF)',
     story: 'Read the full story (Spanish)',

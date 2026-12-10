@@ -1,6 +1,6 @@
 ---
 title: "¿Incentivos sin contrato? Lo que dicen los números y lo que hacen otros países"
-excerpt: "Puny.bz opera bajo Ley 60. Lo digo primero porque es la base del argumento: un incentivo sin contrato premia preservar capital, no construir país."
+excerpt: "¿Debe un incentivo contributivo venir con metas medibles de reinversión, empleo y conocimiento? Los datos del DDEC y los casos de Irlanda y de los estados de EE. UU. dan material para discutirlo."
 date: "2026-12-10"
 tags: ["Política Pública", "Act 60", "Incentivos", "Puerto Rico", "Emprendimiento"]
 readTime: "6 min"

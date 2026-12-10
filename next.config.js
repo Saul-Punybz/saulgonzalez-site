@@ -22,6 +22,15 @@ const securityHeaders = [
 ]
 
 const nextConfig = {
+  // Levanta se eliminó (dic 2026): las URLs viejas van al inicio en vez de dar 404.
+  async redirects() {
+    return [
+      { source: '/tools', destination: '/', permanent: true },
+      { source: '/tools/:path*', destination: '/', permanent: true },
+      { source: '/levanta', destination: '/', permanent: true },
+      { source: '/terminos', destination: '/privacidad', permanent: true },
+    ]
+  },
   async headers() {
     return [{ source: '/(.*)', headers: securityHeaders }]
   },

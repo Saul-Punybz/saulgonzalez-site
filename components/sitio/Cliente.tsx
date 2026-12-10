@@ -37,7 +37,7 @@ export function TemaBoton({ lang }: { lang: Lang }) {
   )
 }
 
-export function Nav({ lang, c }: { lang: Lang; c: Content }) {
+export function Nav({ lang, c, base = '' }: { lang: Lang; c: Content; base?: string }) {
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
   useEffect(() => {
@@ -54,7 +54,7 @@ export function Nav({ lang, c }: { lang: Lang; c: Content }) {
       <div className="sg-wrap sg-nav-in">
         <Link href={lang === 'es' ? '/' : '/en'} className="sg-nav-brand">Saúl A. González</Link>
         <nav className={`sg-nav-links ${open ? 'is-open' : ''}`} aria-label={lang === 'es' ? 'Secciones' : 'Sections'}>
-          {links.map(([h, l]) => <a key={h} href={h} onClick={() => setOpen(false)}>{l}</a>)}
+          {links.map(([h, l]) => <a key={h} href={base + h} onClick={() => setOpen(false)}>{l}</a>)}
         </nav>
         <div className="sg-nav-actions">
           <Link href={lang === 'es' ? '/en' : '/'} className="sg-nav-lang" hrefLang={lang === 'es' ? 'en' : 'es'} aria-label={c.nav.otherLabel}>{c.nav.other}</Link>
@@ -117,7 +117,7 @@ export function Contacto({ lang }: { lang: Lang }) {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ name: f.name, email: f.email, company: f.company, service: `Política pública · ${f.kind}`, stage: lang, message: f.message, _hp: hp, _ts: ts.current, referrer: document.referrer }),
       })
-    } catch { /* el envío falla en silencio igual que el form de Levanta */ }
+    } catch { /* si falla la red, igual confirmamos; el servidor ya registra */ }
     setSt('ok')
   }
   if (st === 'ok') return <div className="sg-card sg-contact-ok" role="status"><p className="sg-display">{T.ok}</p></div>

@@ -1,33 +1,44 @@
-# Levanta — Kit para levantar capital sin regalar tu empresa
+# Saúl A. González
 
-> Herramientas gratis en español para founders que están levantando capital: genera documentos,
-> calcula tu dilución, arma tu dataroom y detecta cláusulas predatorias. Vive en saulgonzalez.pro.
-> Creado por Saúl A. González, founder que levantó $150K con un SAFE y hoy levanta una pre-seed
-> de $1.2M por equity.
+> Política pública y gobernanza de la tecnología para economías pequeñas y no soberanas, empezando por Puerto Rico y el Caribe.
+> Viene del ecosistema de startups y negocios: ha vendido, operado y levantado capital desde Puerto Rico. COO de Puny.bz y Vicepresidente de Operaciones de ALPFA Puerto Rico.
+> Public policy and technology governance for small, non-sovereign economies. English version: https://saulgonzalez.pro/en
 
-## Herramientas (gratis, en español)
+## Tesis
 
-- [Generador de SAFE](https://saulgonzalez.pro/tools/generador-safe): formulario → tu SAFE completo en Word y PDF, sobre la plantilla post-money de Y Combinator, con 9 cláusulas opcionales y alertas de riesgo.
-- [Generador de nota convertible](https://saulgonzalez.pro/tools/generador-nota-convertible): convertible note lista para firmar, con interés, vencimiento, cap y discount.
-- [Checklist de dataroom](https://saulgonzalez.pro/tools/checklist-dataroom): lo que un inversor pide antes de firmar; marca, mide y exporta tu resumen.
-- [Calculadora de dilución](https://saulgonzalez.pro/tools/calculadora-dilucion): monto + valuación → cuánto equity entregas y tu cap table después.
-- [Calculadora de SAFE](https://saulgonzalez.pro/tools/calculadora-safe): cap + discount → precio de conversión y ownership real.
-- [Simulador de cap table](https://saulgonzalez.pro/tools/simulador-cap-table): añade rondas y mira cómo se diluye tu ownership hasta la Serie A.
-- [Calculadora de runway](https://saulgonzalez.pro/tools/calculadora-runway): caja ÷ burn → meses de pista y cuándo empezar a levantar.
-- [Red-flags de term sheet](https://saulgonzalez.pro/tools/red-flags-term-sheet): marca las cláusulas de tu term sheet y detecta las predatorias, con su gravedad y cómo negociarlas.
+- Principio: Libre para emprender. Obligado a sostener.
+- Idea central: dignidad por propiedad, no por transferencia.
+- Cuatro columnas: el gap de acceso e inteligencia; limitantes y daños; accesibilidad ("si no llega a Arecibo, no es innovación"); política pública: propiedad, no limosna.
+- Propuesta: propiedad cooperativa de datos, plataformas y capital. Puerto Rico tiene 1,161,760 socios de cooperativas (COSSEC, 2do trimestre 2025).
 
-## Temas que cubre
+## Agenda de política pública
 
-- SAFE (Simple Agreement for Future Equity): qué es, valuation cap, discount, MFN, post-money, cuándo usarlo.
-- Alternativas al SAFE: nota convertible, KISS, ronda con precio (priced), revenue-based, capital no-dilutivo, capital de diáspora.
-- Dataroom: qué es, qué debe contener, cómo organizarlo para acelerar el cierre.
-- Term sheet: cláusulas predatorias (liquidation preference, participating, full-ratchet, redemption, drag-along, board control).
-- Estructura: Delaware C-Corp, founders agreement, shareholder agreement, vesting.
+1. Incentivos con contrato (reinversión local, empleo, transferencia de conocimiento).
+2. Capital para quien no tiene abolengo.
+3. Propiedad cooperativa de datos e IA.
+4. Infraestructura digital como bien común.
+5. Gobernanza de IA para economías no soberanas.
+6. Emprendimiento para el próximo siglo.
 
-## Asesoría
+## Interactivos
 
-- Orientación 1:1 de fundraising, dataroom listo para inversor y elección de vehículo: https://saulgonzalez.pro/#servicios
+- Cinco formas de repartir lo que produce la IA (UBI, servicios universales, garantía de empleo, fondo ciudadano, cooperativa): https://saulgonzalez.pro/#modelos
+- El cheque o la silla (modelo ilustrativo): https://saulgonzalez.pro
+- Incentivos con contrato (modelo ilustrativo): https://saulgonzalez.pro
 
-## Aviso
+## Escritos
 
-Todas las herramientas son educativas — no constituyen consejo legal ni de inversión. Revisa cualquier documento con un abogado antes de firmar.
+- [What Act 60 Service Businesses Get Wrong About Their Tech Stack](https://saulgonzalez.pro/blog/act-60-businesses-tech-stack)
+- [¿Estamos construyendo sobre el hype? Sin estructura, data y estrategia, la IA no funciona](https://saulgonzalez.pro/blog/construyendo-sobre-el-hype)
+- [No llegué solo: la historia detrás de lo que estoy construyendo](https://saulgonzalez.pro/blog/de-arecibo-a-parallel18)
+- [El problema que resuelve Puny.bz — y por qué sin infraestructura, la IA no resuelve nada](https://saulgonzalez.pro/blog/el-problema-que-resuelve-punybz)
+- [Lo que las pequeñas empresas realmente necesitan vs. lo que les venden](https://saulgonzalez.pro/blog/lo-que-las-pequenas-empresas-necesitan)
+- [Nearshore Development from Puerto Rico: The Legal Difference Nobody Explains](https://saulgonzalez.pro/blog/nearshore-puerto-rico-legal-difference)
+- [Puerto Rico vs. LATAM vs. Offshore: The Real Math for US Companies](https://saulgonzalez.pro/blog/nearshore-puerto-rico-vs-latam-vs-offshore)
+- [Puerto Rico tiene capital. Pero no es para ti.](https://saulgonzalez.pro/blog/puerto-rico-tiene-capital-pero-no-es-para-ti)
+
+## Contacto
+
+- https://saulgonzalez.pro/#contacto
+- LinkedIn: https://www.linkedin.com/in/saulgonzalez11
+- X: https://x.com/buscasaul

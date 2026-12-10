@@ -37,7 +37,7 @@ export const MODELOS: Modelo[] = [
     idea: { es: 'Un cheque periódico, igual para todos, sin condiciones.', en: 'A regular cash payment, equal for everyone, no strings attached.' },
     queRecibes: { es: 'Un cheque', en: 'A check' },
     fuerte: { es: 'Libertad de elegir, poca burocracia, quita el estigma de pedir ayuda.', en: 'Freedom of choice, little bureaucracy, removes the stigma of asking for help.' },
-    debil: { es: 'Caro a escala y no cambia quién es dueño de lo que produce el valor. El ingreso sin propiedad mantiene a la gente como dependiente, no como dueña.', en: 'Expensive at scale and does not change who owns what produces value. Income without ownership keeps people dependent, not owners.' },
+    debil: { es: 'Es caro a escala y no cambia quién es dueño de lo que produce el valor. Queda abierto si el ingreso sin propiedad deja a la gente dependiente en vez de dueña.', en: 'Expensive at scale and does not change who owns what produces value. It remains open whether income without ownership leaves people dependent rather than owners.' },
     puntos: { propiedad: 1, costo: 1, control: 2, ia: 2, evidencia: 3 },
     evidencia: [
       { texto: { es: 'Finlandia (2017–2018): 2,000 personas desempleadas recibieron €560 al mes. Mejoró el bienestar; el efecto en empleo fue pequeño.', en: 'Finland (2017–2018): 2,000 unemployed people received €560 a month. Well-being improved; the employment effect was small.' }, fuente: 'Kela / STM Finlandia', url: 'https://stm.fi/en/-/perustulokokeilun-tulokset-tyollisyysvaikutukset-vahaisia-toimeentulo-ja-psyykkinen-terveys-koettiin-paremmaksi' },
@@ -92,8 +92,8 @@ export const MODELOS: Modelo[] = [
     corto: { es: 'Co-op', en: 'Co-op' },
     idea: { es: 'Las comunidades son dueñas de los datos, las plataformas y el capital que generan valor. Un socio, un voto.', en: 'Communities own the data, platforms and capital that create value. One member, one vote.' },
     queRecibes: { es: 'Una silla en la mesa', en: 'A seat at the table' },
-    fuerte: { es: 'Es lo único de la lista que cambia quién es dueño. Puerto Rico ya tiene la infraestructura: un tercio de la población es socia de una cooperativa.', en: 'The only option here that changes who owns. Puerto Rico already has the infrastructure: a third of the population co-owns a cooperative.' },
-    debil: { es: 'Crecer sin perder el control democrático es difícil: las cooperativas de ahorro y crédito pasaron de 108 en 2022 a 91 en marzo de 2026 (COSSEC). Y casi no existen en IA.', en: 'Growing without losing democratic control is hard: credit unions fell from 108 in 2022 to 91 in March 2026 (COSSEC). And they are nearly absent from AI.' },
+    fuerte: { es: 'Es la única opción de la lista que apunta a cambiar quién es dueño. Puerto Rico ya tiene la infraestructura: un tercio de la población es socia de una cooperativa.', en: 'The only option here that aims to change who owns. Puerto Rico already has the infrastructure: a third of the population co-owns a cooperative.' },
+    debil: { es: 'Crecer sin perder el control democrático es difícil: las cooperativas de ahorro y crédito pasaron de 108 en 2022 a 91 en marzo de 2026 (COSSEC). Y casi no aparecen en IA.', en: 'Growing without losing democratic control is hard: credit unions fell from 108 in 2022 to 91 in March 2026 (COSSEC). And they are nearly absent from AI.' },
     puntos: { propiedad: 5, costo: 4, control: 5, ia: 4, evidencia: 3 },
     evidencia: [
       { texto: { es: 'Puerto Rico: 1,161,760 socios de cooperativas (COSSEC, 2do trimestre 2025). Movimiento desde 1873.', en: 'Puerto Rico: 1,161,760 cooperative members (COSSEC, Q2 2025). A movement dating to 1873.' }, fuente: 'COSSEC / Primera Hora', url: 'https://www.primerahora.com/noticias/puerto-rico/notas/cooperativas-en-la-isla-cuentan-con-mas-socios-ahora-que-hace-cuatro-anos/' },

@@ -34,7 +34,7 @@ const UI = {
         : `Sin contrato, de cada $100 que el Estado deja de cobrar, $${x} se quedan trabajando aquí.`,
     sumNote: 'La suma de los tres términos no pasa de 100%.',
     caption:
-      'Modelo ilustrativo. Las tasas son supuestos editables, no asesoría contributiva; los porcentajes de reinversión son el tipo de condición que propongo, no la ley vigente.',
+      'Modelo ilustrativo. Las tasas son supuestos editables, no asesoría contributiva; los porcentajes de reinversión son el tipo de condición que se propone discutir, no la ley vigente.',
     locale: 'es-PR',
   },
   en: {
@@ -63,7 +63,7 @@ const UI = {
         : `With no contract, of every $100 the state forgoes, $${x} stays here, working.`,
     sumNote: 'The three terms add up to at most 100%.',
     caption:
-      'Illustrative model. Rates are editable assumptions, not tax advice; the reinvestment percentages are the kind of condition I propose, not current law.',
+      'Illustrative model. Rates are editable assumptions, not tax advice; the reinvestment percentages are the kind of condition proposed for discussion, not current law.',
     locale: 'en-US',
   },
 } as const;

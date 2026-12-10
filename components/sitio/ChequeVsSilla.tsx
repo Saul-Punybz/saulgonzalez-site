@@ -9,7 +9,7 @@ type Key = keyof Shares;
 
 const UI = {
   es: {
-    eyebrow: 'El cheque o la silla',
+    eyebrow: '¿Cheque o silla?',
     title: 'El mismo presupuesto, tres destinos',
     lead: 'Un cheque te da efectivo. Una cooperativa te da una silla en la mesa. Reparte el mismo dinero público y mira qué le queda a un hogar.',
     budget: 'Presupuesto por persona al año',
@@ -49,7 +49,7 @@ const UI = {
     source: 'Ian Gough vía UNESCO Inclusive Policy Lab',
   },
   en: {
-    eyebrow: 'The check or the seat',
+    eyebrow: 'Check or seat?',
     title: 'The same budget, three destinations',
     lead: 'A check gives you cash. A cooperative gives you a seat at the table. Split the same public money and see what a household is left with.',
     budget: 'Budget per person per year',

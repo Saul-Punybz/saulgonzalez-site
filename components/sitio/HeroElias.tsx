@@ -122,7 +122,7 @@ const COPIA = {
       seal: 'S',
       sealing: 'Sellada para mañana',
       messages: [
-        '¿Y si cada incentivo viniera con contrato: reinversión local, empleo y conocimiento?',
+        '¿Y si la IA y los robots ampliaran el potencial de todos, no solo de unos pocos?',
         '¿Y si las comunidades fueran dueñas de los datos y las plataformas que generan valor?',
         '¿Y si la conectividad llegara a todos, no solo a quien ya tenía señal?',
         '¿Y si escribiéramos nuestras propias reglas de IA, aunque no escribamos las globales?',
@@ -162,7 +162,7 @@ const COPIA = {
       seal: 'S',
       sealing: 'Sealed for tomorrow',
       messages: [
-        'What if every incentive came with a contract: local reinvestment, jobs and knowledge?',
+        'What if AI and robots expanded everyone’s potential, not just that of a few?',
         'What if communities owned the data and platforms that create value?',
         'What if connectivity reached everyone, not just those who already had a signal?',
         'What if we wrote our own AI rules, even if we don’t write the global ones?',

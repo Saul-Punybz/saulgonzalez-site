@@ -60,3 +60,8 @@ Meta: publicar a mediados de enero 2027. Rama: `rediseno-politica`. **EN PRODUCC
 - Rama `rediseno-politica`: los 14 artículos con plantilla de 7 secciones, gráficas, pasada de voz y sin nombrar la empresa. **Sin publicar**; esperan el "publica" de Saúl. Los artículos en vivo siguen siendo las versiones cortas con la voz anterior.
 - Reglas nuevas en `content/PLANTILLA_ARTICULOS.md`: voz de debate; Puny.bz solo en la bio; Arecibo fuera; pilotos en San Juan.
 - Abierto: ¿la tarjeta de Puny.bz en "Proyectos" se queda?; ¿se quita Arecibo de la bio?; posts viejos de negocios siguen nombrando la empresa.
+
+## 10 dic 2026, tarde: portada en producción
+- En producción (`main`): interactivo «¿Qué es progreso?» (cinco ejes, `lib/sitio/progreso.ts`), sección del principio con el marco capitalista y de equidad, y la carta del hero sin la línea de incentivos (ahora: la IA y los robots como ecualizadores).
+- Sigue solo en la rama `rediseno-politica`: los 14 artículos reescritos (plantilla de siete secciones, gráficas, voz de debate). Suben juntos cuando Saul diga «publica».
+- Por decidir: el «libro» del hero «¿Incentivos sin contrato?» y la política 1 de la agenda «Incentivos con contrato».

@@ -1,5 +1,5 @@
 ---
-title: "Uso los incentivos que critico. Por eso sé dónde fallan."
+title: "¿Incentivos sin contrato? Lo que dicen los números y lo que hacen otros países"
 excerpt: "Puny.bz opera bajo Ley 60. Lo digo primero porque es la base del argumento: un incentivo sin contrato premia preservar capital, no construir país."
 date: "2026-12-10"
 tags: ["Política Pública", "Act 60", "Incentivos", "Puerto Rico", "Emprendimiento"]

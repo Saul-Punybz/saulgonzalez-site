@@ -1,5 +1,5 @@
 ---
-title: "No soy político. Vengo del lado de los números."
+title: "¿Con los números de quién se diseña la política de la IA?"
 excerpt: "He vendido, cobrado y hecho nómina desde Puerto Rico. Por eso escribo de política pública e IA: sé cómo se ven los números de un negocio pequeño y de un hogar pobre cuando llega la automatización."
 date: "2026-12-10"
 tags: ["Política Pública", "Inteligencia Artificial", "Negocios Pequeños", "Economía", "Puerto Rico"]

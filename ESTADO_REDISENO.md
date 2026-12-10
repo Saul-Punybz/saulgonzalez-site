@@ -65,3 +65,8 @@ Meta: publicar a mediados de enero 2027. Rama: `rediseno-politica`. **EN PRODUCC
 - En producción (`main`): interactivo «¿Qué es progreso?» (cinco ejes, `lib/sitio/progreso.ts`), sección del principio con el marco capitalista y de equidad, y la carta del hero sin la línea de incentivos (ahora: la IA y los robots como ecualizadores).
 - Sigue solo en la rama `rediseno-politica`: los 14 artículos reescritos (plantilla de siete secciones, gráficas, voz de debate). Suben juntos cuando Saul diga «publica».
 - Por decidir: el «libro» del hero «¿Incentivos sin contrato?» y la política 1 de la agenda «Incentivos con contrato».
+
+## 10 dic 2026, noche: glosario en producción
+- En producción: glosario interactivo (`lib/sitio/glosario.ts`, 40 términos es/en; `components/sitio/Glosario.tsx`), sección `#glosario` en la portada (8 términos) y páginas `/glosario` y `/en/glossary` con JSON-LD `DefinedTermSet`.
+- Franja animada de gente (`components/ui/skiper39.tsx`, gsap). El sprite se carga desde el CDN de 21st.dev (no está en el repo). Crédito visible a Open Peeps y Skiper UI: lo exige la licencia gratis.
+- Ningún término lleva enlace de fuente ni cifras. Pendiente: que Saul lo vea en pantalla.

@@ -1,5 +1,5 @@
 ---
-title: "Si no llega a Arecibo, no es innovación"
+title: "El acceso no puede ser un privilegio"
 excerpt: "La inteligencia artificial ya llegó a Puerto Rico. El acceso, todavía no. Si una tecnología solo funciona para quien ya tenía señal, inglés y tarjeta de crédito, no es innovación: es privilegio con mejor diseño."
 date: "2026-12-10"
 tags: ["Política Pública", "Accesibilidad", "Inteligencia Artificial", "Infraestructura Digital", "Puerto Rico"]
@@ -13,7 +13,7 @@ Lo digo desde Arecibo. Me crié allí, estudié en escuela pública y después m
 
 Por eso tengo una regla sencilla para medir cualquier tecnología, cualquier programa de gobierno y cualquier promesa de innovación:
 
-**Si no llega a Arecibo, no es innovación. Es privilegio con mejor diseño.**
+**Si solo le sirve a quien ya estaba conectado, no es innovación. Es privilegio con mejor diseño.**
 
 ## Arecibo no es un pueblo. Es una prueba.
 

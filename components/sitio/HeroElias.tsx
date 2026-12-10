@@ -24,15 +24,15 @@ const LIBROS_ES: NonNullable<EliasProps['books']> = [
   },
   {
     label: 'También en el blog',
-    title: 'Si no llega a Arecibo, no es innovación',
-    coverLines: ['Si no', 'llega a', 'Arecibo'],
+    title: 'El acceso no puede ser un privilegio',
+    coverLines: ['El acceso', 'no es un', 'privilegio'],
     topics: ['Acceso', 'IA'],
     art: 'days',
     colors: PORTADA_AZUL,
     chapter: 'Del blog',
     chapterTitle: 'No es innovación',
     text: 'Si una tecnología solo funciona para quien ya tenía señal, inglés y tarjeta de crédito, no es innovación: es privilegio con mejor diseño.',
-    href: '/blog/si-no-llega-a-arecibo',
+    href: '/blog/el-acceso-no-puede-ser-un-privilegio',
   },
   {
     label: 'También en el blog',

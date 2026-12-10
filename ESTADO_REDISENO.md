@@ -70,3 +70,7 @@ Meta: publicar a mediados de enero 2027. Rama: `rediseno-politica`. **EN PRODUCC
 - En producción: glosario interactivo (`lib/sitio/glosario.ts`, 40 términos es/en; `components/sitio/Glosario.tsx`), sección `#glosario` en la portada (8 términos) y páginas `/glosario` y `/en/glossary` con JSON-LD `DefinedTermSet`.
 - Franja animada de gente (`components/ui/skiper39.tsx`, gsap). El sprite se carga desde el CDN de 21st.dev (no está en el repo). Crédito visible a Open Peeps y Skiper UI: lo exige la licencia gratis.
 - Ningún término lleva enlace de fuente ni cifras. Pendiente: que Saul lo vea en pantalla.
+
+## Cierre del 10 dic 2026
+- Producción (`main`) y la rama `rediseno-politica` tienen el mismo contenido: portada en voz de debate, «¿Qué es progreso?», glosario, franja de gente y los 14 artículos reescritos.
+- Para seguir: (1) que Saul revise en pantalla glosario, franja, interactivo y artículos; (2) decidir si la tarjeta de Puny.bz sigue en «Proyectos» y quitar «en Arecibo» de la tarjeta de Ngen; (3) decidir el «libro» del hero «¿Incentivos sin contrato?» y la política 1 de la agenda; (4) guardar el sprite de la franja en el sitio (requiere OK para descargarlo); (5) IndexNow y sitemap en Search Console; (6) CV en PDF, charlas y medios.

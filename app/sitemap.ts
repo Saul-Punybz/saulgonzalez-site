@@ -19,12 +19,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: 'https://saulgonzalez.pro',
       lastModified: new Date(),
+      alternates: { languages: { es: 'https://saulgonzalez.pro', en: 'https://saulgonzalez.pro/en', 'x-default': 'https://saulgonzalez.pro' } },
       changeFrequency: 'monthly',
       priority: 1,
     },
     {
       url: 'https://saulgonzalez.pro/en',
       lastModified: new Date(),
+      alternates: { languages: { es: 'https://saulgonzalez.pro', en: 'https://saulgonzalez.pro/en', 'x-default': 'https://saulgonzalez.pro' } },
       changeFrequency: 'monthly',
       priority: 0.95,
     },

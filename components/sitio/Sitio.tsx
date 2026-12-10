@@ -189,15 +189,15 @@ export default function Sitio({ lang }: { lang: Lang }) {
               {posts.map((p, i) => (
                 <Link key={p.slug} href={`/blog/${p.slug}`} className={`sg-card sg-post sg-reveal ${i === 0 ? 'sg-post-lead' : ''}`}>
                   <span className="sg-post-meta">
-                    {(p.tags[0] ?? 'Blog')}{(p.lang ?? 'es') !== lang && <> · <strong>{c.escritos.otherLang}</strong></>}
+                    {(p.tags[0] ?? 'Blog')}{(p.lang ?? 'es') !== lang && <>, <strong>{c.escritos.otherLang}</strong></>}
                   </span>
                   <h3>{p.title}</h3>
                   <p>{p.excerpt}</p>
-                  <span className="sg-post-foot">{fecha(p.date)} · {p.readTime} <span className="sg-arrow-inline" aria-hidden="true">→</span></span>
+                  <span className="sg-post-foot">{fecha(p.date)}, {p.readTime}</span>
                 </Link>
               ))}
             </div>
-            <p className="sg-more"><Link className="sg-btn sg-btn-text" href="/blog">{c.escritos.all} →</Link></p>
+            <p className="sg-more"><Link className="sg-btn sg-btn-text" href="/blog">{c.escritos.all}</Link></p>
           </div>
         </section>
 

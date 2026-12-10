@@ -47,7 +47,6 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       type: 'article',
       publishedTime: post.date,
       authors: ['Saúl A. González'],
-      images: post.cover ? [{ url: post.cover, width: 1200, height: 630 }] : [{ url: 'https://saulgonzalez.pro/og.png', width: 1200, height: 630 }],
     },
     twitter: { card: 'summary_large_image', creator: '@buscasaul' },
   }
@@ -67,21 +66,25 @@ export default function PostPage({ params }: { params: { slug: string } }) {
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
-    image: post.cover || 'https://saulgonzalez.pro/og.png',
+    image: `https://saulgonzalez.pro/blog/${post.slug}/opengraph-image`,
     author: {
       '@type': 'Person',
+      '@id': 'https://saulgonzalez.pro/#person',
       name: 'Saúl A. González',
       url: 'https://saulgonzalez.pro',
       image: 'https://saulgonzalez.pro/saul.jpg',
     },
     publisher: {
       '@type': 'Person',
+      '@id': 'https://saulgonzalez.pro/#person',
       name: 'Saúl A. González',
       url: 'https://saulgonzalez.pro',
     },
     inLanguage: post.lang === 'en' ? 'en-US' : 'es-PR',
     mainEntityOfPage: `https://saulgonzalez.pro/blog/${post.slug}`,
     keywords: post.tags.join(', '),
+    dateModified: post.date,
+    isPartOf: { '@type': 'Blog', '@id': 'https://saulgonzalez.pro/blog#blog' },
   }
 
   const dateLocale = post.lang === 'en' ? 'en-US' : 'es-PR'

@@ -20,6 +20,7 @@ export default function HomeEn() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaSitio('en')) }} />
+      <script dangerouslySetInnerHTML={{ __html: "document.documentElement.lang='en'" }} />
       <Sitio lang="en" />
     </>
   )

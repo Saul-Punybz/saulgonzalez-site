@@ -63,7 +63,8 @@
 .track { display: flex; flex-direction: column; gap: 4px; }
 .barRecv, .barKeep {
   display: block; height: 0.9rem; border-radius: var(--sg-r-full);
-  transition: width 0.8s var(--sg-spring), border-radius 0.6s var(--sg-spring);
+  width: 100%; transform-origin: left center;
+  transition: transform 0.8s var(--sg-spring);
 }
 .barRecv { opacity: 0.45; }
 .barKeep { opacity: 1; }

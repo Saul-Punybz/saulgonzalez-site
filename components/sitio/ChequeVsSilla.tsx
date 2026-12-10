@@ -191,7 +191,7 @@ export default function ChequeVsSilla({ lang }: { lang: 'es' | 'en' }) {
   const ratioTxt = lang === 'es' ? ratio.replace('.', ',') : ratio;
 
   const scale = Math.max(r.cash, r.services, r.divs + r.equity, 1);
-  const pct = (n: number) => `${Math.min(100, (n / scale) * 100)}%`;
+  const frac = (n: number) => `scaleX(${Math.min(1, n / scale)})`;
 
   const buckets: { k: Key; label: string; sub: string; color: string; recv: number; keep: number }[] = [
     { k: 'c', label: t.cheque, sub: t.chequeSub, color: 'var(--sg-tertiary)', recv: r.cash, keep: 0 },
@@ -327,8 +327,8 @@ export default function ChequeVsSilla({ lang }: { lang: 'es' | 'en' }) {
               <div key={b.k} className={styles.cmpRow}>
                 <span className={styles.cmpName}>{b.label}</span>
                 <div className={styles.track}>
-                  <span className={styles.barRecv} style={{ width: pct(b.recv), background: b.color }} title={t.received} />
-                  <span className={styles.barKeep} style={{ width: pct(b.keep), background: b.color }} title={t.yours} />
+                  <span className={styles.barRecv} style={{ transform: frac(b.recv), background: b.color }} title={t.received} />
+                  <span className={styles.barKeep} style={{ transform: frac(b.keep), background: b.color }} title={t.yours} />
                 </div>
                 <span className={styles.cmpNums}>
                   {t.received} {fmt.format(Math.round(b.recv))} · {t.yours} {fmt.format(Math.round(b.keep))}

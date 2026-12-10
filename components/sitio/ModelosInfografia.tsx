@@ -279,7 +279,7 @@ export default function ModelosInfografia({ lang }: { lang: Lang }) {
                 <li key={m.id} className={`${s.barRow} ${m.id === a.id ? s.barSel : ''}`}>
                   <span className={s.barLab}>{m.corto[lang]}</span>
                   <span className={s.track}>
-                    <span className={`${s.fill} ${m.tesis ? s.fillT : ''}`} style={{ width: `${(m.puntos[e.id] / 5) * 100}%` }} />
+                    <span className={`${s.fill} ${m.tesis ? s.fillT : ''}`} style={{ transform: `scaleX(${m.puntos[e.id] / 5})` }} />
                   </span>
                   <span className={s.barVal}>{m.puntos[e.id]}</span>
                 </li>

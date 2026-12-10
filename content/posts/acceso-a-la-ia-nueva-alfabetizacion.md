@@ -11,7 +11,7 @@ Hay dos maneras de usar la inteligencia artificial. Una es tenerla abierta en un
 
 Mi pregunta es esta: **¿quién puede usar la IA de verdad en Puerto Rico y quién se queda mirando?** Mi tesis: saber usarla se va a parecer a saber leer. Por eso el acceso no se puede dejar a la suerte del mercado. Hay que tratarlo como infraestructura pública.
 
-Me crié en Arecibo, llevo más de quince años fundando y operando empresas en la isla y soy COO de Puny.bz, que sirve a negocios pequeños. Ya escribí sobre [por qué una tecnología que no llega a Arecibo no es innovación](/blog/si-no-llega-a-arecibo). Aquí voy más hondo: datos, libros y países que ya lo intentaron.
+Me crié en Arecibo, llevo más de quince años fundando y operando empresas en la isla y soy COO de Puny.bz, que sirve a negocios pequeños. Ya escribí sobre [por qué el acceso no puede ser un privilegio](/blog/el-acceso-no-puede-ser-un-privilegio). Aquí voy más hondo: datos, libros y países que ya lo intentaron.
 
 ## Lo que muestran los números
 

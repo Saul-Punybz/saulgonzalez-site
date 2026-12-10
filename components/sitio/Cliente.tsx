@@ -48,7 +48,7 @@ export function Nav({ lang, c, base = '', hideUntilScroll = false }: { lang: Lan
   }, [hideUntilScroll])
   const links: [string, string][] = [
     ['#tesis', c.nav.tesis], ['#modelos', c.nav.modelos], ['#agenda', c.nav.agenda],
-    ['#escritos', c.nav.escritos], ['#proyectos', c.nav.proyectos], ['#bio', c.nav.bio], ['#contacto', c.nav.contacto],
+    ['#glosario', c.nav.glosario], ['#escritos', c.nav.escritos], ['#proyectos', c.nav.proyectos], ['#bio', c.nav.bio], ['#contacto', c.nav.contacto],
   ]
   return (
     <header className={`sg-nav ${scrolled ? 'is-scrolled' : ''} ${hidden ? 'is-hidden' : ''}`} aria-hidden={hidden || undefined}>

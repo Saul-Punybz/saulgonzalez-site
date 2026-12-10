@@ -29,6 +29,7 @@ const nextConfig = {
       { source: '/tools/:path*', destination: '/', permanent: true },
       { source: '/levanta', destination: '/', permanent: true },
       { source: '/terminos', destination: '/privacidad', permanent: true },
+      { source: '/blog/si-no-llega-a-arecibo', destination: '/blog/el-acceso-no-puede-ser-un-privilegio', permanent: true },
     ]
   },
   async headers() {

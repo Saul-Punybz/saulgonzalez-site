@@ -45,7 +45,7 @@ const es = {
     items: [
       { n: '01', rol: 'El problema', t: 'El Gap de Acceso e Inteligencia', b: 'El capital, los datos y la IA se concentran donde ya había poder. Mido ese gap y quién paga por él.' },
       { n: '02', rol: 'El análisis crítico', t: 'Limitantes y Daños', b: 'La tecnología sin reglas no es neutral. Desplaza trabajo, extrae datos y decide sin rendir cuentas, sobre todo donde nadie la regula.' },
-      { n: '03', rol: 'El principio de diseño', t: 'Accesibilidad', b: 'Si no llega a Arecibo, no es innovación. Es privilegio con mejor diseño.' },
+      { n: '03', rol: 'El principio de diseño', t: 'Accesibilidad', b: 'Si solo le sirve a quien ya estaba conectado, no es innovación. Es privilegio con mejor diseño.' },
       { n: '04', rol: 'La herramienta', t: 'Política Pública: propiedad, no limosna', b: 'El ingreso universal le da a la gente un cheque. Las cooperativas le dan una silla en la mesa.' },
     ],
   },
@@ -163,7 +163,7 @@ const en: Content = {
     items: [
       { n: '01', rol: 'The problem', t: 'The Access & Intelligence Gap', b: 'Capital, data and AI concentrate where power already was. I study that gap and who pays for it.' },
       { n: '02', rol: 'The critique', t: 'Limits & Harms', b: 'Unregulated technology isn’t neutral. It displaces work, extracts data and makes unaccountable decisions, especially where no one governs it.' },
-      { n: '03', rol: 'The design principle', t: 'Accessibility', b: 'If it doesn’t reach Arecibo, it isn’t innovation. It’s privilege with better design.' },
+      { n: '03', rol: 'The design principle', t: 'Accessibility', b: 'If it only works for those already connected, it isn’t innovation. It’s privilege with better design.' },
       { n: '04', rol: 'The tool', t: 'Public Policy: ownership, not handouts', b: 'Universal basic income gives people a check. Cooperatives give them a seat at the table.' },
     ],
   },

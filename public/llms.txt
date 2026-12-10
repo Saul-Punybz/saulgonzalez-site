@@ -8,7 +8,7 @@
 
 - Principio: Libre para emprender. Obligado a sostener.
 - Idea central: dignidad por propiedad, no por transferencia.
-- Cuatro columnas: el gap de acceso e inteligencia; limitantes y daños; accesibilidad ("si no llega a Arecibo, no es innovación"); política pública: propiedad, no limosna.
+- Cuatro columnas: el gap de acceso e inteligencia; limitantes y daños; accesibilidad (el acceso no puede ser un privilegio); política pública: propiedad, no limosna.
 - Propuesta: propiedad cooperativa de datos, plataformas y capital. Puerto Rico tiene 1,161,760 socios de cooperativas (COSSEC, 2do trimestre 2025).
 
 ## Agenda de política pública
@@ -40,7 +40,7 @@
 - [Ownership, not handouts: cooperative AI for small, non-sovereign economies](https://saulgonzalez.pro/blog/ownership-not-handouts-cooperative-ai)
 - [Propiedad, no limosna: el cheque no te sienta en la mesa](https://saulgonzalez.pro/blog/propiedad-no-limosna)
 - [Puerto Rico tiene capital. Pero no es para ti.](https://saulgonzalez.pro/blog/puerto-rico-tiene-capital-pero-no-es-para-ti)
-- [Si no llega a Arecibo, no es innovación](https://saulgonzalez.pro/blog/si-no-llega-a-arecibo)
+- [El acceso no puede ser un privilegio](https://saulgonzalez.pro/blog/el-acceso-no-puede-ser-un-privilegio)
 - [Uso los incentivos que critico. Por eso sé dónde fallan.](https://saulgonzalez.pro/blog/uso-los-incentivos-que-critico)
 
 ## Contacto

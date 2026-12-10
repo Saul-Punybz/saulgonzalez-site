@@ -3331,9 +3331,9 @@ const Elias = ({
     <EliasContext.Provider value={value}>
       <LazyMotion features={domAnimation}>
         <style>{BLOCK_CSS}</style>
-        <main data-slot='elias' className={cn('bg-ea-page', className)} style={{ ...FILL, ['--ea-last-scale' as string]: lastScale }}>
+        <div data-slot='elias' className={cn('bg-ea-page', className)} style={{ ...FILL, ['--ea-last-scale' as string]: lastScale }}>
           <HeroSection />
-        </main>
+        </div>
       </LazyMotion>
     </EliasContext.Provider>
   )

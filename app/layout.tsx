@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Inter, Fraunces, Roboto_Flex } from 'next/font/google'
+import { Inter, Fraunces, Roboto_Flex, IBM_Plex_Mono } from 'next/font/google'
 import './globals.css'
 import './sitio.css'
 import Providers from '@/components/Providers'
@@ -16,6 +16,12 @@ const fraunces = Fraunces({
   display: 'swap',
   axes: ['SOFT', 'WONK', 'opsz'],
   style: ['normal', 'italic'],
+})
+const plexMono = IBM_Plex_Mono({
+  subsets: ['latin'],
+  weight: '400',
+  variable: '--font-plex',
+  display: 'swap',
 })
 const robotoFlex = Roboto_Flex({
   subsets: ['latin'],
@@ -57,7 +63,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es" className={`${inter.variable} ${fraunces.variable} ${robotoFlex.variable}`} suppressHydrationWarning>
+    <html lang="es" className={`${inter.variable} ${fraunces.variable} ${robotoFlex.variable} ${plexMono.variable}`} suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

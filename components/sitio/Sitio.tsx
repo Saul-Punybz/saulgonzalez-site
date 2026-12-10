@@ -6,6 +6,7 @@ import { Nav, Reveal, Contador, Contacto } from './Cliente'
 import ModelosInfografia from './ModelosInfografia'
 import ChequeVsSilla from './ChequeVsSilla'
 import SimuladorIncentivos from './SimuladorIncentivos'
+import HeroElias from './HeroElias'
 
 const ICONS: Record<string, JSX.Element> = {
   linkedin: <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.3 21 14.7V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9z" />,
@@ -26,27 +27,14 @@ export default function Sitio({ lang }: { lang: Lang }) {
   return (
     <div className="sg" lang={lang === 'es' ? 'es-PR' : 'en'}>
       <a href="#contenido" className="sg-skip">{lang === 'es' ? 'Saltar al contenido' : 'Skip to content'}</a>
-      <Nav lang={lang} c={c} />
+      <Nav lang={lang} c={c} hideUntilScroll />
       <Reveal />
 
       <main id="contenido">
         {/* HERO */}
-        <section className="sg-hero">
-          <div className="sg-hero-shapes" aria-hidden="true"><span /><span /><span /></div>
-          <div className="sg-wrap sg-hero-in">
-            <p className="sg-eyebrow">{c.hero.eyebrow}</p>
-            <h1>
-              <span className="sg-hero-l1">{c.hero.title[0]}</span>{' '}
-              <span className="sg-hero-l2">{c.hero.title[1]}</span>
-            </h1>
-            <p className="sg-lead sg-hero-sub">{c.hero.sub}</p>
-            <p className="sg-hero-tag">{c.hero.tag}</p>
-            <div className="sg-hero-cta">
-              <a className="sg-btn" href="#agenda">{c.hero.cta1}</a>
-              <a className="sg-btn sg-btn-tonal" href="#modelos">{c.hero.cta2}</a>
-            </div>
-          </div>
-        </section>
+        <div className="sg-elias">
+          <HeroElias lang={lang} />
+        </div>
 
         {/* TERRENO — credenciales de práctica */}
         <section className="sg-section sg-terreno">

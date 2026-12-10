@@ -339,3 +339,35 @@
 @media (max-width: 640px) { .sg .sg-blog-grid { grid-template-columns: 1fr; } .sg .sg-post-lead { grid-column: auto; } }
 
 html, body { overflow-x: clip; }
+
+/* Paleta y letras del sitio sobre los tokens del hero Elias */
+.sg-elias [data-slot='elias'],
+.sg-elias .ea-hero {
+  --color-ea-page: #f7f8fa;
+  --color-ea-accent: #b8470f;
+  --color-ea-ink: #14284b;
+  --color-ea-muted: #4e5560;
+  --color-ea-paper: #e3e7ee;
+  --font-ea-display: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-ea-sans: var(--font-roboto-flex), ui-sans-serif, system-ui, sans-serif;
+  --font-ea-mono: var(--font-plex), ui-monospace, monospace;
+}
+
+/* La máscara original corta los acentos de SAÚL y GONZÁLEZ */
+.sg-elias .ea-name {
+  --ea-mask-top: -0.25em;
+}
+
+.dark .sg-elias [data-slot='elias'],
+.dark .sg-elias .ea-hero {
+  --color-ea-page: #0a0b0d;
+  --color-ea-accent: #ff8c4a;
+  --color-ea-ink: #e6ebf3;
+  --color-ea-muted: #a3aab5;
+  --color-ea-paper: #1a1e25;
+}
+
+/* Barra del sitio escondida mientras se ve el hero, que trae su propia barra */
+.sg .sg-nav { transition: transform .35s cubic-bezier(.2,0,0,1), opacity .25s; }
+.sg .sg-nav.is-hidden { transform: translateY(-110%); opacity: 0; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .sg .sg-nav { transition: none; } }

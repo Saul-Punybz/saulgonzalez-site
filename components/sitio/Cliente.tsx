@@ -37,20 +37,21 @@ export function TemaBoton({ lang }: { lang: Lang }) {
   )
 }
 
-export function Nav({ lang, c, base = '' }: { lang: Lang; c: Content; base?: string }) {
+export function Nav({ lang, c, base = '', hideUntilScroll = false }: { lang: Lang; c: Content; base?: string; hideUntilScroll?: boolean }) {
   const [scrolled, setScrolled] = useState(false)
+  const [hidden, setHidden] = useState(hideUntilScroll)
   const [open, setOpen] = useState(false)
   useEffect(() => {
-    const on = () => setScrolled(window.scrollY > 24)
+    const on = () => { setScrolled(window.scrollY > 24); if (hideUntilScroll) setHidden(window.scrollY < window.innerHeight * 0.85) }
     on(); window.addEventListener('scroll', on, { passive: true })
     return () => window.removeEventListener('scroll', on)
-  }, [])
+  }, [hideUntilScroll])
   const links: [string, string][] = [
     ['#tesis', c.nav.tesis], ['#modelos', c.nav.modelos], ['#agenda', c.nav.agenda],
     ['#escritos', c.nav.escritos], ['#proyectos', c.nav.proyectos], ['#bio', c.nav.bio], ['#contacto', c.nav.contacto],
   ]
   return (
-    <header className={`sg-nav ${scrolled ? 'is-scrolled' : ''}`}>
+    <header className={`sg-nav ${scrolled ? 'is-scrolled' : ''} ${hidden ? 'is-hidden' : ''}`} aria-hidden={hidden || undefined}>
       <div className="sg-wrap sg-nav-in">
         <Link href={lang === 'es' ? '/' : '/en'} className="sg-nav-brand">Saúl A. González</Link>
         <nav className={`sg-nav-links ${open ? 'is-open' : ''}`} aria-label={lang === 'es' ? 'Secciones' : 'Sections'}>

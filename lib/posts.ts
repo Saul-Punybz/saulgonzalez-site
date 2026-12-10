@@ -14,6 +14,7 @@ export interface Post {
   cover?: string
   linkedinUrl?: string
   lang?: string
+  featured?: boolean
   content: string
 }
 
@@ -35,6 +36,7 @@ export function getAllPosts(): Omit<Post, 'content'>[] {
         cover: data.cover ?? undefined,
         linkedinUrl: data.linkedinUrl ?? undefined,
         lang: data.lang ?? 'es',
+        featured: data.featured === true,
       }
     })
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())

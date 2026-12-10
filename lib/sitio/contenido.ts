@@ -14,7 +14,7 @@ const es = {
     title: 'Saúl A. González — Política pública y gobernanza de la tecnología desde Puerto Rico',
     description: 'La inteligencia artificial ya llegó a Puerto Rico. El acceso, todavía no. Política pública, propiedad cooperativa y gobernanza de IA para economías pequeñas y no soberanas.',
   },
-  nav: { tesis: 'Tesis', modelos: 'Modelos', agenda: 'Agenda', escritos: 'Escritos', proyectos: 'Proyectos', bio: 'Bio', contacto: 'Contacto', other: 'EN', otherLabel: 'Read in English' },
+  nav: { tesis: 'Tesis', modelos: 'Modelos', agenda: 'Agenda', escritos: 'Blog', proyectos: 'Proyectos', bio: 'Bio', contacto: 'Contacto', other: 'EN', otherLabel: 'Read in English' },
   hero: {
     eyebrow: 'Saúl A. González · Puerto Rico',
     title: ['La inteligencia artificial ya llegó a Puerto Rico.', 'El acceso, todavía no.'],
@@ -89,13 +89,12 @@ const es = {
     ],
   },
   escritos: {
-    eyebrow: 'Escritos',
+    eyebrow: 'Blog',
     title: 'Escribo en público',
-    items: [
-      { t: 'Puerto Rico tiene capital. Pero no es para ti.', b: 'Quién tiene acceso al capital en la isla, y por qué casi nunca es quien lo necesita.', href: '/blog/puerto-rico-tiene-capital-pero-no-es-para-ti', tag: 'Ensayo' },
-      { t: 'Ownership, not handouts: cooperative AI for non-sovereign economies', b: 'Policy brief en inglés: datos y recomendaciones para Puerto Rico y el Caribe.', href: null, tag: 'Policy brief · en preparación' },
-    ],
-    all: 'Todos los escritos',
+    sub: 'Ensayos y análisis sobre tecnología, capital, cooperativas y política pública desde Puerto Rico.',
+    otherLang: 'English',
+    read: 'Leer',
+    all: 'Ver todos los escritos',
   },
   proyectos: {
     eyebrow: 'Proyectos y evidencia',
@@ -133,7 +132,7 @@ const en: Content = {
     title: 'Saúl A. González — Public policy and technology governance from Puerto Rico',
     description: 'Artificial intelligence has arrived in Puerto Rico. Access hasn’t. Public policy, cooperative ownership and AI governance for small, non-sovereign economies.',
   },
-  nav: { tesis: 'Thesis', modelos: 'Models', agenda: 'Agenda', escritos: 'Writing', proyectos: 'Projects', bio: 'Bio', contacto: 'Contact', other: 'ES', otherLabel: 'Leer en español' },
+  nav: { tesis: 'Thesis', modelos: 'Models', agenda: 'Agenda', escritos: 'Blog', proyectos: 'Projects', bio: 'Bio', contacto: 'Contact', other: 'ES', otherLabel: 'Leer en español' },
   hero: {
     eyebrow: 'Saúl A. González · Puerto Rico',
     title: ['Artificial intelligence has arrived in Puerto Rico.', 'Access hasn’t.'],
@@ -208,13 +207,12 @@ const en: Content = {
     ],
   },
   escritos: {
-    eyebrow: 'Writing',
+    eyebrow: 'Blog',
     title: 'I write in public',
-    items: [
-      { t: 'Puerto Rico has capital. But it isn’t for you.', b: 'Who gets access to capital on the island, and why it’s almost never those who need it. (Spanish)', href: '/blog/puerto-rico-tiene-capital-pero-no-es-para-ti', tag: 'Essay' },
-      { t: 'Ownership, not handouts: cooperative AI for non-sovereign economies', b: 'Policy brief: data and recommendations for Puerto Rico and the Caribbean.', href: null, tag: 'Policy brief · forthcoming' },
-    ],
-    all: 'All writing',
+    sub: 'Essays and analysis on technology, capital, cooperatives and public policy from Puerto Rico.',
+    otherLang: 'Español',
+    read: 'Read',
+    all: 'See all writing',
   },
   proyectos: {
     eyebrow: 'Projects & evidence',

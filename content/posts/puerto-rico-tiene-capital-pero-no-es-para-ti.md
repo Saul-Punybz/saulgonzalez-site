@@ -6,6 +6,7 @@ tags: ["Venture Capital", "Puerto Rico", "Startups", "Act 60", "Emprendimiento"]
 readTime: "7 min"
 cover: "https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?w=1200&q=85&fit=crop"
 linkedinUrl: "https://www.linkedin.com/pulse/puerto-rico-tiene-capital-pero-es-para-ti-saul-gonzalez-yqwpe/"
+featured: true
 ---
 
 Puerto Rico tiene capital. El problema es a quién le pertenece. Los founders lo saben.

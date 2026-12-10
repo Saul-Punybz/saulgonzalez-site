@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Lang } from '@/lib/sitio/modelos'
 import { CONTENIDO, SOCIAL } from '@/lib/sitio/contenido'
+import { getAllPosts } from '@/lib/posts'
 import { Nav, Reveal, Contador, Contacto } from './Cliente'
 import ModelosInfografia from './ModelosInfografia'
 import ChequeVsSilla from './ChequeVsSilla'
@@ -15,6 +16,13 @@ const ICONS: Record<string, JSX.Element> = {
 
 export default function Sitio({ lang }: { lang: Lang }) {
   const c = CONTENIDO[lang]
+  const all = getAllPosts()
+  const destacados = all.filter(p => p.featured)
+  const posts = [
+    ...destacados.filter(p => (p.lang ?? 'es') === lang),
+    ...destacados.filter(p => (p.lang ?? 'es') !== lang),
+  ].slice(0, 6)
+  const fecha = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString(lang === 'es' ? 'es-PR' : 'en-US', { day: 'numeric', month: 'long', year: 'numeric' })
   return (
     <div className="sg" lang={lang === 'es' ? 'es-PR' : 'en'}>
       <a href="#contenido" className="sg-skip">{lang === 'es' ? 'Saltar al contenido' : 'Skip to content'}</a>
@@ -175,14 +183,19 @@ export default function Sitio({ lang }: { lang: Lang }) {
             <div className="sg-head sg-reveal">
               <p className="sg-eyebrow">{c.escritos.eyebrow}</p>
               <h2>{c.escritos.title}</h2>
+              <p className="sg-lead">{c.escritos.sub}</p>
             </div>
-            <div className="sg-grid2">
-              {c.escritos.items.map(it => {
-                const inner = (<><span className="sg-chip sg-chip-static">{it.tag}</span><h3>{it.t}</h3><p>{it.b}</p></>)
-                return it.href
-                  ? <Link key={it.t} href={it.href} className="sg-card sg-writing sg-reveal">{inner}<span className="sg-arrow" aria-hidden="true">→</span></Link>
-                  : <div key={it.t} className="sg-card sg-writing sg-writing-soon sg-reveal">{inner}</div>
-              })}
+            <div className="sg-blog-grid">
+              {posts.map((p, i) => (
+                <Link key={p.slug} href={`/blog/${p.slug}`} className={`sg-card sg-post sg-reveal ${i === 0 ? 'sg-post-lead' : ''}`}>
+                  <span className="sg-post-meta">
+                    {(p.tags[0] ?? 'Blog')}{(p.lang ?? 'es') !== lang && <> · <strong>{c.escritos.otherLang}</strong></>}
+                  </span>
+                  <h3>{p.title}</h3>
+                  <p>{p.excerpt}</p>
+                  <span className="sg-post-foot">{fecha(p.date)} · {p.readTime} <span className="sg-arrow-inline" aria-hidden="true">→</span></span>
+                </Link>
+              ))}
             </div>
             <p className="sg-more"><Link className="sg-btn sg-btn-text" href="/blog">{c.escritos.all} →</Link></p>
           </div>

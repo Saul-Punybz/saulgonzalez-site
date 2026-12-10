@@ -29,13 +29,19 @@
 ## Escritos
 
 - [What Act 60 Service Businesses Get Wrong About Their Tech Stack](https://saulgonzalez.pro/blog/act-60-businesses-tech-stack)
+- [AI governance for places that don't write the global rules](https://saulgonzalez.pro/blog/ai-governance-non-sovereign-economies)
 - [¿Estamos construyendo sobre el hype? Sin estructura, data y estrategia, la IA no funciona](https://saulgonzalez.pro/blog/construyendo-sobre-el-hype)
 - [No llegué solo: la historia detrás de lo que estoy construyendo](https://saulgonzalez.pro/blog/de-arecibo-a-parallel18)
 - [El problema que resuelve Puny.bz — y por qué sin infraestructura, la IA no resuelve nada](https://saulgonzalez.pro/blog/el-problema-que-resuelve-punybz)
 - [Lo que las pequeñas empresas realmente necesitan vs. lo que les venden](https://saulgonzalez.pro/blog/lo-que-las-pequenas-empresas-necesitan)
 - [Nearshore Development from Puerto Rico: The Legal Difference Nobody Explains](https://saulgonzalez.pro/blog/nearshore-puerto-rico-legal-difference)
 - [Puerto Rico vs. LATAM vs. Offshore: The Real Math for US Companies](https://saulgonzalez.pro/blog/nearshore-puerto-rico-vs-latam-vs-offshore)
+- [No soy político. Vengo del lado de los números.](https://saulgonzalez.pro/blog/no-soy-politico)
+- [Ownership, not handouts: cooperative AI for small, non-sovereign economies](https://saulgonzalez.pro/blog/ownership-not-handouts-cooperative-ai)
+- [Propiedad, no limosna: el cheque no te sienta en la mesa](https://saulgonzalez.pro/blog/propiedad-no-limosna)
 - [Puerto Rico tiene capital. Pero no es para ti.](https://saulgonzalez.pro/blog/puerto-rico-tiene-capital-pero-no-es-para-ti)
+- [Si no llega a Arecibo, no es innovación](https://saulgonzalez.pro/blog/si-no-llega-a-arecibo)
+- [Uso los incentivos que critico. Por eso sé dónde fallan.](https://saulgonzalez.pro/blog/uso-los-incentivos-que-critico)
 
 ## Contacto
 

@@ -7,7 +7,7 @@ readTime: "14 min"
 featured: true
 ---
 
-Una divulgación de interés antes de empezar: Puny.bz, la empresa donde soy COO, opera bajo Ley 60, con un decreto y una tasa de 4% sobre ingresos de servicios de exportación. Lo digo al principio para que quien lea pueda pesar lo que sigue con eso a la vista.
+Una divulgación de interés antes de empezar: la empresa donde trabajo opera bajo Ley 60, con un decreto y una tasa de 4% sobre ingresos de servicios de exportación. Lo digo al principio para que quien lea pueda pesar lo que sigue con eso a la vista.
 
 ## El tema
 
@@ -15,7 +15,7 @@ La pregunta que quiero contestar es esta: **¿qué debe darle a Puerto Rico una 
 
 Esto importa ahora porque el Departamento de Desarrollo Económico y Comercio (DDEC) acaba de publicar su informe anual de incentivos de los años fiscales 2023 y 2024, fechado en mayo de 2026, y ese informe admite que antes de 2025 la fiscalización era limitada y que en 2025 se amplió de golpe. Cuando el árbitro dice eso de sí mismo, parece buen momento para discutir las reglas y no solo quién las rompe.
 
-La propuesta que sigue aplicaría también a empresas como Puny.bz.
+La propuesta que sigue aplicaría también a la empresa donde trabajo.
 
 ## El problema
 
@@ -117,7 +117,7 @@ Tercero, lo que recupera otro lugar cuando sí hay cláusula y se aplica. Las ci
 Fuente: [The Irish Times](https://www.irishtimes.com/business/economy/ida-claws-back-almost-55m-in-grants-from-companies-over-10-years-1.4528998)
 :::
 
-Y la foto del programa donde está Puny.bz, según el DDEC para el año contributivo 2023.
+Y la foto del programa donde está esa empresa, según el DDEC para el año contributivo 2023.
 
 | Dato 2023 | Cifra | Qué es | Advertencia |
 |---|---|---|---|
@@ -162,6 +162,6 @@ Estas son metas para discutir y medir, no promesas.
 
 La mejor objeción es la que planteé al principio: poner condiciones espanta al capital, y otros lugares compiten por las mismas empresas. Es una objeción seria. Mi respuesta tentativa es doble. Primero, el capital que construye ya hace estas cosas, así que para él el contrato no es un costo sino una descripción de lo que iba a hacer, con la diferencia de que ahora el país lo puede verificar. Segundo, el informe de Good Jobs First dice que ningún estado alegó daño a su desarrollo económico por aplicar clawbacks. Si un incentivo deja de atraer cuando se le pide que reinvierta, contrate aquí y enseñe, queda abierto si lo que se va es el capital que venía a preservarse. Cambiaría de posición si el piloto mostrara que las metas ahuyentan a empresas que sí reinvertían, o si los datos de Hacienda mostraran que los decretos actuales ya producen empleo local comparable.
 
-Puny.bz quedaría bajo las mismas reglas y tendría que demostrar con números lo que aporta, igual que cualquier otra empresa.
+Esa empresa quedaría bajo las mismas reglas y tendría que demostrar con números lo que aporta, igual que cualquier otra empresa.
 
 ¿Qué dato falta para saber cuánto de la actividad de los decretos es adicional, y qué objeción a los contratos de incentivo queda sin responder?

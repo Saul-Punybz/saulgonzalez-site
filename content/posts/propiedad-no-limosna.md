@@ -49,7 +49,7 @@ Ahora fijémonos en lo que ninguno de esos pilotos cambió: nadie terminó siend
 
 ### Por qué el cheque no es propiedad
 
-Contexto breve: quien escribe es ingeniero eléctrico de la UPR Mayagüez y COO de Puny.bz, una empresa que sirve a negocios pequeños. La hipótesis es que quien recibe el ingreso no es quien decide, y que decide quien tiene la propiedad: el empleado cobra y el dueño vota.
+La hipótesis es que quien recibe el ingreso no es quien decide, y que decide quien tiene la propiedad: el empleado cobra y el dueño vota.
 
 El argumento es mecánico. Quien es dueño escoge en qué se reinvierte, qué se automatiza, a quién se le sube el precio y quién entra a la mesa. Quien recibe un pago, por justo que sea, se queda en el lado de recibir. Con la IA, si el valor se concentra en el dueño del modelo y la respuesta es un cheque mensual, el mensaje sería: ustedes se quedan con la máquina y nosotros con una mesada. La posición que defiendo es que respetar a una persona incluye darle la posibilidad de participar en las decisiones que le afectan, no solo de recibir lo que otros decidieron.
 

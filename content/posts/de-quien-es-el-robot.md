@@ -115,7 +115,7 @@ La propuesta para discutir tiene cuatro piezas:
 
 Empezaría en San Juan, y por razones prácticas, no sentimentales. Hay más población, más empresas que ya automatizan, más instituciones financieras, cooperativas y universidades cerca, lo que facilita conseguir a quien diseñe, audite y mida. Allí es más fácil reunir empresas parecidas que no participan como grupo de comparación, sin el cual no se sabe si el piloto sirvió. Serían tres o cuatro pilotos en sectores distintos del área de San Juan, con reglas escritas antes de comenzar, una entidad responsable y resultados publicados cada seis meses.
 
-Una condición para discutir: que el piloto sea voluntario y fácil de entrar. Escribo como COO de Puny.bz, una empresa que sirve a negocios pequeños.
+Una condición para discutir: que el piloto sea voluntario y fácil de entrar.
 
 ### Cómo se extiende al resto de la isla
 

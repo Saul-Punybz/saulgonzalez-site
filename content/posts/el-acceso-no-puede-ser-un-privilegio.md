@@ -9,7 +9,7 @@ featured: true
 
 La inteligencia artificial ya llegó a Puerto Rico. ¿Llegó también el acceso? Lo que se presenta en un salón de conferencias de San Juan como "el futuro" quizá no pase de los límites del área metropolitana, y la hipótesis de este texto es que quien se queda fuera no lo hace por falta de ganas, sino porque nadie diseñó el servicio pensando en su señal, en su idioma, en su bolsillo ni en su forma de pagar.
 
-Escribo como COO de Puny.bz, una empresa que sirve a negocios pequeños.
+
 
 ## El tema
 

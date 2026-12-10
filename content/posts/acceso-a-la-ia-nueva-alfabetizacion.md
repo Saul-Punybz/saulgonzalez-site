@@ -9,7 +9,7 @@ featured: false
 
 Hay dos maneras de usar la inteligencia artificial (IA). Una es tenerla abierta en una pestaña. La otra es saber qué pedirle, poder pagarla, entender lo que contesta y poder reclamar cuando se equivoca. Casi todo el debate público habla de la primera. Aquí conviene discutir la segunda.
 
-Escribo como COO de Puny.bz, una empresa que sirve a negocios pequeños. Ya escribí sobre [por qué el acceso no puede ser un privilegio](/blog/el-acceso-no-puede-ser-un-privilegio). Aquí se mira con datos, libros y países que ya lo intentaron.
+Ya escribí sobre [por qué el acceso no puede ser un privilegio](/blog/el-acceso-no-puede-ser-un-privilegio). Aquí se mira con datos, libros y países que ya lo intentaron.
 
 ## El tema
 

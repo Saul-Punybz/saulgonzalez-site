@@ -123,7 +123,7 @@ Ya escribí sobre esto en [Por qué en Puerto Rico los planes mueren](/blog/por-
 
 Parcialmente. Una regla de medición no arregla el sistema entero, y el piloto solo cubriría los proyectos que acepten entrar. Lo que sí puede crear es un precedente: es más difícil que el siguiente proyecto no publique sus fallas. Mi mayor duda es la autonomía del medidor, y además Campbell y Goodhart nos recuerdan que cualquier regla puede volverse meta y torcerse. Por eso las pocas métricas, y por eso el juicio de gente con experiencia debe acompañar los números.
 
-Como contexto, soy COO de Puny.bz, una empresa que sirve a negocios pequeños. Queda abierto si una regla de medición basta para cambiar el comportamiento de quien ejecuta y de quien financia. Cambiaría de posición si los proyectos del piloto publicaran datos abiertos y aun así sus cifras no cuadraran al ser reproducidas por un tercero, porque eso mostraría que publicar no basta.
+Queda abierto si una regla de medición basta para cambiar el comportamiento de quien ejecuta y de quien financia. Cambiaría de posición si los proyectos del piloto publicaran datos abiertos y aun así sus cifras no cuadraran al ser reproducidas por un tercero, porque eso mostraría que publicar no basta.
 
 ## Qué esperamos lograr
 

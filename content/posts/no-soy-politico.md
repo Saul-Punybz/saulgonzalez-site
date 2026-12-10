@@ -7,7 +7,7 @@ readTime: "15 min"
 featured: true
 ---
 
-Escribo desde Puerto Rico y trabajo como COO de Puny.bz, una empresa que sirve a negocios pequeños. Este artículo no es una credencial, es una pregunta: ¿qué números faltan hoy en la conversación sobre inteligencia artificial (IA) y qué dicen los datos y otros lugares sobre incluirlos?
+Este artículo no es una credencial, es una pregunta: ¿qué números faltan hoy en la conversación sobre inteligencia artificial (IA) y qué dicen los datos y otros lugares sobre incluirlos?
 
 ## El tema
 
@@ -67,7 +67,7 @@ Bajo todo esto hay un argumento que es más filosófico que técnico. El argumen
 
 ### Una divulgación de interés
 
-Puny.bz opera bajo la Ley 60. La pregunta de si ese tipo de incentivo debería venir con metas medibles se discute en [¿incentivos sin contrato?](/blog/uso-los-incentivos-que-critico).
+La empresa donde trabajo opera bajo la Ley 60. La pregunta de si ese tipo de incentivo debería venir con metas medibles se discute en [¿incentivos sin contrato?](/blog/uso-los-incentivos-que-critico).
 
 ## Cómo lo han resuelto en otras partes del mundo
 

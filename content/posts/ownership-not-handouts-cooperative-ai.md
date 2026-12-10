@@ -10,7 +10,7 @@ lang: "en"
 
 Most policy responses to AI-driven displacement are transfers: a universal basic income, or a stronger floor of universal basic services. Both matter. Neither changes who owns the systems that produce the value.
 
-The author has founded and run companies from Puerto Rico for more than fifteen years and is COO of Puny.bz, a company that serves small businesses. Where a claim is a judgment rather than established evidence, the text says so.
+Where a claim is a judgment rather than established evidence, the text says so.
 
 ## The topic
 

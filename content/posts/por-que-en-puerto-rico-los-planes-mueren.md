@@ -9,7 +9,7 @@ featured: true
 
 ¿Faltan ideas y planes en Puerto Rico, o falta lo que viene después del plan: la persona que lo ejecuta, el presupuesto que lo mantiene y el número honesto que dice si funcionó?
 
-Como contexto, soy COO de Puny.bz y trabajo con negocios pequeños. Este artículo sirve de base a los demás: si no se entiende por qué las buenas ideas mueren, las propuestas sobre propiedad y acceso corren el riesgo de ser otro documento bonito en una gaveta.
+Este artículo sirve de base a los demás: si no se entiende por qué las buenas ideas mueren, las propuestas sobre propiedad y acceso corren el riesgo de ser otro documento bonito en una gaveta.
 
 ## El tema
 

@@ -107,3 +107,6 @@ Un lugar para conversar y discutir ideas de política pública sobre tecnología
 6. **Tono**: sereno, curioso, respetuoso con quien piensa distinto. Español de Puerto Rico claro. Sin jerga, sin superlativos, sin rayas largas (—), sin punto y coma.
 7. **No inventar.** No añadas cifras, citas, anécdotas ni hechos nuevos. No cambies ninguna cifra ni enlace existente. Si una frase de autoridad no se puede reescribir con evidencia que ya esté en el texto, conviértela en pregunta o quítala.
 8. Siguen vigentes: no mencionar Arecibo en artículos; pilotos en San Juan; no hablar de levantar capital; en artículos solo se nombra a Saúl y a Puny.bz.
+
+## Puny.bz solo en la bio (Saúl, 10 dic 2026)
+Puny.bz no se nombra en artículos, portada, interactivos ni llms.txt. Solo en la sección Bio del sitio. Si hace falta divulgar un interés (por ejemplo Ley 60), se dice "la empresa donde trabajo", sin nombre.

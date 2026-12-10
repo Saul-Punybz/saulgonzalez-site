@@ -11,7 +11,7 @@ const UI = {
   es: {
     eyebrow: 'Política n.º 1',
     title: 'Incentivos con contrato',
-    tagline: 'Uso los incentivos que critico. Por eso sé dónde fallan.',
+    tagline: '¿Qué cambia cuando el incentivo viene con contrato? Mueve las condiciones y mira los números.',
     income: 'Ingreso neto de la empresa por año',
     regular: 'Tasa contributiva regular (supuesto)',
     incentive: 'Tasa con incentivo',
@@ -40,7 +40,7 @@ const UI = {
   en: {
     eyebrow: 'Policy no. 1',
     title: 'Incentives with a contract',
-    tagline: "I use the incentives I criticize. That's how I know where they fail.",
+    tagline: 'What changes when the incentive comes with a contract? Move the terms and watch the numbers.',
     income: 'Company net income per year',
     regular: 'Regular tax rate (assumption)',
     incentive: 'Incentive rate',

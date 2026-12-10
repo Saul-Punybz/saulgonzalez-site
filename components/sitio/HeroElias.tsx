@@ -18,8 +18,8 @@ const LIBROS_ES: NonNullable<EliasProps['books']> = [
     art: 'sunrise',
     colors: PORTADA_NARANJA,
     chapter: 'Del blog',
-    chapterTitle: 'El cheque no te sienta en la mesa',
-    text: 'El ingreso universal le da a la gente un cheque. Las cooperativas le dan una silla en la mesa.',
+    chapterTitle: '¿Un cheque o una silla?',
+    text: 'El ingreso universal le da a la gente un cheque. Las cooperativas le dan una silla en la mesa. ¿Cuál se sostiene mejor?',
     href: '/blog/propiedad-no-limosna',
   },
   {
@@ -30,8 +30,8 @@ const LIBROS_ES: NonNullable<EliasProps['books']> = [
     art: 'days',
     colors: PORTADA_AZUL,
     chapter: 'Del blog',
-    chapterTitle: 'No es innovación',
-    text: 'Si una tecnología solo funciona para quien ya tenía señal, inglés y tarjeta de crédito, no es innovación: es privilegio con mejor diseño.',
+    chapterTitle: '¿Innovación o privilegio?',
+    text: 'Si una tecnología solo funciona para quien ya tenía señal, inglés y tarjeta de crédito, ¿es innovación o privilegio con mejor diseño?',
     href: '/blog/el-acceso-no-puede-ser-un-privilegio',
   },
   {
@@ -70,7 +70,7 @@ const LIBROS_EN: NonNullable<EliasProps['books']> = [
     colors: PORTADA_NARANJA,
     chapter: 'From the blog',
     chapterTitle: 'Cooperative AI',
-    text: 'Puerto Rico has more than a million co-op members, but no bridge to AI. This brief argues for building one.',
+    text: 'Puerto Rico has more than a million co-op members, but no bridge to AI. This brief asks what building one would take.',
     href: '/blog/ownership-not-handouts-cooperative-ai',
   },
   {
@@ -81,8 +81,8 @@ const LIBROS_EN: NonNullable<EliasProps['books']> = [
     art: 'days',
     colors: PORTADA_AZUL,
     chapter: 'From the blog',
-    chapterTitle: 'Real levers',
-    text: 'Commons governance, public procurement and regional coordination give small, non-sovereign economies real levers over AI.',
+    chapterTitle: 'Which levers?',
+    text: 'Commons governance, public procurement and regional coordination: do they give small, non-sovereign economies real levers over AI?',
     href: '/blog/ai-governance-non-sovereign-economies',
   },
   { ...LIBROS_ES[0], label: 'In Spanish', chapter: 'From the blog' },
@@ -96,7 +96,7 @@ const COPIA = {
     read: 'Abrir',
     home: '/',
     left: [
-      { label: 'Tesis', href: '#tesis' },
+      { label: 'Debate', href: '#tesis' },
       { label: 'Agenda', href: '#agenda' },
     ],
     right: [
@@ -107,9 +107,9 @@ const COPIA = {
     status: { label: 'Escribiendo', detail: 'Policy brief' },
     intro: {
       roles: ['Política pública', 'Operaciones', 'Puerto Rico'],
-      headline: ['La IA ya llegó', 'a Puerto Rico.', 'El acceso, todavía no.'],
+      headline: ['La IA ya llegó', 'a Puerto Rico.', '¿Y el acceso?'],
       description:
-        'Política pública y gobernanza de la tecnología para economías pequeñas y no soberanas. La pregunta no es si la IA llega, sino quién queda adentro.',
+        'Política pública y gobernanza de la tecnología para economías pequeñas y no soberanas. ¿Quién queda adentro cuando la IA llega?',
     },
     alt: 'Saúl A. González, sonriendo, con chaqueta color vino',
     books: LIBROS_ES,
@@ -122,10 +122,10 @@ const COPIA = {
       seal: 'S',
       sealing: 'Sellada para mañana',
       messages: [
-        'Que cada incentivo venga con contrato: reinversión local, empleo y conocimiento.',
-        'Que las comunidades sean dueñas de los datos y las plataformas que generan valor.',
-        'Que la conectividad llegue a todos, no solo a quien ya tenía señal.',
-        'Que escribamos nuestras propias reglas de IA, aunque no escribamos las globales.',
+        '¿Y si cada incentivo viniera con contrato: reinversión local, empleo y conocimiento?',
+        '¿Y si las comunidades fueran dueñas de los datos y las plataformas que generan valor?',
+        '¿Y si la conectividad llegara a todos, no solo a quien ya tenía señal?',
+        '¿Y si escribiéramos nuestras propias reglas de IA, aunque no escribamos las globales?',
       ],
       counter: 'Carta',
     },
@@ -136,7 +136,7 @@ const COPIA = {
     read: 'Open',
     home: '/en',
     left: [
-      { label: 'Thesis', href: '#tesis' },
+      { label: 'Debate', href: '#tesis' },
       { label: 'Agenda', href: '#agenda' },
     ],
     right: [
@@ -147,9 +147,9 @@ const COPIA = {
     status: { label: 'Now writing', detail: 'Policy brief' },
     intro: {
       roles: ['Public policy', 'Operations', 'Puerto Rico'],
-      headline: ['AI has arrived', 'in Puerto Rico.', 'Access hasn’t.'],
+      headline: ['AI has arrived', 'in Puerto Rico.', 'And access?'],
       description:
-        'Public policy and technology governance for small, non-sovereign economies. The question is not whether AI arrives, but who is inside when it does.',
+        'Public policy and technology governance for small, non-sovereign economies. Who is inside when AI arrives?',
     },
     alt: 'Saúl A. González, smiling, in a wine-colored jacket',
     books: LIBROS_EN,
@@ -162,10 +162,10 @@ const COPIA = {
       seal: 'S',
       sealing: 'Sealed for tomorrow',
       messages: [
-        'May every incentive come with a contract: local reinvestment, jobs and knowledge.',
-        'May communities own the data and platforms that create value.',
-        'May connectivity reach everyone, not just those who already had a signal.',
-        'May we write our own AI rules, even if we don’t write the global ones.',
+        'What if every incentive came with a contract: local reinvestment, jobs and knowledge?',
+        'What if communities owned the data and platforms that create value?',
+        'What if connectivity reached everyone, not just those who already had a signal?',
+        'What if we wrote our own AI rules, even if we don’t write the global ones?',
       ],
       counter: 'Letter',
     },

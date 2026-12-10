@@ -36,7 +36,7 @@ Our capacity to respond is limited by structure. Under the federal law known as 
 
 Who decides how a technology gets used? Daron Acemoglu and Simon Johnson argue in *Power and Progress* that whether a new technology benefits workers depends on who has the power to shape how it is used. Their account refuses technological fatalism: automation is a set of choices, and choices have owners. One limit for this question is that their remedies assume a national government able to tax and regulate, so a territory has to apply the insight through procurement and community institutions.
 
-Kate Crawford's *Atlas of AI* adds the material side. AI is not weightless or abstract. It is an extractive industry built on natural resources, human labor and the continuous capture of data, with costs that fall far from where the value is booked. She makes the supply chain visible, but she is better at diagnosing than prescribing. A territory is a convenient place to extract from because it is unlikely to push back, so one response is to organize the pushing back.
+Kate Crawford's *Atlas of AI* adds the material side. AI is not weightless or abstract. In her account it is an extractive industry built on natural resources, human labor and the continuous capture of data, with costs that fall far from where the value is booked. She makes the supply chain visible, but she is better at diagnosing than prescribing. A territory is a convenient place to extract from because it is unlikely to push back, so one response is to organize the pushing back.
 
 ### Neither the state alone nor the market alone
 

@@ -16,7 +16,7 @@ Where a claim is a judgment rather than established evidence, the text says so.
 
 This brief asks one question: **who will own the data and the AI systems that increasingly decide how a small, non-sovereign economy works, and can cooperatives be the answer?** The position defended here is a hypothesis, not a proven fact: that places like Puerto Rico could pursue cooperative ownership of data and AI infrastructure alongside a social floor, and that Puerto Rico looks unusually well placed to test it. The strongest opposing view is that a plain income floor is faster and works now, and the last section takes it up.
 
-The question is timely because the pattern is already visible. A small economy that waits may end up a customer of systems governed, priced and trained elsewhere.
+The question is timely because the pattern is already visible. A small economy that waits may end up a customer of systems governed, priced and trained elsewhere. This is not an argument against markets or firms. It asks how many people take part as owners when AI and robots multiply what is produced, and what happens if those gains concentrate in a few very large corporations. Broadly shared, these tools could act as equalizers of everyone's potential.
 
 For the income side of this debate, see my earlier piece on [what universal basic income leaves out](/blog/lo-que-le-falta-al-ingreso-universal).
 

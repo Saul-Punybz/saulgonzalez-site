@@ -17,7 +17,7 @@ Esas condiciones son las que no caben en un cheque. Un pago alivia el mes, pero 
 
 Esto importa ahora porque la discusión pública sobre la IA se ha quedado en un solo carril. Unos preguntan cuántos empleos se pierden y otros cuánto dinero habría que repartir. Casi nadie pregunta qué le pasa a una persona cuando el empleo, que además de salario le daba horario, compañía y sentido de ser útil, desaparece. Si no se contesta con tiempo, el riesgo es diseñar sistemas generosos en lo económico que dejen a la gente sin lugar.
 
-Aclaro lo que no digo: que recibir ayuda quite dignidad, ni que quien recibe un cheque valga menos. Digo que el cheque, por sí solo, no construye las condiciones para ser tratado como igual, y que la propiedad, repartida con cuidado, sí puede ayudar.
+Aclaro lo que no digo: que recibir ayuda quite dignidad, ni que quien recibe un cheque valga menos. Digo que el cheque, por sí solo, no construye las condiciones para ser tratado como igual, y que la propiedad, repartida con cuidado, sí puede ayudar. Tampoco se plantea contra el mercado ni contra la empresa: la discusión es cuánta gente participa como dueña cuando la IA y los robots multiplican lo que se produce, y qué ocurre si esa ganancia se concentra en pocas corporaciones. Si el acceso es amplio, esas herramientas podrían ayudar a que más personas desarrollen su potencial.
 
 ## El problema
 

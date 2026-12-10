@@ -17,7 +17,7 @@ Este artículo trata de qué se puede aprender de las cooperativas que sí han f
 
 La pregunta central: **si la propiedad compartida funciona en otros lugares, ¿por qué funcionó allá, y qué haría falta para que funcione aquí?**
 
-La posición contraria, en su mejor versión, dice que la IA necesita capital de miles de millones, que las cooperativas son lentas y que ser dueño no salva de un mercado cruel. La posición que defiendo, como opinión y no como dato, es otra: Puerto Rico quizá no necesite importar un modelo, sino que las cooperativas que ya tiene sean dueñas, juntas, de las herramientas de IA y de los datos de sus socios, con reglas escritas que se cumplan. El resto del texto la pone a prueba con evidencia y dice dónde puede fallar.
+La posición contraria, en su mejor versión, dice que la IA necesita capital de miles de millones, que las cooperativas son lentas y que ser dueño no salva de un mercado cruel. La posición que defiendo, como opinión y no como dato, es otra: Puerto Rico quizá no necesite importar un modelo, sino que las cooperativas que ya tiene sean dueñas, juntas, de las herramientas de IA y de los datos de sus socios, con reglas escritas que se cumplan. El resto del texto la pone a prueba con evidencia y dice dónde puede fallar. Conviene aclarar que no es una discusión contra el mercado ni contra la empresa: es una pregunta sobre cuánta gente participa como dueña de las herramientas de IA, y sobre qué ocurre si sus beneficios se concentran en pocas corporaciones muy grandes. La IA podría ser un ecualizador para los negocios pequeños y las cooperativas si el acceso y la propiedad son amplios.
 
 ## El problema
 

@@ -15,7 +15,7 @@ La posición que defiendo es que se queda corta. No por mezquina, sino porque qu
 
 **¿Quién es dueño de lo que produce el valor?**
 
-Esa es la pregunta en discusión. La conversación sobre IA y trabajo suele quedarse en cuánto dinero hay que repartir cuando las máquinas hagan más, y casi nunca pregunta quién es dueño de las máquinas, de los datos con que se entrenan y de las plataformas por donde pasa el trabajo. Mientras no se conteste eso, repartir dinero podría ser tratar el síntoma, porque si la automatización no distribuye lo que produce, lo acumula en quien tiene el título de propiedad.
+Esa es la pregunta en discusión. La conversación sobre IA y trabajo suele quedarse en cuánto dinero hay que repartir cuando las máquinas hagan más, y casi nunca pregunta quién es dueño de las máquinas, de los datos con que se entrenan y de las plataformas por donde pasa el trabajo. Mientras no se conteste eso, repartir dinero podría ser tratar el síntoma, porque si la automatización no distribuye lo que produce, lo acumula en quien tiene el título de propiedad. Lo planteo desde una postura capitalista y no contra el mercado: se trata de más dueños y más competencia, y de qué pasa si la ganancia de la IA y los robots se concentra en unas pocas corporaciones muy grandes, cuando podrían ser ecualizadores del potencial de todos.
 
 La hipótesis que propongo discutir cabe en una frase: **¿el ingreso sin propiedad mantiene a la gente como dependiente y no como dueña?** No es un juicio sobre quien recibe un cheque sino sobre el diseño. Un cheque depende de que alguien más decida seguir firmándolo, y una silla en la mesa depende de que uno siga teniendo el voto.
 
@@ -51,7 +51,7 @@ Ahora fijémonos en lo que ninguno de esos pilotos cambió: nadie terminó siend
 
 La hipótesis es que quien recibe el ingreso no es quien decide, y que decide quien tiene la propiedad: el empleado cobra y el dueño vota.
 
-El argumento es mecánico. Quien es dueño escoge en qué se reinvierte, qué se automatiza, a quién se le sube el precio y quién entra a la mesa. Quien recibe un pago, por justo que sea, se queda en el lado de recibir. Con la IA, si el valor se concentra en el dueño del modelo y la respuesta es un cheque mensual, el mensaje sería: ustedes se quedan con la máquina y nosotros con una mesada. La posición que defiendo es que respetar a una persona incluye darle la posibilidad de participar en las decisiones que le afectan, no solo de recibir lo que otros decidieron.
+El argumento es mecánico. Quien es dueño escoge en qué se reinvierte, qué se automatiza, a quién se le sube el precio y quién entra a la mesa. Quien recibe un pago, por justo que sea, se queda en el lado de recibir. Con la IA, si el valor se concentra en el dueño del modelo y la respuesta es un cheque mensual, el mensaje sería: la máquina es de pocos y a los demás les toca una mesada. La posición que defiendo es que respetar a una persona incluye darle la posibilidad de participar en las decisiones que le afectan, no solo de recibir lo que otros decidieron.
 
 ### La alternativa más fuerte no es la mía
 

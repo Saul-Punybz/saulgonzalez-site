@@ -110,3 +110,12 @@ Un lugar para conversar y discutir ideas de política pública sobre tecnología
 
 ## Puny.bz solo en la bio (Saúl, 10 dic 2026)
 Puny.bz no se nombra en artículos, portada, interactivos ni llms.txt. Solo en la sección Bio del sitio. Si hace falta divulgar un interés (por ejemplo Ley 60), se dice "la empresa donde trabajo", sin nombre.
+8. Siguen vigentes: no mencionar Arecibo en artículos; pilotos en San Juan; no hablar de levantar capital; en artículos solo se nombra a Saúl y a Puny.bz.
+
+## Marco ideológico (Saúl, 10 dic 2026): capitalista, a favor de la equidad
+En palabras del autor: "Yo soy capitalista, esto no es una propuesta socialista o comunista. Es una propuesta para traer equidad en un mundo donde, si dejamos a las grandes corporaciones con todo, el resto terminaremos sin nada. La IA y los robots son ecualizadores y deben ser de la humanidad, para ayudarnos a crecer el potencial de todos, no de unos pocos."
+- La propuesta es **pro mercado y pro empresa**: más dueños, más competencia, más gente con capital. No es estatizar, expropiar ni repartir por decreto. La propiedad amplia (cooperativas, acciones de empleados, fondos ciudadanos) se presenta como capitalismo con más participantes.
+- El riesgo que se discute es la **concentración**: pocas corporaciones muy grandes quedándose con las ganancias de la IA y la automatización. No es "el capital" ni "los empresarios" en general.
+- La IA y los robots se describen como **ecualizadores posibles**: herramientas que pueden ampliar el potencial de todos si el acceso y la propiedad son amplios.
+- Evitar lenguaje que suene anticapitalista o de lucha de clases ("el capital explota", "los ricos", "redistribuir la riqueza" como fin, "abolir", "colectivizar"). Preferir: equidad, oportunidad, competencia, acceso, participación, dueños.
+- Sigue valiendo todo lo anterior: tono de debate, la evidencia carga el argumento, sin autoridad personal.

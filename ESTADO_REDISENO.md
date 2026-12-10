@@ -45,3 +45,12 @@ Meta: publicar a mediados de enero 2027. Rama: `rediseno-politica`. **EN PRODUCC
 - Verificación: 208 enlaces, todos responden (los 403 son GAO/BLS/IMF/Rutgers, que bloquean bots). 72 de 81 cifras en texto de enlace halladas en la página fuente; las otras 9 están en sitios que no dejan leer por script.
 - La cifra 1,161,760 socios es correcta; el enlace bueno es la nota de Primera Hora "crece-la-industria-de-cooperativas".
 - Falta: OK de Saul para publicar los 8 en producción. Desplegar producción siempre desde un checkout limpio.
+
+## Plantilla única y reescritura (10 dic 2026, tarde)
+- Saul pidió: fuera Arecibo de los escritos, pilotos en San Juan, "más carne", y la misma estructura en todos. Plantilla en `content/PLANTILLA_ARTICULOS.md` (7 secciones).
+- El blog pinta gráficas (`:::grafica`) y tablas markdown (`app/blog/[slug]/page.tsx`, `app/blog/blog.css`).
+- 14 artículos reescritos (12 ES + 2 EN), ~3,200 a 3,500 palabras. En rama `rediseno-politica` y preview; producción sigue con las versiones cortas de los 6 publicados. Los 8 nuevos siguen sin publicar.
+- Título y slug nuevos en producción: el-acceso-no-puede-ser-un-privilegio (redirige el viejo).
+- Quitada la cifra de Gough 76/14 (UNESCO muerto) de todos.
+- Sin tocar: bio del sitio ("De Arecibo"), posts viejos de negocio, puerto-rico-tiene-capital.
+- Falta: OK de Saul para producción (desde checkout limpio).

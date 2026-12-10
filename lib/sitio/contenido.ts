@@ -29,7 +29,7 @@ const es = {
     body: 'Los negocios pequeños y medianos son el 93.2% de los establecimientos de Puerto Rico y el 44.8% del empleo privado (DDEC, 2024). Si una tecnología nueva cambia sus números, la discusión es quién gana, quién paga y a quién deja afuera. Esa cuenta rara vez está sobre la mesa cuando se escribe la política.',
     items: [
       { k: '15+ años', l: 'fundando y operando empresas en Puerto Rico' },
-      { k: 'Operaciones', l: 'COO de Puny.bz y VP de Operaciones de ALPFA Puerto Rico' },
+      { k: 'Operaciones', l: 'sistemas, procesos, logística y presupuesto' },
     ],
     cierre: 'Una política que no cuadra para el negocio pequeño ni para el hogar pobre, ¿se puede llamar buena política? Que contesten los números, y lo que otros países ya probaron.',
   },
@@ -59,7 +59,7 @@ const es = {
       { v: 1873, fmt: 'year', l: 'año en que comenzó el movimiento cooperativo en la isla', s: 'J. J. Ramírez, 2026' },
     ],
     hueco: 'Puerto Rico tiene la infraestructura cooperativa, pero no el puente hacia la IA. ¿Cómo se construiría ese puente?',
-    ley60: { q: '¿Un incentivo sin contrato construye país, o solo preserva capital?', b: 'En 2025, el 14% de los decretos de exportación de servicios auditados y el 22% de los de individuos inversionistas estaban en incumplimiento, según el DDEC. Irlanda recuperó unos €54.8 millones en subvenciones en diez años. Puny.bz opera bajo Ley 60: la pregunta también nos toca.' },
+    ley60: { q: '¿Un incentivo sin contrato construye país, o solo preserva capital?', b: 'En 2025, el 14% de los decretos de exportación de servicios auditados y el 22% de los de individuos inversionistas estaban en incumplimiento, según el DDEC. Irlanda recuperó unos €54.8 millones en subvenciones en diez años. ¿Qué condiciones se podrían medir aquí?' },
   },
   modelos: {
     eyebrow: 'Interactivo',
@@ -147,7 +147,7 @@ const en: Content = {
     body: 'Small and mid-sized businesses are 93.2% of Puerto Rico’s establishments and 44.8% of private employment (DDEC, 2024). When a new technology changes their numbers, the debate is who wins, who pays and who gets left out. That arithmetic is rarely on the table when policy is written.',
     items: [
       { k: '15+ years', l: 'founding and running companies in Puerto Rico' },
-      { k: 'Operations', l: 'COO of Puny.bz and VP of Operations at ALPFA Puerto Rico' },
+      { k: 'Operations', l: 'systems, processes, logistics and budgets' },
     ],
     cierre: 'If a policy doesn’t add up for the small business or the poor household, can we call it good policy? Let the numbers answer, along with what other countries have already tried.',
   },
@@ -177,7 +177,7 @@ const en: Content = {
       { v: 1873, fmt: 'year', l: 'year the island’s cooperative movement began', s: 'J. J. Ramírez, 2026' },
     ],
     hueco: 'Puerto Rico has the cooperative infrastructure, but not the bridge to AI. How would that bridge be built?',
-    ley60: { q: 'Does an incentive without a contract build a country, or just preserve capital?', b: 'In 2025, 14% of audited export-services decrees and 22% of individual-investor decrees were out of compliance, according to Puerto Rico’s DDEC. Ireland clawed back about €54.8 million in grants over ten years. Puny.bz operates under Act 60: the question applies to us too.' },
+    ley60: { q: 'Does an incentive without a contract build a country, or just preserve capital?', b: 'In 2025, 14% of audited export-services decrees and 22% of individual-investor decrees were out of compliance, according to Puerto Rico’s DDEC. Ireland clawed back about €54.8 million in grants over ten years. Which conditions could be measured here?' },
   },
   modelos: {
     eyebrow: 'Interactive',

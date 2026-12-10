@@ -54,3 +54,9 @@ Meta: publicar a mediados de enero 2027. Rama: `rediseno-politica`. **EN PRODUCC
 - Quitada la cifra de Gough 76/14 (UNESCO muerto) de todos.
 - Sin tocar: bio del sitio ("De Arecibo"), posts viejos de negocio, puerto-rico-tiene-capital.
 - Falta: OK de Saul para producción (desde checkout limpio).
+
+## 10 dic 2026 (tarde): voz de debate y Puny.bz solo en la bio
+- Producción (`main`): portada completa en tono de debate (preguntas, cifras, otros países), ES y EN. Puny.bz solo en Proyectos y Bio.
+- Rama `rediseno-politica`: los 14 artículos con plantilla de 7 secciones, gráficas, pasada de voz y sin nombrar la empresa. **Sin publicar**; esperan el "publica" de Saúl. Los artículos en vivo siguen siendo las versiones cortas con la voz anterior.
+- Reglas nuevas en `content/PLANTILLA_ARTICULOS.md`: voz de debate; Puny.bz solo en la bio; Arecibo fuera; pilotos en San Juan.
+- Abierto: ¿la tarjeta de Puny.bz en "Proyectos" se queda?; ¿se quita Arecibo de la bio?; posts viejos de negocios siguen nombrando la empresa.

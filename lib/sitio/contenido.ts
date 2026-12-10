@@ -14,7 +14,7 @@ const es = {
     title: 'Saúl A. González — Política pública y gobernanza de la tecnología desde Puerto Rico',
     description: 'La inteligencia artificial ya llegó a Puerto Rico. ¿Y el acceso? Un espacio para discutir política pública, propiedad cooperativa y gobernanza de IA para economías pequeñas y no soberanas.',
   },
-  nav: { tesis: 'Debate', modelos: 'Modelos', agenda: 'Agenda', escritos: 'Blog', proyectos: 'Proyectos', bio: 'Bio', contacto: 'Contacto', other: 'EN', otherLabel: 'Read in English' },
+  nav: { tesis: 'Debate', modelos: 'Modelos', agenda: 'Agenda', glosario: 'Glosario', escritos: 'Blog', proyectos: 'Proyectos', bio: 'Bio', contacto: 'Contacto', other: 'EN', otherLabel: 'Read in English' },
   hero: {
     eyebrow: 'Saúl A. González · Puerto Rico',
     title: ['La inteligencia artificial ya llegó a Puerto Rico.', '¿Y el acceso?'],
@@ -76,6 +76,21 @@ const es = {
     title: '¿Qué es progreso?',
     sub: '¿Cambia la foto de Puerto Rico según lo que decidimos contar? Mueve los pesos y mira los números.',
   },
+  glosario: {
+    eyebrow: 'Glosario',
+    title: '¿Qué significa cada palabra de este debate?',
+    sub: 'Sin jerga y sin conocimientos previos. Toca un término para verlo a fondo.',
+    all: 'Ver todas las definiciones',
+    credit: ['Ilustraciones: ', 'Open Peeps', '. Animación: ', 'Skiper UI', '.'],
+    page: {
+      title: 'Glosario: la IA, el trabajo y la propiedad en palabras claras',
+      h1: 'Glosario: la IA, el trabajo y la propiedad en palabras claras',
+      description: 'Las palabras que aparecen en el debate sobre la inteligencia artificial, el trabajo, el ingreso y la propiedad, explicadas sin jerga, con ejemplos y los argumentos de cada lado.',
+      intro: 'Las palabras que aparecen en este debate, explicadas sin jerga. Toca un término para verlo a fondo.',
+      home: 'Volver al inicio',
+      setName: 'Glosario de la IA, el trabajo y la propiedad',
+    },
+  },
   agenda: {
     eyebrow: 'Agenda de política pública',
     title: 'Seis políticas para discutir',
@@ -131,7 +146,7 @@ const en: Content = {
     title: 'Saúl A. González — Public policy and technology governance from Puerto Rico',
     description: 'Artificial intelligence has arrived in Puerto Rico. And access? A space to discuss public policy, cooperative ownership and AI governance for small, non-sovereign economies.',
   },
-  nav: { tesis: 'Debate', modelos: 'Models', agenda: 'Agenda', escritos: 'Blog', proyectos: 'Projects', bio: 'Bio', contacto: 'Contact', other: 'ES', otherLabel: 'Leer en español' },
+  nav: { tesis: 'Debate', modelos: 'Models', agenda: 'Agenda', glosario: 'Glossary', escritos: 'Blog', proyectos: 'Projects', bio: 'Bio', contacto: 'Contact', other: 'ES', otherLabel: 'Leer en español' },
   hero: {
     eyebrow: 'Saúl A. González · Puerto Rico',
     title: ['Artificial intelligence has arrived in Puerto Rico.', 'And access?'],
@@ -192,6 +207,21 @@ const en: Content = {
     eyebrow: 'Interactive',
     title: 'What counts as progress?',
     sub: 'Does the picture of Puerto Rico change with what we decide to count? Move the weights and look at the numbers.',
+  },
+  glosario: {
+    eyebrow: 'Glossary',
+    title: 'What does each word in this debate mean?',
+    sub: 'No jargon and no background needed. Tap a term to read it in depth.',
+    all: 'See all definitions',
+    credit: ['Illustrations: ', 'Open Peeps', '. Animation: ', 'Skiper UI', '.'],
+    page: {
+      title: 'Glossary: AI, work and ownership in plain words',
+      h1: 'Glossary: AI, work and ownership in plain words',
+      description: 'The words that come up in the debate about artificial intelligence, work, income and ownership, explained without jargon, with examples and the best argument on each side.',
+      intro: 'The words that come up in this debate, explained without jargon. Tap a term to read it in depth.',
+      home: 'Back to the home page',
+      setName: 'Glossary of AI, work and ownership',
+    },
   },
   agenda: {
     eyebrow: 'Policy agenda',

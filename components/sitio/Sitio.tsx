@@ -7,6 +7,8 @@ import ModelosInfografia from './ModelosInfografia'
 import ChequeVsSilla from './ChequeVsSilla'
 import QueEsProgreso from './QueEsProgreso'
 import HeroElias from './HeroElias'
+import Glosario from './Glosario'
+import GlosarioBanda from './GlosarioBanda'
 
 const ICONS: Record<string, JSX.Element> = {
   linkedin: <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.3 21 14.7V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9z" />,
@@ -162,6 +164,19 @@ export default function Sitio({ lang }: { lang: Lang }) {
               <p className="sg-lead">{c.incentivos.sub}</p>
             </div>
             <QueEsProgreso lang={lang} />
+          </div>
+        </section>
+
+        {/* GLOSARIO */}
+        <section id="glosario" className="sg-section sg-band-1">
+          <div className="sg-wrap">
+            <div className="sg-head sg-reveal">
+              <p className="sg-eyebrow">{c.glosario.eyebrow}</p>
+              <h2>{c.glosario.title}</h2>
+              <p className="sg-lead">{c.glosario.sub}</p>
+            </div>
+            <GlosarioBanda lang={lang} />
+            <Glosario lang={lang} limite={8} verTodosHref={lang === 'es' ? '/glosario' : '/en/glossary'} />
           </div>
         </section>
 

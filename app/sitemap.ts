@@ -31,6 +31,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
     },
     {
+      url: 'https://saulgonzalez.pro/glosario',
+      lastModified: new Date(),
+      alternates: { languages: { es: 'https://saulgonzalez.pro/glosario', en: 'https://saulgonzalez.pro/en/glossary' } },
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://saulgonzalez.pro/en/glossary',
+      lastModified: new Date(),
+      alternates: { languages: { es: 'https://saulgonzalez.pro/glosario', en: 'https://saulgonzalez.pro/en/glossary' } },
+      changeFrequency: 'monthly',
+      priority: 0.75,
+    },
+    {
       url: 'https://saulgonzalez.pro/privacidad',
       lastModified: new Date(),
       changeFrequency: 'yearly',

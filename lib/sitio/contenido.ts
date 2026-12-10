@@ -18,7 +18,7 @@ const es = {
   hero: {
     eyebrow: 'Saúl A. González · Puerto Rico',
     title: ['La inteligencia artificial ya llegó a Puerto Rico.', 'El acceso, todavía no.'],
-    sub: 'Trabajo en política pública y gobernanza de la tecnología para economías pequeñas y no soberanas, empezando por Puerto Rico y el Caribe. Vengo de vender, operar y levantar capital, no de la política.',
+    sub: 'Trabajo en política pública y gobernanza de la tecnología para economías pequeñas y no soberanas, empezando por Puerto Rico y el Caribe. Vengo de vender y operar negocios, no de la política.',
     tag: 'Políticas hechas en Puerto Rico. Diseñadas para el mundo.',
     cta1: 'Lee la agenda',
     cta2: 'Juega con los modelos',
@@ -26,7 +26,7 @@ const es = {
   terreno: {
     eyebrow: 'Desde el terreno',
     title: 'No soy político. Vengo del lado de los números.',
-    body: 'He vendido, cobrado, hecho nómina y levantado capital desde Puerto Rico. Sé cómo funcionan los números para un negocio de aquí, y por eso sé qué pasa cuando una tecnología nueva los cambia: quién gana, quién paga y a quién deja afuera.',
+    body: 'He vendido, cobrado y hecho nómina desde Puerto Rico. Sé cómo funcionan los números para un negocio de aquí, y por eso sé qué pasa cuando una tecnología nueva los cambia: quién gana, quién paga y a quién deja afuera.',
     items: [
       { k: '15+ años', l: 'fundando y operando empresas en Puerto Rico' },
       { k: 'Operaciones', l: 'COO de Puny.bz y VP de Operaciones de ALPFA Puerto Rico' },
@@ -100,7 +100,7 @@ const es = {
     eyebrow: 'Proyectos y evidencia',
     title: 'Lo que he construido',
     items: [
-      { t: 'Puny.bz', r: 'Fundador y COO · desde 2023', b: 'Infraestructura digital para negocios pequeños en Puerto Rico y América Latina. Estrategia, operaciones, finanzas y relación con inversionistas. Pasé por Parallel18 y levanté capital de riesgo desde la isla.', href: 'https://puny.bz' },
+      { t: 'Puny.bz', r: 'Fundador y COO · desde 2023', b: 'Infraestructura digital para negocios pequeños en Puerto Rico y América Latina. Estrategia, operaciones y finanzas. Pasé por Parallel18.', href: 'https://puny.bz' },
       { t: 'ALPFA Puerto Rico', r: 'Vicepresidente de Operaciones', b: 'Sistemas, operaciones y logística del capítulo: procesos, eventos, presupuesto y gobernanza para una organización de profesionales latinos.', href: null },
       { t: 'Ngen Energy', r: 'Cofundador y presidente · 2011–2015', b: 'Desarrollo de la primera biorefinería de etanol en Puerto Rico, en Arecibo.', href: null },
     ],
@@ -110,7 +110,7 @@ const es = {
     title: 'De Arecibo',
     body: [
       'Me crié en Arecibo y estudié en escuela pública. Me formé en Ingeniería Eléctrica en la Universidad de Puerto Rico en Mayagüez.',
-      'Llevo más de quince años fundando y operando empresas desde Puerto Rico: una biorefinería de etanol, startups de mercados locales y hoy Puny.bz. Nadie en mi red tenía capital de riesgo; aprendí a hacer pitch, a armar un data room y a levantar capital desde un lugar que no estaba en el mapa.',
+      'Llevo más de quince años fundando y operando empresas desde Puerto Rico: una biorefinería de etanol, startups de mercados locales y hoy Puny.bz.',
       'Hoy también soy Vicepresidente de Operaciones de ALPFA Puerto Rico. Mi oficio es que los sistemas funcionen: procesos, logística, presupuesto y gente.',
       'Esa experiencia es la base de mi trabajo en política pública: sé dónde fallan los incentivos porque los uso, y sé quién se queda afuera porque estuve afuera.',
     ],
@@ -136,7 +136,7 @@ const en: Content = {
   hero: {
     eyebrow: 'Saúl A. González · Puerto Rico',
     title: ['Artificial intelligence has arrived in Puerto Rico.', 'Access hasn’t.'],
-    sub: 'I work on public policy and technology governance for small, non-sovereign economies, starting with Puerto Rico and the Caribbean. I come from selling, operating and raising capital, not from politics.',
+    sub: 'I work on public policy and technology governance for small, non-sovereign economies, starting with Puerto Rico and the Caribbean. I come from selling and operating businesses, not from politics.',
     tag: 'Policy built in Puerto Rico. Designed for the world.',
     cta1: 'Read the agenda',
     cta2: 'Play with the models',
@@ -144,7 +144,7 @@ const en: Content = {
   terreno: {
     eyebrow: 'From the ground',
     title: 'I’m not a politician. I come from the numbers side.',
-    body: 'I’ve sold, collected, made payroll and raised capital from Puerto Rico. I know how the numbers work for a local business, which is why I know what happens when a new technology changes them: who wins, who pays and who gets left out.',
+    body: 'I’ve sold, collected and made payroll from Puerto Rico. I know how the numbers work for a local business, which is why I know what happens when a new technology changes them: who wins, who pays and who gets left out.',
     items: [
       { k: '15+ years', l: 'founding and running companies in Puerto Rico' },
       { k: 'Operations', l: 'COO of Puny.bz and VP of Operations at ALPFA Puerto Rico' },
@@ -218,7 +218,7 @@ const en: Content = {
     eyebrow: 'Projects & evidence',
     title: 'What I’ve built',
     items: [
-      { t: 'Puny.bz', r: 'Founder & COO · since 2023', b: 'Digital infrastructure for small businesses in Puerto Rico and Latin America. Strategy, operations, finance and investor relations. Went through Parallel18 and raised venture capital from the island.', href: 'https://puny.bz' },
+      { t: 'Puny.bz', r: 'Founder & COO · since 2023', b: 'Digital infrastructure for small businesses in Puerto Rico and Latin America. Strategy, operations and finance. Went through Parallel18.', href: 'https://puny.bz' },
       { t: 'ALPFA Puerto Rico', r: 'Vice President of Operations', b: 'Systems, operations and logistics for the chapter: processes, events, budget and governance for an organization of Latino professionals.', href: null },
       { t: 'Ngen Energy', r: 'Co-founder & President · 2011–2015', b: 'Developed Puerto Rico’s first ethanol biorefinery, in Arecibo.', href: null },
     ],
@@ -228,7 +228,7 @@ const en: Content = {
     title: 'From Arecibo',
     body: [
       'I grew up in Arecibo and went to public school. I trained in Electrical Engineering at the University of Puerto Rico at Mayagüez.',
-      'I’ve spent more than fifteen years founding and running companies from Puerto Rico: an ethanol biorefinery, local-market startups and now Puny.bz. No one in my network had venture capital; I learned to pitch, build a data room and raise capital from a place that wasn’t on the map.',
+      'I’ve spent more than fifteen years founding and running companies from Puerto Rico: an ethanol biorefinery, local-market startups and now Puny.bz.',
       'I also serve as Vice President of Operations at ALPFA Puerto Rico. My craft is making systems work: processes, logistics, budget and people.',
       'That experience grounds my policy work: I know where incentives fail because I use them, and I know who gets left out because I was left out.',
     ],

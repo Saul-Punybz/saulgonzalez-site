@@ -39,7 +39,7 @@ Eso no es un ataque al emprendedor. Es entender de dónde viene lo que tenemos.
 
 Mariana Mazzucato lo documenta en *The Entrepreneurial State*: buena parte de la innovación privada que celebramos se construyó sobre inversión pública. Investigación financiada por gobiernos, infraestructura pagada por contribuyentes, universidades públicas que formaron a los ingenieros. El riesgo grande lo asumió el público. Las ganancias, muchas veces, se privatizaron.
 
-Yo estudié Ingeniería Eléctrica en la UPR Mayagüez. Una universidad pública. Me crié en Arecibo y fui a escuela pública. Pasé por Parallel18, un programa público de aceleración. No construí lo que tengo solo. Nadie lo hace.
+Yo estudié Ingeniería Eléctrica en la UPR Mayagüez. Una universidad pública. Me crié en Arecibo y fui a escuela pública. No construí lo que tengo solo. Nadie lo hace.
 
 Si eso es cierto para mí, es cierto para cualquiera que reciba un incentivo. La libertad para emprender viene con una obligación de sostener lo que la hizo posible.
 

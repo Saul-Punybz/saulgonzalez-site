@@ -55,7 +55,7 @@ const LIBROS_ES: NonNullable<EliasProps['books']> = [
     colors: PORTADA_AZUL,
     chapter: 'Del blog',
     chapterTitle: 'Vengo del lado de los números',
-    text: 'He vendido, cobrado, hecho nómina y levantado capital desde Puerto Rico.',
+    text: 'He vendido, cobrado y hecho nómina desde Puerto Rico.',
     href: '/blog/no-soy-politico',
   },
 ]
@@ -109,7 +109,7 @@ const COPIA = {
       roles: ['Política pública', 'Operaciones', 'Puerto Rico'],
       headline: ['La IA ya llegó', 'a Puerto Rico.', 'El acceso, todavía no.'],
       description:
-        'Política pública y gobernanza de la tecnología para economías pequeñas y no soberanas. Vengo de vender, operar y levantar capital, no de la política.',
+        'Política pública y gobernanza de la tecnología para economías pequeñas y no soberanas. Vengo de vender y operar negocios, no de la política.',
     },
     alt: 'Saúl A. González, sonriendo, con chaqueta color vino',
     books: LIBROS_ES,
@@ -149,7 +149,7 @@ const COPIA = {
       roles: ['Public policy', 'Operations', 'Puerto Rico'],
       headline: ['AI has arrived', 'in Puerto Rico.', 'Access hasn’t.'],
       description:
-        'Public policy and technology governance for small, non-sovereign economies. I come from selling, operating and raising capital, not from politics.',
+        'Public policy and technology governance for small, non-sovereign economies. I come from selling and operating businesses, not from politics.',
     },
     alt: 'Saúl A. González, smiling, in a wine-colored jacket',
     books: LIBROS_EN,

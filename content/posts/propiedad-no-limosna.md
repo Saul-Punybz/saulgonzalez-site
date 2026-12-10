@@ -29,7 +29,7 @@ Ahora fíjate en lo que esos pilotos no cambiaron: nadie terminó siendo dueño 
 
 ## El cheque no te sienta en la mesa
 
-Yo vengo del lado de los números. He vendido, cobrado, hecho nómina y levantado capital desde Puerto Rico. Y si algo aprendí operando empresas es que el que tiene el ingreso no es el que decide. Decide el que tiene la propiedad.
+Yo vengo del lado de los números. He vendido, cobrado y hecho nómina desde Puerto Rico. Y si algo aprendí operando empresas es que el que tiene el ingreso no es el que decide. Decide el que tiene la propiedad.
 
 El empleado cobra. El dueño vota.
 

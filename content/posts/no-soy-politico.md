@@ -1,6 +1,6 @@
 ---
 title: "No soy político. Vengo del lado de los números."
-excerpt: "He vendido, cobrado, hecho nómina y levantado capital desde Puerto Rico. Por eso escribo de política pública e IA: sé cómo se ven los números de un negocio pequeño y de un hogar pobre cuando llega la automatización."
+excerpt: "He vendido, cobrado y hecho nómina desde Puerto Rico. Por eso escribo de política pública e IA: sé cómo se ven los números de un negocio pequeño y de un hogar pobre cuando llega la automatización."
 date: "2026-12-10"
 tags: ["Política Pública", "Inteligencia Artificial", "Negocios Pequeños", "Economía", "Puerto Rico"]
 readTime: "6 min"
@@ -11,7 +11,7 @@ No soy político. No escribo de política pública para pedir votos.
 
 Vengo de otro lado. Del lado de los números.
 
-Llevo más de quince años fundando y operando empresas desde Puerto Rico. Empecé con una biorefinería de etanol en Arecibo entre 2011 y 2015. Después vinieron startups de mercados locales. Hoy soy COO de Puny.bz, una empresa que sirve a negocios pequeños. Pasé por Parallel18 y levanté capital de riesgo desde la isla sin redes heredadas: nadie en mi círculo tenía capital de riesgo. También soy Vicepresidente de Operaciones de ALPFA Puerto Rico.
+Llevo más de quince años fundando y operando empresas desde Puerto Rico. Empecé con una biorefinería de etanol en Arecibo entre 2011 y 2015. Después vinieron startups de mercados locales. Hoy soy COO de Puny.bz, una empresa que sirve a negocios pequeños.
 
 Nada de eso me hace experto en gobierno. Pero sí me enseñó algo que mucha gente que diseña política pública nunca tuvo que aprender a la fuerza: cómo se ve un mes cuando no cuadra.
 

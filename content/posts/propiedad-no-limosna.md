@@ -59,7 +59,7 @@ Yo quiero el piso de Büchs. Pero quiero algo más encima.
 
 Lo que me hace pensar que esto no es teoría es que en Puerto Rico ya existe.
 
-El movimiento cooperativo en la isla [comenzó en 1873](https://doa.vi.gov/wp-content/uploads/2026/07/5-PR-Coops-Ecosystem-VIDA-USVI.pptx.pdf). Hoy hay [1,161,760 socios de cooperativas](https://www.primerahora.com/noticias/puerto-rico/notas/cooperativas-en-la-isla-cuentan-con-mas-socios-ahora-que-hace-cuatro-anos/) (COSSEC, segundo trimestre de 2025). Un tercio de la población es dueña, con voto, de una institución financiera.
+El movimiento cooperativo en la isla [comenzó en 1873](https://doa.vi.gov/wp-content/uploads/2026/07/5-PR-Coops-Ecosystem-VIDA-USVI.pptx.pdf). Hoy hay [1,161,760 socios de cooperativas](https://www.primerahora.com/noticias/consumo/notas/crece-la-industria-de-cooperativas-de-ahorro-y-credito-en-la-isla/) (COSSEC, segundo trimestre de 2025). Un tercio de la población es dueña, con voto, de una institución financiera.
 
 Las cooperativas de ahorro y crédito [cerraron diciembre de 2025 con cerca de $12,483 millones en activos](https://www.metro.pr/noticias/2026/08/29/estudio-identifica-oportunidades-de-crecimiento-para-cooperativas-frente-a-la-banca-comercial-en-puerto-rico/).
 

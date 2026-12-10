@@ -36,7 +36,7 @@ My argument is that a floor is not enough. Income and services both position peo
 
 ## 3. Puerto Rico as a laboratory
 
-Puerto Rico is not starting from zero. Its cooperative movement [dates to 1873](https://doa.vi.gov/wp-content/uploads/2026/07/5-PR-Coops-Ecosystem-VIDA-USVI.pptx.pdf). As of the second quarter of 2025, cooperatives counted [1,161,760 members](https://www.primerahora.com/noticias/puerto-rico/notas/cooperativas-en-la-isla-cuentan-con-mas-socios-ahora-que-hace-cuatro-anos/) (COSSEC), roughly a third of the population. Credit unions closed December 2025 with [approximately $12,483 million in assets](https://www.metro.pr/noticias/2026/08/29/estudio-identifica-oportunidades-de-crecimiento-para-cooperativas-frente-a-la-banca-comercial-en-puerto-rico/).
+Puerto Rico is not starting from zero. Its cooperative movement [dates to 1873](https://doa.vi.gov/wp-content/uploads/2026/07/5-PR-Coops-Ecosystem-VIDA-USVI.pptx.pdf). As of the second quarter of 2025, cooperatives counted [1,161,760 members](https://www.primerahora.com/noticias/consumo/notas/crece-la-industria-de-cooperativas-de-ahorro-y-credito-en-la-isla/) (COSSEC), roughly a third of the population. Credit unions closed December 2025 with [approximately $12,483 million in assets](https://www.metro.pr/noticias/2026/08/29/estudio-identifica-oportunidades-de-crecimiento-para-cooperativas-frente-a-la-banca-comercial-en-puerto-rico/).
 
 This is a mass-membership, democratically governed financial infrastructure operating on a one-member, one-vote basis, with a regulator, an established legal framework and generations of public trust. That is a rare starting point for an economy this size.
 

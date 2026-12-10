@@ -37,4 +37,11 @@ Meta: publicar a mediados de enero 2027. Rama: `rediseno-politica`. **EN PRODUCC
 - Componente de 21st.dev en `components/ui/elias-author-hero.tsx` (deps: motion, lucide-react). Adaptado: `locale`, `lastScale` para apellidos largos, `a11y`, `href` por libro, `h-19` → `h-[76px]` (Tailwind 3).
 - Ya es el hero del inicio (/ y /en). La barra vieja del sitio se esconde hasta pasar el hero.
 - Foto recortada con Vision de macOS: `public/saul-recorte.webp`.
-- Pendiente: que Saul decida si reemplaza el hero del inicio.
+- En producción desde el 10 dic (commit c2f1557), junto con el blog, los 6 artículos y el icono nuevo (`app/icon.svg`, `app/apple-icon.tsx`: SG sobre azul marino).
+
+## Tanda de 8 artículos (10 dic 2026)
+- Reglas de Saul para el blog: solo se nombran él y Puny.bz (nada de ALPFA, Parallel18, clientes ni inversionistas); nada de "levanté capital"; estilo propuesta filosófica: libros, puntos débiles, modelos de afuera, cómo se criolliza, por qué mueren los planes en PR, por qué propone lo suyo.
+- Nuevos (ES): acceso-a-la-ia-nueva-alfabetizacion, de-quien-es-el-robot, lo-que-le-falta-al-ingreso-universal, la-dignidad-no-se-transfiere, mondragon-no-nacio-en-un-powerpoint, por-que-en-puerto-rico-los-planes-mueren, metricas-que-no-mienten, un-fondo-que-sea-de-todos.
+- Verificación: 208 enlaces, todos responden (los 403 son GAO/BLS/IMF/Rutgers, que bloquean bots). 72 de 81 cifras en texto de enlace halladas en la página fuente; las otras 9 están en sitios que no dejan leer por script.
+- La cifra 1,161,760 socios es correcta; el enlace bueno es la nota de Primera Hora "crece-la-industria-de-cooperativas".
+- Falta: OK de Saul para publicar los 8 en producción. Desplegar producción siempre desde un checkout limpio.

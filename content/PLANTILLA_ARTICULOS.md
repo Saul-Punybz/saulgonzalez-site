@@ -85,3 +85,9 @@ Conserva el frontmatter tal cual (title, date, tags, featured, lang si existe). 
 - Si añadiste fuentes nuevas, anéxalas a `/private/tmp/claude-501/s/075938684243/scratchpad/blogs/<slug>.fuentes.md` (créalo si no existe) con: afirmación, URL, frase de respaldo.
 - No toques ningún otro archivo. No corras git, build ni navegador.
 - Informe final corto: conteo de palabras, qué gráfica(s) y tabla(s) pusiste y con qué fuente, hechos NUEVOS añadidos con su fuente, y cualquier cosa débil o que quitaste.
+
+## Voz: debate, no autoridad (Saúl, 10 dic 2026)
+- Escribe como alguien que filosofa en un debate: plantea la pregunta, pone las posiciones enfrentadas con su mejor versión, y deja que decidan **los números y lo que otros países ya probaron**.
+- Prohibido apoyarse en autoridad personal: nada de "yo lo sé", "por eso sé", "lo sé porque", "vengo de", "he vendido/cobrado", "créanme". La experiencia de Saúl, si aparece, es contexto de una línea, nunca la prueba.
+- En vez de afirmar, pregunta y contesta con evidencia: "¿Construye país un incentivo sin contrato? En 2025, 14% de los decretos auditados...". Cada conclusión nombra el dato o el país que la sostiene.
+- Las propuestas se presentan como posición en el debate ("la posición que defiendo es...", "queda abierto si..."), no como certeza. Se dice qué evidencia haría cambiar de opinión.

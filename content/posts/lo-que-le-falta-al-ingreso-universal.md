@@ -3,95 +3,157 @@ title: "Lo que le falta al ingreso universal: un cheque no es poder"
 excerpt: "Leí con calma los libros que defienden el ingreso básico universal y los pilotos que lo probaron. Reduce la pobreza y no mata las ganas de trabajar. Pero un cheque no te da voz sobre tu vida, y en Puerto Rico depende de quién lo firme."
 date: "2026-12-10"
 tags: ["Política Pública", "Ingreso Básico Universal", "Cooperativas", "Servicios Básicos Universales", "Puerto Rico"]
-readTime: "9 min"
+readTime: "14 min"
 featured: true
 ---
 
-La pregunta es sencilla y la respuesta no lo es: **¿un cheque mensual basta para que una persona tenga poder sobre su vida?**
+Cuando se habla de pobreza suele aparecer la misma pelea. Alguien propone repartir dinero y alguien responde que la gente dejará de trabajar. Los dos hablan con mucha seguridad y pocos han leído los estudios. Yo los leí, y lo que dicen es más interesante que cualquiera de las dos posturas.
 
-Importa en Puerto Rico más que en casi cualquier sitio. Según el [Pew Research Center](https://www.pewresearch.org/short-reads/2026/02/05/key-findings-about-puerto-rico/), el ingreso mediano de un hogar en la isla fue de $26,700 en 2024, y la pobreza infantil llega al 49%. Con esa escasez, repartir dinero es una reacción comprensible. Quiero examinarla en serio antes de decir dónde se queda corta.
+Ya toqué el tema en [Propiedad, no limosna](/blog/propiedad-no-limosna). Aquí voy más hondo, y con más datos.
 
-Ya toqué el tema en [Propiedad, no limosna](/blog/propiedad-no-limosna). Aquí voy más hondo.
+## El tema
 
-## Qué dicen los libros, y qué aciertan
+La pregunta que quiero contestar es sencilla y la respuesta no lo es: **¿un cheque mensual basta para que una persona tenga poder sobre su vida?** El ingreso básico universal, conocido por sus siglas en inglés como UBI, es la idea de pagar una suma regular en efectivo a cada persona, sin condiciones. Hoy se discute porque el costo de la vida y la desconfianza en los programas con trámites eternos hacen atractiva la idea de confiar en la gente y dejar que decida.
 
-El ingreso básico universal (UBI, por sus siglas en inglés) es un pago regular en efectivo a cada persona, sin importar sus otros ingresos y sin condiciones. Así lo define la [reseña de Publishers Weekly](https://www.publishersweekly.com/9780674052284) del libro de Philippe Van Parijs y Yannick Vanderborght, *Basic Income* (Harvard University Press, 2017). La reseña lo llama un caso ético y filosófico sólido, escrito más para académicos que para el público.
+Esa idea tiene una base sólida, y no voy a caricaturizarla. Pero mi tesis, en una frase, es esta: el cheque alivia, pero no cambia quién decide ni quién es dueño, y en Puerto Rico además depende de quién lo firme. Por eso propongo que el piso mínimo combine servicios básicos, un ingreso modesto y, sobre todo, una silla en la mesa: que el fondo, la cooperativa y la plataforma pertenezcan a quienes los usan.
 
-Guy Standing, en *Basic Income: And How We Can Make It Happen* (Pelican, 2017), parte de la idea de que todos contribuimos a una riqueza que hoy disfrutan pocos. Según la [editorial](https://www.penguin.co.uk/books/304706/basic-income-by-standing-guy/9780141985480), el libro repasa los efectos económicos, las objeciones y las lecciones de los pilotos. Standing sostiene además que todo ciudadano tiene derecho a una riqueza "heredada socialmente", según su [perfil en Wikipedia](https://en.wikipedia.org/wiki/Guy_Standing_%28economist%29). Esa idea se parece a mi propuesta más de lo que muchos creen.
+Importa en Puerto Rico más que en casi cualquier sitio: cuando falta lo básico y falta confianza, repartir dinero parece lo más directo. Quiero examinar esa reacción en serio antes de decir dónde se queda corta.
+
+## El problema
+
+Según el [Pew Research Center](https://www.pewresearch.org/short-reads/2026/02/05/key-findings-about-puerto-rico/), el ingreso mediano de un hogar en la isla fue de $26,700 en 2024 y la pobreza infantil llega al 49%. En la vida diaria se ve en decisiones que nadie debería tener que tomar: pagar la luz o llenar la nevera, comprar la medicina o el material escolar, aguantar un trabajo malo porque no hay colchón para dejarlo. Esa inseguridad le quita a la persona la capacidad de planificar.
+
+La ayuda que existe tiene un defecto de diseño que pocos conocen. El Programa de Asistencia Nutricional (PAN, o NAP en inglés) no es SNAP, el programa de cupones de comida que reciben los estados. Se financia con una [subvención en bloque, que no responde a desastres naturales ni a otras crisis locales](https://truthout.org/articles/thanks-to-congress-puerto-ricans-will-struggle-even-more-to-feed-their-families/). Según el mismo reportaje, publicado en 2025 por The 19th, el beneficio promedio es de $115 por persona al mes y la isla importa más del 80% de su comida. En octubre de 2025, el comisionado residente Pablo José Hernández [señaló](https://hernandez.house.gov/media/press-releases/comisionado-residente-exige-al-usda-garantizar-la-asistencia-alimentaria-para) que el PAN carece de financiamiento automático durante un cierre del gobierno federal. O sea, la comida de miles de familias puede depender de una discusión en Washington.
+
+Hay además una presión de fondo sobre el presupuesto. La isla tiene [3,184,835 habitantes](https://www.pewresearch.org/short-reads/2026/02/05/key-findings-about-puerto-rico/) y el director de la Junta de Supervisión Fiscal cita, según [Metro](https://www.metro.pr/noticias/2026/06/30/presupuesto-aprobado-enfrenta-retos-considerables-dice-director-de-la-junta-fiscal/), la disminución de la población como una de las presiones sobre el presupuesto de Educación. Menos gente significa menos base para sostener los servicios, y los servicios débiles empujan a más gente a irse.
+
+## A fondo
+
+### Qué defienden los libros
+
+El ingreso básico universal es, según la [reseña de Publishers Weekly](https://www.publishersweekly.com/9780674052284) del libro de Philippe Van Parijs y Yannick Vanderborght, *Basic Income* (Harvard University Press, 2017), un ingreso regular pagado en efectivo a cada miembro de una sociedad. La reseña lo describe como un caso ético y filosófico sólido, dirigido más a académicos que al público general. Su fuerza está en la libertad real: no basta con tener derecho a escoger si no hay con qué sostener la decisión.
+
+Guy Standing, en *Basic Income: And How We Can Make It Happen* (Pelican, 2017), parte de que todos contribuimos a una riqueza que hoy disfrutan pocos. Según la [editorial](https://www.penguin.co.uk/books/304706/basic-income-by-standing-guy/9780141985480), el libro repasa los efectos económicos, la pobreza y el trabajo, las objeciones y las lecciones de los pilotos. Standing sostiene además que todo ciudadano tiene derecho a una riqueza "heredada socialmente", según su [perfil en Wikipedia](https://en.wikipedia.org/wiki/Guy_Standing_%28economist%29). Esa idea se parece a mi propuesta más de lo que muchos creen: trata el dinero como un derecho compartido y no como una dádiva.
 
 Rutger Bregman, en *Utopia for Realists* (publicado en holandés en 2014 y en inglés por Little, Brown en 2017), defiende el ingreso básico junto a una semana laboral de quince horas y fronteras abiertas. Según [Wikipedia](https://en.wikipedia.org/wiki/Utopia_for_Realists), cita el experimento de Dauphin, en Canadá.
 
 Annie Lowrey, en *Give People Money* (Crown, 2018), recorre el movimiento en Kenia, India, Corea del Sur y Estados Unidos, según la [descripción de Penguin Random House](https://www.penguinrandomhouse.com/books/551618/give-people-money-by-annie-lowrey/).
 
-Lo que aciertan estos autores es lo central. Un hogar con colchón sufre menos estrés y puede planificar. Y el miedo más repetido, que la gente deja de trabajar, no se confirma.
+### Lo que aciertan
 
-## Lo que mostraron los pilotos
+Lo que aciertan estos autores es lo central. Un hogar con colchón sufre menos estrés y puede planificar. Quien no vive pendiente de la próxima emergencia decide mejor sobre empleo, estudio y salud, y negocia mejor con un patrono cuando renunciar no es una catástrofe. Y el miedo más repetido, que la gente deja de trabajar, no se confirma en los datos que veremos más abajo: el efecto es pequeño, no un abandono masivo.
 
-**Finlandia, 2017 a 2018.** El informe oficial del [Ministerio de Asuntos Sociales y Salud](https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/9eb5d7db-0aa5-410c-8004-d1e979edb4ae/content) describe el diseño: 2,000 desempleados de 25 a 58 años, escogidos al azar, recibieron €560 al mes durante dos años, sin condiciones. En el período evaluado trabajaron unos seis días más que el grupo de control. Pero ese efecto se dio en el segundo año, cuando también cambiaron las reglas del desempleo, así que el informe no lo atribuye solo al pago. Los receptores reportaron menos estrés y síntomas de depresión. La encuesta tuvo poca participación: 31% y 20%.
-
-**Stockton, California.** El proyecto [SEED](https://www.stocktondemonstration.org/) dio $500 al mes durante 24 meses a unas 125 personas escogidas al azar. En un año, el empleo a tiempo completo de los receptores [pasó de 28% a 40%](https://www.stocktondemonstration.org/employment). El grupo de control subió de 32% a 37%: una diferencia real, en una muestra pequeña.
-
-**El estudio de OpenResearch (2024).** Es el más grande de Estados Unidos: 1,000 personas recibieron $1,000 al mes por tres años y 2,000 recibieron $50, según la [página del estudio](https://www.openresearchlab.org/studies/unconditional-cash-study). Los receptores tenían [2 puntos porcentuales menos de probabilidad de estar empleados y trabajaban 1.3 horas menos por semana](https://www.openresearchlab.org/findings/key-findings-employment-and-income). No dejaron de trabajar, pero trabajaron menos.
-
-**Kenia.** [GiveDirectly](https://www.findevgateway.org/paper/2023/09/universal-basic-income-short-term-results-from-long-term-experiment-in-kenya) lleva un experimento de largo plazo. El hallazgo que más me importa es este: la oferta de trabajo no cambió en conjunto, pero se movió del empleo asalariado hacia el trabajo por cuenta propia, y las comunidades tuvieron más negocios y más ingresos. Otro estudio, en [Econometrica](https://www.econometricsociety.org/publications/econometrica/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-from-Kenya), halló que transferencias únicas de unos $1,000 casi no subieron los precios.
-
-**Alaska.** No es un piloto sino una política de 1982, cuando se pagó el [primer dividendo, de $1,000](https://pfd.alaska.gov/Division-Info/historical-timeline). Un estudio de Damon Jones e Ioana Marinescu no encontró efecto en el empleo total y sí un [aumento de 1.8 puntos porcentuales, cerca de 17%, en el trabajo a tiempo parcial](https://news.uchicago.edu/story/universal-basic-income-policies-dont-cause-people-leave-workforce-study-finds).
-
-Lectura honesta: el cheque mejora el bienestar y el efecto sobre el trabajo es pequeño. Quien diga que no funciona no ha leído estos datos.
-
-## Dónde se queda corto
+### Dónde se queda corto
 
 Esta parte es mi crítica al diseño, no un resumen de los autores, que se defienden mejor de lo que yo les atribuyo.
 
-**Primero, depende de quien firma el cheque.** Alaska es el mejor ejemplo. El dividendo más alto antes de 2022 fue de [$2,072 en 2015](https://fortune.com/2022/09/21/alaska-oil-dividend-over-3000-permanent-fund/). En 2022 llegó a $2,622, más $662 por costos de energía. En 2025 fue de [$1,000](https://www.juneauempire.com/2025/09/19/alaskas-2025-permanent-fund-dividend-will-be-1000-and-arrives-starting-oct-2/). Ese monto lo decide la Legislatura, no una fórmula. La fórmula sigue en la ley, pero los legisladores no tienen que seguirla, y desde 2020 han aprobado dividendos más grandes en años de elecciones. Un derecho que sube y baja con el calendario electoral es un favor.
+**Primero, depende de quien firma el cheque.** Alaska es el mejor ejemplo. El dividendo más alto antes de 2022 fue de [$2,072 en 2015](https://fortune.com/2022/09/21/alaska-oil-dividend-over-3000-permanent-fund/). En 2022 llegó a $2,622, más $662 por costos de energía. En 2025 fue de [$1,000](https://www.juneauempire.com/2025/09/19/alaskas-2025-permanent-fund-dividend-will-be-1000-and-arrives-starting-oct-2/). La ley tenía una fórmula, pero desde 2016 los legisladores dejaron de seguirla y fijan el monto ellos mismos, y desde 2020 han aprobado dividendos más grandes en años de elecciones. Un derecho que sube y baja con el calendario electoral es un favor, y los favores crean dependencia.
 
-**Segundo, en Puerto Rico ya vivimos eso.** El Programa de Asistencia Nutricional (PAN o NAP) no es SNAP, el programa de cupones de comida que existe en los estados. Se financia con una [subvención en bloque, que no responde a desastres naturales ni a otras crisis locales](https://truthout.org/articles/thanks-to-congress-puerto-ricans-will-struggle-even-more-to-feed-their-families/). Según el mismo reportaje, de 2025, el beneficio promedio es de $115 por persona al mes. Y en octubre de 2025, el comisionado residente Pablo José Hernández [señaló](https://hernandez.house.gov/media/press-releases/comisionado-residente-exige-al-usda-garantizar-la-asistencia-alimentaria-para) que el PAN no tiene financiamiento automático durante un cierre del gobierno federal. Un ingreso universal pagado con fondos federales heredaría ese riesgo. La dignidad no se construye sobre un grifo que otro abre y cierra.
+**Segundo, en Puerto Rico ya vivimos eso.** El caso del PAN, descrito arriba, es la prueba. Un ingreso universal pagado con fondos federales heredaría ese riesgo. La dignidad no se construye sobre un grifo que otro abre y cierra. Lo desarrollo en [La dignidad no se transfiere](/blog/la-dignidad-no-se-transfiere).
 
-**Tercero, el costo.** La cuenta es mía, así que verifícala. La población de la isla es de [3,184,835 personas](https://www.pewresearch.org/short-reads/2026/02/05/key-findings-about-puerto-rico/). Si cada una recibiera $500 al mes, serían unos $19,100 millones al año. El Fondo General del presupuesto de 2027 es de [$13,200 millones](https://www.metro.pr/noticias/2026/06/30/presupuesto-aprobado-enfrenta-retos-considerables-dice-director-de-la-junta-fiscal/). Aun a $250 serían unos $9,600 millones, casi tres cuartas partes de ese fondo. Y el director de la Junta de Supervisión Fiscal ya cita la disminución de la población como presión sobre el presupuesto de Educación.
+**Tercero, el costo.** La cuenta es mía, así que verifícala. La población de la isla es de 3,184,835 personas. Si cada una recibiera $500 al mes, serían unos $19,100 millones al año. El Fondo General del presupuesto de 2027 es de [$13,200 millones](https://www.metro.pr/noticias/2026/06/30/presupuesto-aprobado-enfrenta-retos-considerables-dice-director-de-la-junta-fiscal/). Aun a $250 al mes serían unos $9,550 millones, cerca de tres cuartas partes de ese fondo.
 
-**Cuarto, las rentas.** Si todos tienen más dinero y la vivienda no aumenta, el dueño puede subir el alquiler. No tengo datos de rentas en Puerto Rico y no los voy a inventar. Lo documentado son los vales de vivienda en Estados Unidos: [Collinson y Ganong](https://www.aeaweb.org/doi/10.1257/pol.20150176) encontraron que hacerlos más generosos en toda un área metropolitana beneficia a los arrendadores con rentas más altas, con poco cambio en la calidad de las viviendas. Es otro programa, pero la advertencia aplica.
+**Cuarto, las rentas.** Si todos tienen más dinero y la vivienda no aumenta, el dueño puede subir el alquiler. No tengo datos de rentas en Puerto Rico y no los voy a inventar. Lo documentado son los vales de vivienda en Estados Unidos: [Collinson y Ganong](https://www.aeaweb.org/doi/10.1257/pol.20150176) encontraron que hacerlos más generosos beneficia a los arrendadores mediante rentas más altas, con poco efecto en la calidad de las viviendas. Es otro programa, pero la advertencia aplica.
 
 **Quinto, y es lo que más me importa: no cambia quién es dueño.** En Kenia el trabajo se movió hacia el negocio propio. Es mi lectura, no una conclusión de los autores: el dinero rindió más donde la gente pudo convertirlo en algo suyo.
 
-## La mejor alternativa y el mejor contraargumento
+### La alternativa: servicios básicos universales
 
-Los Servicios Básicos Universales (UBS, por sus siglas en inglés) proponen dar a todos acceso gratis a lo esencial en lugar de dinero. Anna Coote y Andrew Percy lo defienden en *The Case for Universal Basic Services* (Polity, 2020). Según la [New Economics Foundation](https://neweconomics.org/2020/02/the-case-for-universal-basic-services), parten de la salud y la escuela y lo extienden a vivienda, transporte, cuidado de niños, cuidado de adultos y acceso digital.
+Los Servicios Básicos Universales (UBS, por sus siglas en inglés) proponen dar a todos acceso gratis a lo esencial en lugar de dinero. Anna Coote y Andrew Percy lo defienden en *The Case for Universal Basic Services* (Polity, 2020). Según la [New Economics Foundation](https://neweconomics.org/2020/02/the-case-for-universal-basic-services), parten de la salud y la escuela y lo extienden a vivienda, transporte, cuidado de niños, cuidado de adultos y acceso a información digital.
 
-El [informe del Institute for Global Prosperity de UCL](https://discovery.ucl.ac.uk/10080177/1/ubs_report_online.pdf) dice que el término nació como alternativa al ingreso básico, y que los servicios públicos funcionan como un "salario social" que vale mucho más para quien menos gana. Y hay que ser justos: el propio informe admite que sus hallazgos no son definitivos, pues es una revisión rápida de la literatura.
+El [informe del Institute for Global Prosperity de UCL](https://discovery.ucl.ac.uk/10080177/1/ubs_report_online.pdf) dice que el término nació como alternativa al ingreso básico, y que los servicios públicos funcionan como un "salario social" que vale mucho más para quien menos gana. Hay que ser justos: el propio informe admite que sus hallazgos no son definitivos.
 
-Y aquí aparece el mejor contraargumento, que no es mío. Milena Büchs, en un artículo de [2021](https://eprints.whiterose.ac.uk/id/eprint/175952/), sostiene que el ingreso básico y los servicios no compiten, sino que se complementan: uno actúa sobre el consumo y el otro sobre la producción. En el [Inclusive Policy Lab de UNESCO](https://en.unesco.org/inclusivepolicylab/node/1991) propone un ingreso más bajo para que las dos políticas no compitan por el mismo dinero. Es sensata. Entre un cheque solo y servicios solos, escojo servicios. Entre servicios solos y servicios más un ingreso modesto, probablemente lo segundo.
+El mejor contraargumento a mi preferencia por los servicios no es mío. Milena Büchs sostiene, en un artículo de [2021](https://eprints.whiterose.ac.uk/id/eprint/175952/), que el ingreso básico y los servicios no compiten sino que se complementan: uno actúa sobre el consumo y el otro sobre la producción. Es sensata. Mi lectura es que, si se combinan, el pago tendría que ser modesto para no competir por el mismo dinero. Entre un cheque solo y servicios solos, escojo servicios. Entre servicios solos y servicios más un ingreso modesto, probablemente lo segundo.
 
-Y un dato que me anima: entre los principios de UBS, según la misma fundación, está que los servicios los presten también cooperativas, empresas sociales y propiedad común, no solo el Estado. El campo ya llegó a la pregunta de quién es dueño.
+Y un dato que me anima: según la misma fundación, los servicios pueden prestarlos también cooperativas, empresas sociales y propiedad común, no solo el Estado.
 
-## Cómo se haría en Puerto Rico
+### El razonamiento: propiedad, acceso y dignidad
 
-No copiaría ningún modelo. Tomaría lo que sirve de cada uno y le pondría una regla contra los fracasos que ya conocemos.
+Detrás de todo esto hay una pregunta filosófica. Si una persona recibe un pago porque alguien con poder decidió dárselo, la relación es de beneficiario y benefactor, y el beneficiario siempre queda a merced de que el benefactor cambie de idea. Si recibe un derecho que le pertenece, como un socio recibe su parte, la relación es de iguales. Esa diferencia es la que me importa. Por eso insisto en que el acceso a lo básico no puede ser un privilegio, idea que desarrollo en [El acceso no puede ser un privilegio](/blog/el-acceso-no-puede-ser-un-privilegio).
 
-1. **Servicios primero, empezando por conectividad y salud.** Se pueden prestar a través de cooperativas.
-2. **Un dividendo pequeño que salga de un fondo que la gente sea dueña de verdad.** La lección de Alaska es que una fórmula en la ley no basta si la Legislatura puede ignorarla. Por eso el fondo tendría que estar organizado como una cooperativa de socios, con fideicomisarios que respondan a ellos y no al Capitolio. El monto sería modesto, como sugiere Büchs.
-3. **Dinero con puerta hacia la propiedad.** Ese dividendo se podría depositar en una cooperativa de ahorro y crédito. En marzo de 2026 había [91 cooperativas de ahorro y crédito reguladas por COSSEC](https://www.primerahora.com/noticias/puerto-rico/notas/cooperativas-en-la-isla-cuentan-con-mas-socios-ahora-que-hace-cuatro-anos/), y su número de socios subió 4.92% frente a 2022. Ya existe la estructura de un socio, un voto.
-4. **Un piloto pequeño, medido desde afuera.** Finlandia y OpenResearch dieron datos útiles porque tuvieron grupo de control. Lo pediría con el diseño y las métricas publicados antes de empezar.
+Respetar a la persona significa no decidir por ella cómo gastar, que es la mejor razón a favor del efectivo. Pero también significa darle voz en las instituciones que afectan su vida. Un cheque respeta su bolsillo y una cooperativa respeta su criterio. Un buen diseño hace las dos cosas.
 
-## ¿Tendría éxito?
+## Cómo lo han resuelto en otras partes del mundo
 
-Honestamente, no por defecto. En Puerto Rico las cosas buenas mueren por razones que conocemos, y cada regla de diseño responde a una.
+**Finlandia, 2017 a 2018.** El informe oficial del [Ministerio de Asuntos Sociales y Salud](https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/9eb5d7db-0aa5-410c-8004-d1e979edb4ae/content) describe el diseño: 2,000 desempleados de 25 a 58 años, escogidos al azar, recibieron €560 al mes durante dos años, sin condiciones. En el período evaluado trabajaron unos seis días más que el grupo de control. Pero ese efecto se dio en el segundo año, cuando también cambiaron las reglas del desempleo, y por eso el informe no lo atribuye solo al pago. Los receptores reportaron menos estrés y síntomas de depresión. El límite: solo participaron desempleados y la encuesta tuvo poca respuesta, 31% en el grupo que recibió el pago y 20% en el de control.
 
-**Métricas falsas.** Después del huracán María, el conteo oficial de muertes resultó muy por debajo de lo que estimó un estudio independiente; lo explico en [Métricas que no mienten](/blog/metricas-que-no-mienten). La regla es evaluación externa, con datos públicos.
+**Alaska.** No es un piloto sino una política permanente. El [primer dividendo, de $1,000](https://pfd.alaska.gov/Division-Info/historical-timeline), se pagó en 1982. Un estudio de Damon Jones e Ioana Marinescu no encontró efecto en el empleo total y sí un [aumento de 1.8 puntos porcentuales, cerca de 17%, en el trabajo a tiempo parcial](https://news.uchicago.edu/story/universal-basic-income-policies-dont-cause-people-leave-workforce-study-finds). Su límite es político: el monto lo fija hoy la Legislatura y varía con las elecciones.
 
-**Corrupción e intereses particulares.** Hay casos en el récord de los tribunales; los repaso en [Por qué en Puerto Rico los planes mueren](/blog/por-que-en-puerto-rico-los-planes-mueren). La regla es que ningún fondo pase por una sola firma: auditoría externa y propiedad repartida entre socios.
+**Kenia.** [GiveDirectly](https://www.findevgateway.org/paper/2023/09/universal-basic-income-short-term-results-from-long-term-experiment-in-kenya) lleva un experimento de largo plazo. El hallazgo que más me importa es que la oferta de trabajo no cambió en conjunto, pero se movió del empleo asalariado hacia el trabajo por cuenta propia, y las comunidades tuvieron más negocios y más ingresos. Otro estudio, en [Econometrica](https://www.econometricsociety.org/publications/econometrica/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-from-Kenya), halló que transferencias únicas de unos $1,000 casi no subieron los precios. El límite es que son aldeas rurales y transferencias que no eran un pago permanente.
 
-**Mal seguimiento.** El director de la Junta de Supervisión Fiscal advirtió, según [Metro](https://www.metro.pr/noticias/2026/06/30/presupuesto-aprobado-enfrenta-retos-considerables-dice-director-de-la-junta-fiscal/), que los estados financieros auditados, necesarios para volver a los mercados, van atrasados. La regla es publicar la contabilidad del fondo cada trimestre, sin esperar al gobierno.
+**Estados Unidos: Stockton y OpenResearch.** El proyecto [SEED](https://www.stocktondemonstration.org/), en Stockton, California, dio $500 al mes durante 24 meses a unas 125 personas escogidas al azar. En un año, el empleo a tiempo completo de los receptores [pasó de 28% a 40%](https://www.stocktondemonstration.org/employment), mientras el grupo de control subió de 32% a 37%. El estudio de [OpenResearch](https://www.openresearchlab.org/studies/unconditional-cash-study) es el más grande del país: 1,000 personas recibieron $1,000 al mes por tres años y 2,000 recibieron $50. Los receptores tenían [2 puntos porcentuales menos de probabilidad de estar empleados y trabajaban 1.3 horas menos por semana](https://www.openresearchlab.org/findings/key-findings-employment-and-income). El límite de Stockton es su muestra pequeña. OpenResearch muestra una reducción real, aunque pequeña, del trabajo, y por eso no conviene prometer que no la habrá.
 
-**Dependencia de EE. UU. y límites de ser isla.** El PAN es el ejemplo. Además, según el reportaje de [The 19th, republicado por Truthout](https://truthout.org/articles/thanks-to-congress-puerto-ricans-will-struggle-even-more-to-feed-their-families/), la isla importa más del 80% de su comida. La regla es no financiar el piso con fondos que Washington puede congelar, y reservar parte del fondo para emergencias.
+## Los números
+
+Esta sección junta las cifras. Primero, Alaska: la gráfica muestra los montos pagados en años distintos, sin ajustar por inflación. No prueba que la política sea mala, solo que el monto es inestable.
+
+:::grafica Dividendo anual de Alaska por persona (dólares, monto pagado ese año, sin ajustar por inflación)
+1982 | 1000 | $1,000
+2015 | 2072 | $2,072
+2022 | 2622 | $2,622
+2025 | 1000 | $1,000
+Fuente: [Alaska Permanent Fund Dividend](https://pfd.alaska.gov/Division-Info/historical-timeline), [Fortune](https://fortune.com/2022/09/21/alaska-oil-dividend-over-3000-permanent-fund/) y [Juneau Empire](https://www.juneauempire.com/2025/09/19/alaskas-2025-permanent-fund-dividend-will-be-1000-and-arrives-starting-oct-2/)
+:::
+
+Segundo, el costo. Las dos barras del pago son cuenta mía: multiplico la población por $6,000 y por $3,000 al año. La gráfica no dice cómo se financiaría ni incluye ahorros de programas que podrían sustituirse.
+
+:::grafica Costo anual de un pago universal frente al Fondo General (miles de millones de dólares)
+Fondo General 2027 | 13.2 | $13.2
+$250 al mes por persona | 9.55 | $9.55
+$500 al mes por persona | 19.1 | $19.1
+Fuente: [Metro](https://www.metro.pr/noticias/2026/06/30/presupuesto-aprobado-enfrenta-retos-considerables-dice-director-de-la-junta-fiscal/) y población según el [Pew Research Center](https://www.pewresearch.org/short-reads/2026/02/05/key-findings-about-puerto-rico/)
+:::
+
+La tabla junta los pilotos y políticas que he descrito, con lo que hicieron, lo que mostraron y su límite.
+
+| Modelo | Qué hizo | Resultado | Límite |
+|---|---|---|---|
+| Finlandia 2017-2018 | 2,000 desempleados recibieron €560 al mes por dos años | Unos seis días más de trabajo y menos estrés | Cambiaron las reglas del desempleo a la vez y la encuesta respondió poco |
+| Stockton | 125 personas recibieron $500 al mes por 24 meses | Empleo a tiempo completo de 28% a 40% frente a 32% a 37% en control | Muestra pequeña |
+| OpenResearch | 1,000 personas con $1,000 al mes y 2,000 con $50, por tres años | 2 puntos menos de empleo y 1.3 horas menos por semana | Hay una reducción real del trabajo |
+| Kenia | Transferencias a aldeas, estudiadas a largo plazo | Del empleo asalariado al negocio propio y casi sin inflación | Aldeas rurales, pago no permanente |
+| Alaska | Dividendo anual desde 1982 | Sin efecto en el empleo total y 1.8 puntos más de tiempo parcial | El monto lo fija la Legislatura |
+
+Estos números dicen que el efectivo funciona para el bienestar y que el efecto sobre el trabajo es pequeño. No prueban que funcione igual en Puerto Rico, que se pueda pagar con los fondos actuales ni que resuelva por sí solo el problema de quién es dueño de qué. Eso depende del diseño, y es lo que viene ahora.
+
+## Cómo lo implementaría en Puerto Rico
+
+No copiaría ningún modelo. Tomaría lo que sirve de cada uno y le pondría una regla contra los fracasos que ya conocemos. Propongo empezar con un piloto en San Juan, y no por simpatía. San Juan tiene la mayor concentración de población, de instituciones públicas, de universidades y de cooperativas a poca distancia unas de otras, y eso hace más fácil medir resultados, reclutar un grupo de control y conseguir evaluadores independientes.
+
+- **Servicios primero, empezando por conectividad y salud.** Se pueden prestar a través de cooperativas y empresas sociales. En el piloto de San Juan los hogares participantes tendrían acceso garantizado.
+- **Un dividendo pequeño que salga de un fondo que la gente sea dueña de verdad.** La lección de Alaska es que una fórmula en la ley no basta si la Legislatura puede ignorarla. Por eso el fondo tendría que estar organizado como una cooperativa de socios, con fideicomisarios que respondan a ellos y no al Capitolio. Propongo un monto modesto, como sugiere Büchs. Como cuenta mía, 1,000 hogares con $250 al mes durante dos años costarían unos $6 millones, una escala de piloto y no de política nacional.
+- **Dinero con puerta hacia la propiedad.** El dividendo se depositaría, por defecto, en una cooperativa de ahorro y crédito, pero la persona podría retirarlo cuando quiera. En marzo de 2026 había [91 cooperativas de ahorro y crédito reguladas por COSSEC](https://www.primerahora.com/noticias/puerto-rico/notas/cooperativas-en-la-isla-cuentan-con-mas-socios-ahora-que-hace-cuatro-anos/), frente a 108 en 2022, y su número de socios subió 54,606, un 4.92%, frente a 2022. Ya existe la estructura de un socio, un voto.
+- **Medido desde afuera.** Finlandia y OpenResearch dieron datos útiles porque tuvieron grupo de control. Pediría el diseño y las métricas publicados antes de empezar, con evaluadores universitarios que no dependan del programa.
+- **Extensión al resto de la isla.** Si el piloto da resultados, se extendería por etapas a los pueblos fuera del área metropolitana, con las cooperativas locales como puerta de entrada. Un pueblo de la montaña no necesita lo mismo que San Juan.
+
+### ¿Tendría éxito?
+
+Honestamente, no por defecto. En Puerto Rico las cosas buenas mueren por razones que conocemos, y las analizo en [Por qué en Puerto Rico los planes mueren](/blog/por-que-en-puerto-rico-los-planes-mueren). Cada regla de diseño responde a una causa.
+
+**Planificar de más y aplicar de menos, mala ejecución y mal mantenimiento.** La regla es empezar pequeño, con un piloto de dos años y metas escritas, y no pasar a la siguiente etapa sin resultados publicados.
+
+**Métricas falsas.** Después del huracán María, el gobierno determinó inicialmente que habían muerto 64 personas. Un estudio independiente, encargado por el propio gobernador, estimó [2,975 muertes en exceso](https://www.sciencedaily.com/releases/2018/08/180828121419.htm). Lo explico en [Métricas que no mienten](/blog/metricas-que-no-mienten). La regla es evaluación externa, con datos públicos.
+
+**Corrupción, captura por élites e intereses particulares.** Hay casos en el récord de los tribunales. Por ejemplo, una ex secretaria de Educación [se declaró culpable en 2021](https://www.edweek.org/policy-politics/puerto-ricos-former-education-secretary-pleads-guilty-to-fraud-conspiracy/2021/06) de dos cargos federales de conspiración de fraude. La regla es que ningún fondo pase por una sola firma: auditoría externa y propiedad repartida entre socios.
+
+**Mal seguimiento.** El director de la Junta de Supervisión Fiscal advirtió que los estados financieros auditados, necesarios para volver a los mercados, van atrasados. La regla es publicar la contabilidad del fondo cada trimestre, sin esperar al gobierno.
+
+**Dependencia de EE. UU. y límites de ser isla.** El PAN es el ejemplo. La regla es no financiar el piso con fondos que Washington puede congelar, y reservar parte del fondo para emergencias, porque la isla importa más del 80% de su comida.
 
 **Falta de visión conjunta.** No tiene regla técnica. Por eso prefiero cooperativas: obligan a ponerse de acuerdo con los vecinos.
 
-## Por qué propongo lo que propongo
+Mi lectura es que el piloto tiene buenas posibilidades a pequeña escala, porque es corto, medible y está donde hay instituciones. La extensión a toda la isla es mucho más incierta y dependería de que el fondo demuestre ser independiente del calendario político.
 
-El ingreso básico mejora la vida y no destruye el trabajo, pero no cambia quién decide. Los servicios protegen al hogar pobre, pero dependen de un Estado que funcione. Büchs tiene razón en combinarlos. Aun así, la mejor combinación sigue siendo una transferencia: alguien provee y alguien recibe.
+## Qué esperamos lograr
 
-Llevo más de quince años fundando y operando empresas en Puerto Rico, y en una empresa decide quien es dueño. Por eso propongo que el piso, con servicios y un ingreso modesto, venga con una silla: que el fondo, la cooperativa y la plataforma pertenezcan a quienes los usan.
+Si el piloto en San Juan funciona, estos son los resultados que esperaría, con la manera de saber si se dieron.
 
-El mejor contraargumento a mi propuesta es práctico: la propiedad cooperativa es lenta, exige participación, y quien vive en pobreza muchas veces no tiene energía para asambleas. Tiene razón. Por eso la pongo encima del piso, no en su lugar. Primero que nadie pase hambre; después, que todos tengan voz.
+- **Menos hogares que se quedan sin comida o sin luz en el mes.** Se mediría con una encuesta al inicio y cada seis meses, comparando con el grupo de control, y la señal sería una reducción clara en los primeros doce meses.
+- **Empleo estable o mejor.** Esperamos que no baje de forma notable y que parte de los participantes pasen a empleos mejores o a negocios propios, como en Kenia. El plazo es de dos años.
+- **Más ahorro en cooperativas.** Se mediría con el número de participantes que abren cuenta y la cantidad que dejan de manera voluntaria.
+- **Participación real en el fondo.** Se mediría con la asistencia a asambleas y el número de fideicomisarios elegidos por los socios. Es el indicador más difícil, y lo importante es que se publique, bueno o malo.
+- **Cuentas públicas puntuales.** El fondo debe publicar su contabilidad cada trimestre sin retrasos.
+
+El mejor argumento en contra de mi propuesta es práctico: la propiedad cooperativa es lenta, exige participación, y quien vive en pobreza muchas veces no tiene energía para asambleas. Tiene razón. Por eso la pongo encima del piso y no en su lugar: la silla en la mesa es una opción abierta y no un requisito. Primero que nadie pase hambre, después que todos tengan voz.
 
 Un cheque te alivia. Una silla te da voz. Necesitamos las dos cosas, en ese orden.

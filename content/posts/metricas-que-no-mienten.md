@@ -3,93 +3,136 @@ title: "Métricas que no mienten: cómo saber si un proyecto le cambió la vida 
 excerpt: "Después de María, el gobierno contó 64 muertes y un estudio hecho a su petición estimó 2,975. Si no sabemos medir, decidimos a ciegas. Y si medimos mal, decidimos con confianza sobre algo falso. Estas son las reglas que propongo para los proyectos de impacto en la isla."
 date: "2026-12-10"
 tags: ["Política Pública", "Medición de Impacto", "Datos Abiertos", "Desarrollo Humano", "Puerto Rico"]
-readTime: "8 min"
+readTime: "15 min"
 featured: false
 ---
 
 Después del huracán María, la cifra oficial de muertos llegó a 64. [Según PBS Frontline](https://www.pbs.org/wgbh/frontline/article/hurricane-marias-new-death-toll-estimate-is-higher-than-katrinas), un estudio de la Universidad George Washington, hecho a petición del propio gobierno de Puerto Rico, estimó 2,975 muertes adicionales en los seis meses siguientes a la tormenta. El gobierno corrigió la cifra oficial.
 
-De 64 a 2,975. Eso no es un error de redondeo. Es un país entero creyendo que el desastre fue pequeño.
+De 64 a 2,975. Eso no es un error de redondeo. Es un país creyendo, durante semanas, que el desastre fue mucho más pequeño de lo que fue. Este artículo trata de cómo evitar que eso se repita en cada proyecto que se hace con dinero público o de fundaciones.
 
-Esta es la pregunta que quiero trabajar: **¿cómo sabemos si un proyecto de verdad le cambió la vida a alguien? Y ¿qué pasa cuando decidimos con números que eran falsos y ya nadie se acuerda de ellos?**
+## El tema
 
-## Lo que cuesta un número malo
+La pregunta que quiero trabajar es esta: **¿cómo sabemos si un proyecto de verdad le cambió la vida a alguien? Y ¿qué pasa cuando decidimos con números que eran falsos y ya nadie se acuerda de ellos?**
 
-En diciembre de 2017, el gobernador de entonces [ordenó revisar todas las muertes reportadas desde María](https://www.pbs.org/newshour/nation/puerto-rico-governor-orders-review-of-all-deaths-reported-since-hurricane-maria). Funcionarios del instituto forense dijeron que muchos certificados de defunción no indicaban si la falta de electricidad pudo ser un factor. Después, el [GAO, la oficina de auditoría del Congreso de EE. UU.](https://www.gao.gov/products/gao-19-486), recogió que funcionarios de la isla atribuyeron los atrasos a carreteras dañadas, apagones y falta de personal y equipo en las oficinas de médicos forenses.
+Esta pregunta importa ahora por una razón práctica. En Puerto Rico llega dinero de fondos federales, de fundaciones y del gobierno local, y casi siempre llega con un informe que dice cuántos talleres se dieron y cuántos dólares se gastaron. Lo fácil de contar se cuenta. Lo que le pasó a la vida de la persona después casi nunca.
 
-Un estudio de Harvard publicado en 2018 [estimó 4,645 muertes adicionales](https://fxb.harvard.edu/2018/05/29/study-estimates-prolonged-increase-in-puerto-rican-death-rate-after-hurricane-maria), con un margen enorme (de 793 a 8,498). El punto no es cuál cifra es la exacta. Todas dicen lo mismo: el número oficial no servía.
+Mi tesis, que es una opinión y no un dato, cabe en una frase: **un proyecto de impacto debe medir lo que la persona puede hacer y de qué es dueña después del proyecto, con pocas métricas, con datos abiertos y con alguien de afuera que pueda decir que las cifras no cuadran.** El resto del artículo explica de dónde saco esa idea, qué han hecho otros y cómo lo haría aquí.
 
-Lo que sigue es razonamiento mío, no un dato: las decisiones se toman sobre la gravedad que el número anuncia, mucho antes de que alguien lo corrija.
+## El problema
 
-## Lo que dicen los libros
+El caso de María es el ejemplo más doloroso. En diciembre de 2017, el gobernador de entonces [ordenó revisar todas las muertes reportadas desde el huracán](https://www.pbs.org/newshour/nation/puerto-rico-governor-orders-review-of-all-deaths-reported-since-hurricane-maria). Funcionarios del instituto forense dijeron que muchos de los certificados de defunción recibidos no indicaban si la falta de electricidad pudo haber sido un factor. Eso quiere decir que la cuenta dependía de un papel que, en muchos casos, no tenía la casilla donde se pudiera leer la causa real.
 
-**Abhijit Banerjee y Esther Duflo, *Poor Economics* (PublicAffairs, 2011).** Defienden que no hay que adivinar qué funciona contra la pobreza: se prueba. Usan experimentos aleatorios, que consisten en sortear quién recibe un programa y quién no, para comparar a los dos grupos. [Según una reseña del libro](https://en.wikipedia.org/wiki/Poor_Economics), concluyen que cambios pequeños y bien dirigidos pueden tener efectos grandes. Acierto: obligan a preguntar si algo funciona antes de repetirlo con fondos públicos.
+Después, el [GAO, la oficina de auditoría del Congreso de EE. UU.](https://www.gao.gov/products/gao-19-486), recogió que funcionarios de la isla atribuyeron los atrasos a carreteras dañadas, apagones y falta de personal y equipo en las oficinas de médicos forenses. Un estudio de Harvard publicado en 2018 [estimó 4,645 muertes adicionales](https://fxb.harvard.edu/2018/05/29/study-estimates-prolonged-increase-in-puerto-rican-death-rate-after-hurricane-maria), con un margen enorme, de 793 a 8,498, basado en una encuesta a 3,299 hogares. El punto no es cuál cifra es la exacta. Todas dicen que el número oficial inicial no servía, y sin un número que sirva no se puede decidir cuánta ayuda mandar ni adónde.
 
-**William Easterly, *The White Man's Burden* (2006) y *The Tyranny of Experts* (2014).** En el primero distingue entre "planificadores", que imponen soluciones desde arriba, y "buscadores", que prueban y rinden cuentas. [Una reseña del Carnegie Endowment](https://carnegieendowment.org/research/2006/06/planners-and-seekers) resume su queja: los programas casi nunca le preguntan su opinión a los pobres, y los donantes miden el éxito por cuánto dinero desembolsan, no por cómo se usó. El segundo, según [la editorial](https://www.hachettebookgroup.com/titles/william-easterly/the-tyranny-of-experts/9780465080908/), sostiene que el enfoque de arriba hacia abajo ha logrado poco progreso duradero.
+Lo que sigue es razonamiento mío, no un dato: las decisiones se toman sobre la gravedad que anuncia el número, mucho antes de que alguien lo corrija. Una familia que perdió a alguien por falta de luz, cuyo certificado no lo dice, queda fuera de la cuenta, y lo que no está en la cuenta no recibe recursos. Así se ve el problema en la vida diaria: personas reales que desaparecen de la estadística.
 
-**Jerry Z. Muller, *The Tyranny of Metrics* (Princeton University Press, 2018).** [Según la editorial](https://press.princeton.edu/books/hardcover/9780691174952/the-tyranny-of-metrics), Muller argumenta que las organizaciones pasaron de medir el desempeño a obsesionarse con la medición misma, y que eso distorsiona las instituciones. Su salida no es dejar de medir: las métricas ayudan cuando acompañan el juicio de gente con experiencia y no lo reemplazan.
+La debilidad no es solo del momento del desastre. Es institucional. En julio de 2017, [Fortaleza rechazó el nombramiento del director del Instituto de Estadísticas hecho por una junta que consideraba destituida, y la comisionada residente de entonces pidió al gobierno federal que se encargara de las estadísticas y eliminara el Instituto](https://www.metro.pr/noticias/2017/07/24/fortaleza-rechaza-nombramiento-hecho-destituida-junta-directores). En enero de 2018, el gobierno propuso [integrarlo al Departamento de Desarrollo Económico y Comercio (DDEC) con el propósito, según su director, de externalizar sus funciones](https://www.estadisticas.pr.gov/en-us/blogposts/director-ejecutivo-del-instituto-de-estadisticas-de-puerto-rico-cuestiona-proposito-de-consolidar-para-externalizar). El gobierno habló de "independencia real" y el director respondió que ya operaba con autonomía administrativa y fiscal. En junio de 2018, el Instituto [demandó al Departamento de Salud y al Registro Demográfico para obtener datos de muertes, citando la experiencia de María](https://www.estadisticas.pr.gov/en-us/blogposts/instituto-de-estadisticas-demanda-al-departamento-de-salud-y-al-registro-demografico-para-que-cumplan-con-orden-y-resolucion-administrativa). Y en 2025, el [P. de la C. 561](https://www.estadisticas.pr.gov/en-us/blogposts/p-de-la-c-561) buscó enmendar su ley para preservar esa autonomía. No acuso a nadie: describo un patrón en el que quien cuenta tiene que defender su derecho a contar.
 
-**Las dos leyes.** La ley de Campbell, del psicólogo social Donald Campbell, dice que mientras más se use un indicador social para tomar decisiones, más presión de corrupción recibirá ([Campbell, 1979](https://en.wikipedia.org/wiki/Campbell%27s_law)). La ley de Goodhart viene del análisis del economista Charles Goodhart sobre la política monetaria británica en 1975. La versión popular es de la antropóloga Marilyn Strathern, en 1997: [cuando una medida se convierte en meta, deja de ser una buena medida](https://en.wikipedia.org/wiki/Goodhart%27s_law).
+## A fondo
 
-## Dónde se quedan cortos
+### Lo que dicen los libros
 
-Los experimentos dicen qué pasó en un lugar y un momento. No garantizan que pase en otro. J-PAL, el laboratorio de Banerjee y Duflo, evaluó en India un método llamado Enseñar al Nivel Correcto. [Aplicado dentro del día escolar, con los maestros siguiendo el currículo regular, no tuvo efecto](https://www.povertyactionlab.org/policy-insight/tailoring-instruction-students-learning-levels-increase-learning). Con una hora dedicada y mentoría continua, las notas de lectura subieron. La idea era la misma. La ejecución decidió el resultado.
+**Abhijit Banerjee y Esther Duflo, *Poor Economics* (PublicAffairs, 2011).** Defienden que no hay que adivinar qué funciona contra la pobreza: se prueba. Usan experimentos aleatorios, que consisten en sortear quién recibe un programa y quién no, para comparar a los dos grupos. [Según una reseña del libro](https://en.wikipedia.org/wiki/Poor_Economics), concluyen que cambios pequeños y bien dirigidos pueden tener efectos grandes. El acierto está en el método, que obliga a preguntar si algo funciona antes de repetirlo con fondos públicos.
 
-El tiempo también engaña. En Kenia, una evaluación de transferencias de dinero encontró mejoras en consumo y bienestar psicológico a los nueve meses. [Tres años después esas mejoras ya no se veían, aunque los activos se mantuvieron](https://www.povertyactionlab.org/scale-ups/unconditional-cash-transfers). Quien mide solo el primer año cuenta una historia más bonita.
+**William Easterly, *The White Man's Burden* (2006) y *The Tyranny of Experts* (2014).** En el primero distingue entre "planificadores", que imponen soluciones desde arriba, y "buscadores", que prueban y rinden cuentas. [Una reseña del Carnegie Endowment](https://carnegieendowment.org/research/2006/06/planners-and-seekers) resume su queja: los donantes miden el éxito por cuánto desembolsan, no por cómo se usó. El segundo, según [la editorial](https://www.hachettebookgroup.com/titles/william-easterly/the-tyranny-of-experts/9780465080908/), sostiene que el enfoque de arriba hacia abajo ha logrado poco progreso duradero. Mi lectura es que acierta en los incentivos, aunque la misma reseña lo halla menos convincente en su propia propuesta.
 
-Easterly tampoco escapa. La misma reseña de Carnegie lo halla convincente contra el sistema de ayuda, pero menos convincente en su propia propuesta, que acepta solo cambios pequeños. Y confiar en el juicio, como pide Muller, funciona donde hay instituciones confiables. Después de María, la gente tiene derecho a pedir algo más que confianza.
+**Jerry Z. Muller, *The Tyranny of Metrics* (Princeton University Press, 2018).** [Según la editorial](https://press.princeton.edu/books/hardcover/9780691174952/the-tyranny-of-metrics), Muller argumenta que las organizaciones pasaron de medir el desempeño a obsesionarse con la medición misma. Su salida no es dejar de medir: las métricas ayudan cuando acompañan el juicio de gente con experiencia y no lo reemplazan. Mi reparo es que eso funciona donde hay instituciones confiables, y después de María la gente tiene derecho a pedir algo más que confianza.
 
-## Lo que sí ha funcionado, y lo que se rompió
+### Las dos leyes que explican por qué las métricas se tuercen
 
-**Progresa, en México.** Empezó en 1997. J-PAL cuenta que [de unas 50,000 comunidades elegibles se evaluaron 506: 320 recibieron el programa de inmediato y 185 casi dos años después](https://www.povertyactionlab.org/fr/evaluation/using-randomized-experiment-evaluate-impact-progresa-school-enrollment-mexico?lang=id). El orden respondió a límites de presupuesto, así que la escasez sirvió de grupo de comparación. La matrícula de varones de 14 años subió 14 puntos porcentuales. Según un [caso de estudio de Harvard](https://ministerialleadership.harvard.edu/case-studies/from-progresa-to-prospera), la evaluación fue prioridad desde el principio, con datos de línea base. El programa cambió de nombre con los gobiernos (Progresa, Oportunidades, Prospera), pero su estructura básica se mantuvo, y su enfoque integral se ha señalado como un factor de esa supervivencia.
+La ley de Campbell, del psicólogo social Donald Campbell, dice que mientras más se use un indicador social para tomar decisiones, más presión de corrupción recibirá ([Campbell, 1979](https://en.wikipedia.org/wiki/Campbell%27s_law)). La ley de Goodhart viene del análisis del economista Charles Goodhart sobre la política monetaria británica en 1975, y la versión popular es de la antropóloga Marilyn Strathern, en 1997: [cuando una medida se convierte en meta, deja de ser una buena medida](https://en.wikipedia.org/wiki/Goodhart%27s_law). Un número sirve de termómetro mientras nadie depende de él. Cuando el sueldo o el contrato dependen del número, la gente mueve el número y no la realidad.
 
-**GiveDirectly.** Entrega dinero directo a personas pobres: según J-PAL, [más de $900 millones a más de 1.7 millones de personas desde 2009](https://www.povertyactionlab.org/case-study/giving-directly-support-poor-households). Un estudio en 653 aldeas de Kenia [estimó un multiplicador local de 2.5, con inflación mínima](https://www.econometricsociety.org/publications/econometrica/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-from-Kenya). Lo que más me interesa es que [su página de investigación](https://www.givedirectly.org/research-at-givedirectly/) incluye estudios con resultados nulos, como uno en Ruanda donde ni el programa tradicional ni su equivalente en efectivo afectaron los resultados primarios. Publicar lo que no funcionó es lo que hace creíble lo que sí.
+### Cuando la métrica se vuelve meta
 
-**El Índice de Desarrollo Humano.** El Programa de las Naciones Unidas para el Desarrollo (PNUD) [lo diseñó para mostrar que las personas y sus capacidades, no solo la producción económica, deben ser el criterio para evaluar un país](https://hdr.undp.org/data-center/human-development-index). Combina salud, educación e ingreso. Tiene límites: el ingreso sigue adentro y todo es promedio.
+En 2014, el inspector general de la Administración de Veteranos de EE. UU. [halló que los tiempos de espera en Phoenix no eran confiables](https://www.vaoig.gov/sites/default/files/reports/2014-08/VAOIG-14-02603-267.pdf). De 79 empleados entrevistados, 30 dijeron que usaban una fecha de solicitud equivocada para que la cita mostrara cero días de espera, y 11 dijeron que "arreglaban" citas que pasaban de 14 días. Había unos 1,400 veteranos en la lista oficial y más de 3,500 fuera de ella. El informe identificó 40 pacientes fallecidos en la lista electrónica y aclaró que no podía afirmar de manera concluyente que la falta de atención a tiempo causara esas muertes. Tras el informe preliminar, la meta de 14 días fue retirada de los contratos de desempeño. Es el mecanismo de Goodhart en limpio: la meta premiaba que el reloj marcara menos.
 
-**Cuando la métrica se vuelve meta.** En 2014, el inspector general de la Administración de Veteranos de EE. UU. [halló que los tiempos de espera en Phoenix no eran confiables](https://www.vaoig.gov/sites/default/files/reports/2014-08/VAOIG-14-02603-267.pdf). De 79 empleados entrevistados, 30 dijeron que usaban una fecha de solicitud equivocada para que la cita mostrara cero días de espera, y 11 dijeron que "arreglaban" citas que pasaban de 14 días. Había unos 1,400 veteranos en la lista oficial y más de 3,500 fuera de ella. El informe identificó 40 pacientes fallecidos en la lista electrónica y aclaró que no podía afirmar de manera concluyente que la falta de atención a tiempo causara esas muertes. Tras el informe preliminar, la meta de 14 días fue retirada de los contratos de desempeño.
+En Atlanta, [una investigación de 2011 encontró trampa en las pruebas de al menos 44 escuelas, con casi 180 educadores señalados, y en 2015 once fueron hallados culpables de racketeering](https://www.pbs.org/newshour/nation/eleven-former-educators-convicted-racketeering-charges-atlanta), un delito de crimen organizado. La AP lo atribuyó a la presión por cumplir estándares federales y a ganancia personal. Mi lectura: una meta única con premio o castigo grande invita a falsificarla.
 
-En Atlanta, [una investigación de 2011 encontró trampa en las pruebas de al menos 44 escuelas, con casi 180 educadores señalados, y en 2015 once fueron hallados culpables de racketeering](https://www.pbs.org/newshour/nation/eleven-former-educators-convicted-racketeering-charges-atlanta), un delito de crimen organizado. La AP lo atribuyó a la presión por cumplir estándares federales y a ganancia personal.
+### Dónde se quedan cortos los experimentos
 
-## Cómo se haría en Puerto Rico
+Los experimentos dicen qué pasó en un lugar y un momento. No garantizan que pase en otro. J-PAL, el laboratorio de Banerjee y Duflo, evaluó en India un método llamado Enseñar al Nivel Correcto. [Aplicado dentro del día escolar, con los maestros siguiendo el currículo regular, no tuvo efecto](https://www.povertyactionlab.org/policy-insight/tailoring-instruction-students-learning-levels-increase-learning). Con una hora dedicada y mentoría continua, las notas de lectura en hindi subieron 0.15 desviaciones estándar. La idea era la misma. La ejecución decidió el resultado, y por eso medir si algo "se hizo" no sustituye medir si algo "cambió".
 
-No hay que inventar nada. Propongo seis reglas para cualquier proyecto de impacto con fondos públicos o de fundaciones en la isla.
+El tiempo también engaña. En Kenia, una evaluación de transferencias de dinero encontró mejoras en consumo y bienestar psicológico a los nueve meses. [Tres años después esas mejoras ya no se veían, aunque los activos se mantuvieron](https://www.povertyactionlab.org/scale-ups/unconditional-cash-transfers).
 
-**1. Línea base antes de empezar.** Sin saber cómo estaba la gente antes, no podemos decir que mejoró.
+### El razonamiento de fondo: propiedad, dignidad y respeto a la persona
 
-**2. Pocas métricas.** Tres o cuatro, no veinte. Una tiene que ser de vida y no de actividad: no cuántos talleres dimos, sino qué puede hacer ahora la persona que antes no podía. Y como escribí en [Propiedad, no limosna](/blog/propiedad-no-limosna), hay que medir propiedad: si la persona o la comunidad es dueña ahora de algo que produce valor, no solo cuántos dólares repartimos.
+Detrás de todo esto hay una cuestión que no es técnica. Cuando medimos solo el dinero repartido, tratamos a la persona como destinataria: alguien a quien le llegan cosas. Cuando medimos lo que puede hacer y de qué es dueña, la tratamos como alguien con capacidad propia, que es lo que la dignidad exige. Es la razón por la que escribí [Propiedad, no limosna](/blog/propiedad-no-limosna) y por la que creo, como argumento en [La dignidad no se transfiere](/blog/la-dignidad-no-se-transfiere), que un beneficio que la persona no puede conservar ni controlar no es del todo suyo.
 
-**3. Datos abiertos.** Ya hay base legal. La [Ley 122-2019](https://www.uprrp.edu/archivouniversitario/wp-content/uploads/sites/21/2023/10/Ley-122-2019-Ley-de-datos-abiertos-del-Gobierno-de-Puerto-Rico.pdf) dice en su exposición de motivos que la gente quiere saber en qué se gastan los fondos públicos y qué resultados se han logrado con los programas. Falta que cada proyecto de impacto publique sus datos desde el primer día, en formato que una computadora pueda leer.
+Hay también una razón de respeto en la medición misma. Un número publicado y comprobable le da a cualquier ciudadano, no solo al experto, la posibilidad de decir "esto no cuadra". Por eso propongo datos abiertos y medidas de capacidad y propiedad, no solo de actividad.
 
-**4. Auditoría por terceros.** Quien ejecuta no puede ser el único que mide. En la isla existe el Instituto de Estadísticas, y su independencia ha estado en juego. En julio de 2017, [Fortaleza rechazó el nombramiento de su director hecho por una junta que consideraba destituida, y la comisionada residente de entonces pidió al gobierno federal que se encargara de las estadísticas y eliminara el Instituto](https://www.metro.pr/noticias/2017/07/24/fortaleza-rechaza-nombramiento-hecho-destituida-junta-directores). En enero de 2018, el gobierno propuso [integrarlo al Departamento de Desarrollo Económico y Comercio con el propósito, según su director, de externalizar sus funciones](https://www.estadisticas.pr.gov/en-us/blogposts/director-ejecutivo-del-instituto-de-estadisticas-de-puerto-rico-cuestiona-proposito-de-consolidar-para-externalizar). El gobierno dijo que buscaba garantizar su "independencia real". El director respondió que ya operaba con autonomía administrativa y fiscal.
+## Cómo lo han resuelto en otras partes del mundo
 
-En junio de 2018, el Instituto [demandó al Departamento de Salud y al Registro Demográfico para obtener datos de muertes, citando la experiencia de María](https://www.estadisticas.pr.gov/en-us/blogposts/instituto-de-estadisticas-demanda-al-departamento-de-salud-y-al-registro-demografico-para-que-cumplan-con-orden-y-resolucion-administrativa). Un proyecto de 2025, el [P. de la C. 561](https://www.estadisticas.pr.gov/en-us/blogposts/p-de-la-c-561), busca enmendar su ley para preservar su autonomía administrativa y fiscal. Esa autonomía debe quedar blindada, no renegociarse cada cuatro años.
+**Progresa, en México.** Empezó en 1997. J-PAL cuenta que [de unas 50,000 comunidades elegibles se evaluaron 506: 320 recibieron el programa de inmediato y 185 casi dos años después](https://www.povertyactionlab.org/fr/evaluation/using-randomized-experiment-evaluate-impact-progresa-school-enrollment-mexico?lang=id). El orden respondió a límites de presupuesto, así que la escasez sirvió de grupo de comparación. La matrícula de varones de 14 años subió 14 puntos porcentuales. Según un [caso de estudio de Harvard](https://ministerialleadership.harvard.edu/case-studies/from-progresa-to-prospera), la evaluación fue prioridad desde el principio, con datos de línea base, y el programa cambió de nombre con los gobiernos (Progresa, Oportunidades, Prospera) pero su estructura básica se mantuvo. Límite: es otra escala y su resultado más citado es de matrícula.
 
-**5. Publicar también lo que falló.** Cada proyecto debe cerrar con un informe que diga qué no salió, como hace GiveDirectly.
+**GiveDirectly.** Entrega dinero directo a personas pobres: según J-PAL, [más de $900 millones a más de 1.7 millones de personas desde 2009](https://www.povertyactionlab.org/case-study/giving-directly-support-poor-households). Un estudio en 653 aldeas de Kenia [estimó un multiplicador local de 2.5, con inflación mínima](https://www.econometricsociety.org/publications/econometrica/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-from-Kenya). Lo que más me interesa es que [su página de investigación](https://www.givedirectly.org/research-at-givedirectly/) incluye resultados nulos, como uno en Ruanda donde ni el programa tradicional ni su equivalente en efectivo afectaron los resultados primarios. Publicar lo que no funcionó hace creíble lo que sí. Límite: a los tres años en Kenia el consumo y el bienestar psicológico ya no se notaban.
 
-**6. Presupuesto para seguimiento y mantenimiento.** Que una parte del presupuesto se reserve desde el día uno para medir y para mantener lo construido. No tengo un porcentaje único; hay que discutirlo según el tipo de proyecto. Pero debe estar en el contrato, porque lo que no tiene presupuesto es lo primero que se recorta.
+**Enseñar al Nivel Correcto, en India.** Es un mismo programa que fracasa o funciona según cómo se aplica: sin efecto dentro del día escolar con el currículo regular, con efecto con hora dedicada y mentoría. La lección para Puerto Rico es que el contrato debe especificar las condiciones de ejecución, no solo la meta.
 
-## ¿Tendría éxito?
+**El Índice de Desarrollo Humano.** El Programa de las Naciones Unidas para el Desarrollo (PNUD) [lo diseñó para mostrar que las personas y sus capacidades, no solo la producción económica, deben ser el criterio para evaluar un país](https://hdr.undp.org/data-center/human-development-index). Combina salud, educación e ingreso y es el antecedente de lo que propongo llevar a cada proyecto. Su límite: el ingreso sigue adentro y todo es promedio, así que un buen promedio puede esconder a un grupo que quedó atrás.
 
-Parcialmente. Puerto Rico tiene problemas conocidos para que las cosas funcionen: se planifica de más y se ejecuta de menos, el seguimiento es débil, el mantenimiento se pospone y los cambios de gobierno borran lo anterior. Son observaciones mías, no estadísticas. Sí puedo decir qué regla ataca cada una.
+## Los números
 
-- **Planes que no se aplican:** fecha de evaluación escrita en el contrato desde el inicio.
-- **Poco seguimiento y mal mantenimiento:** presupuesto reservado, por escrito.
-- **Métricas falsas:** auditoría por un tercero y datos abiertos. Phoenix y Atlanta muestran lo que pasa cuando quien ejecuta también mide.
-- **Corrupción e intereses particulares:** datos públicos desde el inicio, para que cualquiera pueda comprobar. No acuso a nadie; hablo de diseño.
-- **Cambios de gobierno:** Progresa sobrevivió cambios de administración, y según Harvard su diseño integral ayudó.
-- **Ser isla pequeña:** hay pocos evaluadores locales y todos se conocen. La respuesta es abrir la evaluación también a universidades de afuera.
+Las tres cifras de abajo son estimaciones de muertes asociadas a María hechas con métodos y períodos distintos, así que no se pueden restar entre sí como si fueran la misma medida. Lo que muestran, juntas, es la distancia entre lo que se contó al principio y lo que estudios posteriores estimaron.
 
-Hay un riesgo que Campbell y Goodhart nos recuerdan: cualquier regla que adoptemos puede volverse meta y torcerse. Por eso las pocas métricas, y por eso Muller tiene razón en que el juicio de gente con experiencia tiene que acompañar los números.
+:::grafica Muertes asociadas a María según cada fuente (períodos y métodos distintos)
+Cifra oficial inicial | 64 | 64
+Estudio de la Universidad George Washington (seis meses) | 2975 | 2,975
+Estudio de Harvard (período posterior a María en 2017) | 4645 | 4,645
+Fuente: [PBS Frontline](https://www.pbs.org/wgbh/frontline/article/hurricane-marias-new-death-toll-estimate-is-higher-than-katrinas) y [Harvard FXB](https://fxb.harvard.edu/2018/05/29/study-estimates-prolonged-increase-in-puerto-rican-death-rate-after-hurricane-maria)
+:::
 
-## Por qué propongo esto
+La gráfica no prueba cuál es el número verdadero: Harvard misma da un intervalo de 793 a 8,498, y el estudio de George Washington es otro método sobre otro período. Prueba que una cifra oficial inicial, hecha con certificados incompletos, puede quedar muy lejos de lo que ocurrió.
 
-Porque lo que medimos decide lo que hacemos. Si medimos solo el dinero repartido, premiamos a quien reparte más rápido, no a quien deja algo que se queda.
+La tabla junta los modelos de los que hablé, para comparar qué dejó cada uno y dónde se queda corto.
 
-Propongo medir lo que la persona puede hacer y de lo que es dueña: capacidades y propiedad. Es la lógica del Índice de Desarrollo Humano llevada a cada proyecto. No preguntar cuánto se gastó, sino qué cambió en la vida de alguien y si ese cambio es suyo.
+| Modelo | Qué hizo | Resultado | Límite |
+|---|---|---|---|
+| Progresa (México) | Evaluó 506 comunidades: 320 al inicio y 185 casi dos años después | Matrícula de varones de 14 años subió 14 puntos porcentuales | Resultado de matrícula, en un país de otra escala |
+| GiveDirectly (Kenia) | Dinero directo, más de $900 millones a más de 1.7 millones de personas desde 2009 | Multiplicador local de 2.5 en 653 aldeas, con inflación mínima | A los tres años el consumo y el bienestar psicológico ya no se veían |
+| Enseñar al Nivel Correcto (India) | Enseñanza por nivel con hora dedicada y mentoría | Lectura en hindi subió 0.15 desviaciones estándar | Dentro del día escolar y con el currículo regular no tuvo efecto |
 
-El mejor contraargumento es que medir cuesta. Cada hora que una organización pequeña dedica a informes es una hora que no dedica a la gente, y Muller advierte contra esa carga. Tiene razón. Por eso propongo pocas métricas y que el costo de medir salga del presupuesto del proyecto y de una institución independiente, no de los hombros de quien organiza la comunidad. Una regla que no cabe en la capacidad de quien la cumple es una mala regla.
+Los tres casos son de contextos distintos y no se pueden promediar. La tabla sugiere, como lectura mía y no como ley demostrada, que los programas que perduraron midieron desde el inicio y publicaron lo que no salió bien.
 
-Me crié en Arecibo y llevo más de quince años fundando y operando empresas en Puerto Rico. Lo que sé de eso es lo que sabe cualquiera que maneje una: lo que no se mide se descuida, y lo que se mide mal se falsea.
+## Cómo lo implementaría en Puerto Rico
+
+No hay que inventar nada. Propongo un piloto de reglas de medición para proyectos de impacto con fondos públicos o de fundaciones, y empezaría en San Juan. Mi razón es práctica: hay más población, más instituciones, más cooperativas y universidades cerca, y es más fácil medir y encontrar quien audite. Después se extendería al resto de la isla, municipio por municipio, ajustando según lo que el piloto enseñe.
+
+Los pasos serían estos.
+
+- **Línea base antes de empezar.** Cada proyecto registra cómo estaba la gente antes de recibir nada. Sin eso no hay forma de decir que mejoró.
+- **Pocas métricas.** Tres o cuatro, no veinte. Una de vida y no de actividad: no cuántos talleres dimos, sino qué puede hacer ahora la persona que antes no podía. Otra de propiedad: si la persona o la comunidad es dueña ahora de algo que produce valor.
+- **Datos abiertos desde el primer día.** Ya hay base legal. La [Ley 122-2019](https://www.uprrp.edu/archivouniversitario/wp-content/uploads/sites/21/2023/10/Ley-122-2019-Ley-de-datos-abiertos-del-Gobierno-de-Puerto-Rico.pdf) dice en su exposición de motivos que la gente quiere saber en qué se gastan los fondos públicos y qué resultados se han logrado con los programas. Falta que cada proyecto publique sus datos en formato que una computadora pueda leer.
+- **Auditoría por terceros.** Quien ejecuta no puede ser el único que mide. La medición la haría una institución independiente, idealmente el Instituto de Estadísticas con su autonomía protegida, junto con una universidad.
+- **Publicar también lo que falló.** Cada proyecto cierra con un informe que diga qué no salió, como hace GiveDirectly.
+- **Presupuesto reservado para medir y mantener.** Por escrito y desde el día uno. No tengo un porcentaje único, porque depende del tipo de proyecto, pero debe estar en el contrato, porque lo que no tiene presupuesto es lo primero que se recorta.
+
+### Por qué en Puerto Rico mueren los planes, y qué regla ataca cada causa
+
+Ya escribí sobre esto en [Por qué en Puerto Rico los planes mueren](/blog/por-que-en-puerto-rico-los-planes-mueren). Lo que sigue son observaciones mías, no estadísticas, y cada una tiene su regla de diseño.
+
+**Se planifica de más y no se aplica, y hay mala ejecución.** La regla es poner la fecha de evaluación en el contrato desde el inicio y especificar las condiciones de ejecución, como enseña India. **Poco seguimiento y mal mantenimiento.** La regla es el presupuesto reservado por escrito, porque lo que se pelea cada año se pierde. **Métricas falsas.** La regla es la auditoría por un tercero y los datos abiertos, porque Phoenix y Atlanta muestran lo que pasa cuando quien ejecuta también mide.
+
+**Corrupción e intereses particulares.** La regla es que los datos sean públicos desde el inicio, para que cualquiera pueda comprobar. No acuso a nadie: hablo de diseño. **Captura por élites e intereses de EE. UU.** Es un riesgo cuando el dinero y la evaluación vienen de afuera. La regla es incluir instituciones locales y que los datos sean públicos, no del financiador. **Límites de ser isla.** Hay pocos evaluadores locales y todos se conocen. La respuesta es abrir la evaluación a universidades de afuera, con conflictos de interés declarados.
+
+**Falta de visión conjunta y cambios de gobierno.** Progresa sobrevivió cambios de administración, y según Harvard su diseño integral ayudó. La regla es que el piloto tenga un diseño que no dependa de una persona y cuya medición no la controle el gobierno de turno.
+
+### ¿Tendría éxito?
+
+Parcialmente. Una regla de medición no arregla el sistema entero, y el piloto solo cubriría los proyectos que acepten entrar. Lo que sí puede crear es un precedente: es más difícil que el siguiente proyecto no publique sus fallas. Mi mayor duda es la autonomía del medidor, y además Campbell y Goodhart nos recuerdan que cualquier regla puede volverse meta y torcerse. Por eso las pocas métricas, y por eso el juicio de gente con experiencia debe acompañar los números.
+
+Lo digo desde donde estoy: soy COO de Puny.bz, una empresa que sirve a negocios pequeños, y llevo más de quince años fundando y operando empresas en Puerto Rico. Lo que no se mide se descuida, y lo que se mide mal se falsea.
+
+## Qué esperamos lograr
+
+Estos son los resultados que me parecen razonables esperar de un piloto bien hecho en San Juan. Son metas mías, no promesas. Cada uno cambia algo para alguien: que ningún proyecto empiece a ciegas, que cualquier persona pueda ver los números y que se premie lo que cambia en la vida y no lo que se reparte.
+
+- **Línea base en todos los proyectos del piloto.** Funcionó si, al revisar cualquiera, existe un registro de cómo estaban las personas antes. Plazo: desde el primer año.
+- **Datos públicos desde el inicio.** Funcionó si los datos aparecen en formato abierto y alguien ajeno al proyecto los descarga y revisa. Plazo: primeros seis meses de cada proyecto.
+- **Una métrica de vida y una de propiedad por proyecto.** Funcionó si cada informe dice qué puede hacer la persona y de qué es dueña, no solo cuánta actividad hubo. Plazo: primer informe.
+- **Un informe de lo que falló.** Funcionó si los informes de cierre incluyen una sección de fallas y los financiadores no penalizan a quien la escribe. Plazo: cierre de cada proyecto.
+- **Medición reproducida por alguien independiente.** Funcionó si, en parte de los proyectos, una institución distinta reproduce la medición y reporta si cuadra. Plazo: dos o tres años, con el piloto ya extendido a otros municipios.
+
+El mejor argumento en contra es que medir cuesta. Cada hora que una organización pequeña dedica a informes es una hora que no dedica a la gente, y Muller advierte contra esa carga. Tiene razón. Por eso propongo pocas métricas y que el costo de medir salga del presupuesto del proyecto y de una institución independiente, no de quien organiza la comunidad. Una regla que no cabe en la capacidad de quien la cumple es una mala regla.
 
 Los 64 de María nos enseñaron lo que cuesta un número falso. Lo menos que le debemos al próximo proyecto es un número que cualquiera pueda comprobar.
